@@ -1,5 +1,7 @@
   * Fix Milestone issues
 
+  * Check CircleCI docs for latest dev version, make sure they look okay.
+
   * Write the changelog (doc/whats_new.rst):
 
     1. Add "Authors" section. Commit counts can be generated using:
@@ -8,29 +10,27 @@
 
     2. Change "Current" to "vX.XX".
 
-  * Compile documentation, make sure all examples compile.
+  * Change the version number in ``mne/__init__.py`` and ``circle.yml`` to the latest release
+
+  * Commit, push to ``upstream/master``
 
   * Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
-  * ~~This will cause Zenodo to auto-detect a new release. Update the badge in the README.~~ (Zenodo has a static link to latest release now)
+  * Create and check out a new branch maint/X.X eg. maint/0.6, push it like ``git push upstream maint/0.6``
 
-  * Create a new branch maint/X.X eg. maint/0.6. Next step for both branches separately (once with -git, once without)
+  * Do ``python setup.py sdist`` to create a .tar.gz in the dist/ directory.
 
-      * Change the version number in ``mne/__init__.py``
+  * Untar and test it
 
-  * ~~check on python 2.6, 2.7~~ (Travis does this for us now)
-
-  * then ``python setup.py sdist`` will create a .tar.gz in the dist/ directory.
-
-  * untar and test it
-
-  * upload to PyPi with ``python setup.py sdist register upload``
+  * Upload to PyPi with ``python setup.py sdist register upload``
   
-  * ~~hide the old version on the PyPi website~~ (This happens automatically)
+  * Checkout ``master`` branch, and make the following changes:
 
-  * remove all deprecated features from dev that are to be removed in the next version.
+    1. Change the version number in ``mne/__init__.py`` to next dev version, e.g. ``0.12.dev0``
 
-  * add new heading to ``whats_new.py``
+    2. Add new heading to ``whats_new.py``
+
+    3. Remove all deprecated features from dev that are to be removed in the next version.
 
   * email listserv
 
