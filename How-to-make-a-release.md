@@ -4,7 +4,7 @@
 
     1. Add "Authors" section. Commit counts can be generated using:
 
-         ``git rev-list -n 1 <last_release_tag> | xargs -I commit git log commit.. | git shortlog -s -n | sed "s/^[ \t]*/* /"``
+        `git rev-list -n 1 <last_release_tag> | xargs -I commit git log commit.. | git shortlog -s -n | sed "s/^[ \t]*/* /"`
 
     2. Change "Current" to "vX.XX".
 
