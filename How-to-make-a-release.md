@@ -1,6 +1,6 @@
   * Fix Milestone issues
 
-  * Check CircleCI docs for latest dev version, make sure they look okay.
+  * Check CircleCI docs for latest dev version, make sure they look okay *and that there are no meaningful warnings*.
 
   * Write the changelog (doc/whats_new.rst):
 
