@@ -21,15 +21,33 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 - Kymata Datasets (https://kymata-atlas.org/datasets). Current and archived EMEG measurement data, used to test hypotheses in the Kymata atlas. The participants are healthy human adults listening to the radio and/or watching films, and the data is comprised of (averaged) EEG and MEG sensor data and source current reconstructions.
 - http://www.brainsignals.de/ A website that lists a number of MEG datasets available for download.
 
-# 2. Improve integration with jupyter notebook interactive widgets
+
+# 1. Facilitate access to open EEG/MEG databases via the mne.datasets module
+
+Difficulty: medium
+
+Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL), [Jaakko Leppakangas](https://github.com/jaeilepp)
+
+**Goal:** The aim of this project is to improve the access to open EEG/MEG databases via the mne.datasets module, in other works improve our dataset fetchers. There is physionet, but much more. Having a consistent API to access multiple data source would be great.
+
+### Subgoals: 
+
+See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/mne-tools/mne-python/issues/3585 for some ideas, or:
+
+- MMN dataset (http://www.fil.ion.ucl.ac.uk/spm/data/eeg_mmn/ ) used for tutorial/publications applying DCM for ERP analysis using SPM. 
+- Human Connectome Project Datasets (http://www.humanconnectome.org/data/ ). Over a 3-year span (2012-2015), the Human Connectome Project (HCP) scanned 1,200 healthy adult subjects. The available data includes MR structural scans, behavioral data and (on a subset of the data) resting state and/or task MEG data.
+- Kymata Datasets (https://kymata-atlas.org/datasets). Current and archived EMEG measurement data, used to test hypotheses in the Kymata atlas. The participants are healthy human adults listening to the radio and/or watching films, and the data is comprised of (averaged) EEG and MEG sensor data and source current reconstructions.
+- http://www.br
+
+# 3. Improve integration with jupyter notebook interactive widgets
 
 Difficulty: Medium
 
 Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Mainak Jas](https://github.com/jasmainak), [Jaakko Leppakangas](https://github.com/jaeilepp)
 
-TO DO
+IPython notebooks are very useful for interactive analyses. [Jupyter widgets](https://github.com/ipython/ipywidgets) can facilitate this process. Most MNE vizualizations could be connected to such widgets for improved functionality.
 
-# 3. Improve the decoding module
+# 4. Improve the decoding module
 
 Difficulty: medium to difficult
 
