@@ -47,7 +47,7 @@ Difficulty: Medium
 
 Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Mainak Jas](https://github.com/jasmainak), [Jaakko Leppakangas](https://github.com/jaeilepp)
 
-IPython notebooks are very useful for interactive analyses. [Jupyter widgets](https://github.com/ipython/ipywidgets) can facilitate this process. Most MNE vizualizations could be connected to such widgets for improved functionality.
+IPython notebooks are very useful for interactive analyses. [Jupyter widgets](https://github.com/ipython/ipywidgets) can facilitate this process. Most MNE vizualizations could be connected to such widgets for improved functionality. Most widgets are HTML code, therefore the ideal candidate would be proficient in HTML and javascript as well as Python. MNE report already contains HTML and javascript code (see for example the [BEM slider](https://github.com/mne-tools/mne-python/blob/master/mne/report.py#L1048)), which can be a good starting point for the project. Ultimately, the goal will be to branch out from here and extend interactivity to advanced visualization while maintaining a common API across MNE modules.
 
 # 4. Improve the decoding module
 
