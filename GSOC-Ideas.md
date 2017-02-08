@@ -56,7 +56,7 @@ Most widgets are HTML code, therefore the ideal candidate would be proficient in
 ### Subgoals: 
 
 - MNE report already contains HTML and javascript code (see for example the [BEM slider](https://github.com/mne-tools/mne-python/blob/master/mne/report.py#L1048)), which can be a good starting point for the project. 
-- Interactivity in `evoked` plots. A simple example of interactivity here is to highlight the sensor name on doing a mouseover. Potential candidates are encouraged to play around with the functions in the [`mne.viz`](http://martinos.org/mne/stable/python_reference.html#visualization) module.
+- Interactivity in `evoked` plots. A simple example of interactivity here is to highlight the sensor name when hovering the mouse over the plot for the channel. Potential candidates are encouraged to play around with the functions in the [`mne.viz`](http://martinos.org/mne/stable/python_reference.html#visualization) module.
 - Towards the more advanced end of the spectrum is interactivity with `raw` and `epochs` plotter. Perhaps, the interactive [plotly tutorial](https://plot.ly/ipython-notebooks/mne-tutorial/) can be a good pointer to what is possible.
 
 Note that the goals of this project are orthogonal to 3D visualizations. The candidate will start with the MNE report but ultimately branch out from here and extend interactivity to advanced visualization while maintaining a consistent API across MNE modules.
