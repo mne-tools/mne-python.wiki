@@ -51,9 +51,15 @@ Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort]
 
 IPython notebooks are very useful for interactive analyses. [Jupyter widgets](https://github.com/ipython/ipywidgets) can facilitate this process. Most MNE vizualizations could be connected to such widgets for improved functionality. 
 
-Most widgets are HTML code, therefore the ideal candidate would be proficient in HTML and javascript as well as Python. MNE report already contains HTML and javascript code (see for example the [BEM slider](https://github.com/mne-tools/mne-python/blob/master/mne/report.py#L1048)), which can be a good starting point for the project. 
+Most widgets are HTML code, therefore the ideal candidate would be proficient in HTML and javascript as well as Python. 
 
-Ultimately, the goal will be to branch out from here and extend interactivity to advanced visualization while maintaining a consistent API across MNE modules.
+### Subgoals: 
+
+- MNE report already contains HTML and javascript code (see for example the [BEM slider](https://github.com/mne-tools/mne-python/blob/master/mne/report.py#L1048)), which can be a good starting point for the project. 
+- Interactivity in `evoked` plots. A simple example of interactivity here is to highlight the sensor name on doing a mouseover. Potential candidates are encouraged to play around with the functions in the [`mne.viz`](http://martinos.org/mne/stable/python_reference.html#visualization) module.
+- Towards the more advanced end of the spectrum is interactivity with `raw` and `epochs` plotter. Perhaps, the interactive [plotly tutorial](https://plot.ly/ipython-notebooks/mne-tutorial/) can be a good pointer to what is possible.
+
+Note that the goals of this project are orthogonal to 3D visualizations. The candidate will start with the MNE report but ultimately branch out from here and extend interactivity to advanced visualization while maintaining a consistent API across MNE modules.
 
 # 4. Improve the decoding module
 
