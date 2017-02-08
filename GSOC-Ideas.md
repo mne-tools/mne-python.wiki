@@ -22,22 +22,24 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 - http://www.brainsignals.de/ A website that lists a number of MEG datasets available for download.
 
 
-# 1. Facilitate access to open EEG/MEG databases via the mne.datasets module
+# 2. Improve 3D visualization
 
 Difficulty: medium
 
-Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL), [Jaakko Leppakangas](https://github.com/jaeilepp)
+Possible Mentor: [Jaakko Leppakangas](https://github.com/jaeilepp), [Eric Larson](https://github.com/Eric89GXL), [Alex Gramfort](https://github.com/agramfort)
 
-**Goal:** The aim of this project is to improve the access to open EEG/MEG databases via the mne.datasets module, in other works improve our dataset fetchers. There is physionet, but much more. Having a consistent API to access multiple data source would be great.
+**Goal:** The aim of this project is to improve the visualization of M/EEG+ECoG data using Mayavi.
 
 ### Subgoals: 
 
-See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/mne-tools/mne-python/issues/3585 for some ideas, or:
+We currently use Mayavi for 3D visualization, but it has far more capabilities that we could use to improve our viz tools. Examples:
 
-- MMN dataset (http://www.fil.ion.ucl.ac.uk/spm/data/eeg_mmn/ ) used for tutorial/publications applying DCM for ERP analysis using SPM. 
-- Human Connectome Project Datasets (http://www.humanconnectome.org/data/ ). Over a 3-year span (2012-2015), the Human Connectome Project (HCP) scanned 1,200 healthy adult subjects. The available data includes MR structural scans, behavioral data and (on a subset of the data) resting state and/or task MEG data.
-- Kymata Datasets (https://kymata-atlas.org/datasets). Current and archived EMEG measurement data, used to test hypotheses in the Kymata atlas. The participants are healthy human adults listening to the radio and/or watching films, and the data is comprised of (averaged) EEG and MEG sensor data and source current reconstructions.
-- http://www.br
+- Volume slicing (for dipole viz)
+- Sharing data across objects for faster viz (would interact with [PySurfer](https://github.com/nipy/PySurfer/issues/177))
+
+We also need additional 3D visualization tools:
+- Dipole and sparse source time course viz. One such viz tool is [in progress](https://github.com/mne-tools/mne-python/pull/3966), but there are many more enhancements that could be useful.
+- Full source estimates. There is also an [in-progress effort](https://github.com/mne-tools/mne-python/pull/3842) on this front.
 
 # 3. Improve integration with jupyter notebook interactive widgets
 
