@@ -8,7 +8,7 @@ MNE-Python is planning to participate in the GSOC 2017 under the  Python Softwar
 
 Difficulty: medium
 
-Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL), [Jaakko Leppakangas](https://github.com/jaeilepp)
+Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL), [Jaakko Leppakangas](https://github.com/jaeilepp), [Teon Brooks](https://github.com/teonbrooks)
 
 **Goal:** The aim of this project is to improve the access to open EEG/MEG databases via the mne.datasets module, in other works improve our dataset fetchers. There is physionet, but much more. Having a consistent API to access multiple data source would be great.
 
@@ -45,7 +45,7 @@ We also need additional 3D visualization tools:
 
 Difficulty: Medium
 
-Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Mainak Jas](https://github.com/jasmainak), [Jaakko Leppakangas](https://github.com/jaeilepp)
+Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Mainak Jas](https://github.com/jasmainak), [Jaakko Leppakangas](https://github.com/jaeilepp), [Teon Brooks](https://github.com/teonbrooks)
 
 **Goal:** Implement Jupyter widgets for interactive MNE visualizations. 
 
