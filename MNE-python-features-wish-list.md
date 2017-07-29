@@ -1,2 +1,3 @@
 - add deep structure to source space using freesurfer aseg volume segmentation
 - multivariate functional connectivity measures such as partial directed coherence
+- draw ROI in GUI
