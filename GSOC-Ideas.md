@@ -37,7 +37,7 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 
 Difficulty: medium
 
-Possible Mentor: [Chris Holdgraf](https://bids.berkeley.edu/people/chris-holdgraf)
+Possible Mentor: [Chris Holdgraf](https://bids.berkeley.edu/people/chris-holdgraf), [Jean-Remi King](https://sites.google.com/site/jeanremiking/)
 
 **Goal:** The aim of this project is to improve the visualization of 3D data in MNE when working in the Jupyter notebook.
 
@@ -47,6 +47,6 @@ We currently use Mayavi for 3D visualization, but the world of 3D visualization 
 
 # 3. Improve non-parametric statistical functions in MNE
 
-Possible Mentor: [Mikolaj Magnuski](https://github.com/mmagnuski), [Alex Gramfort](https://github.com/agramfort)
+Possible Mentor: [Mikolaj Magnuski](https://github.com/mmagnuski), [Alex Gramfort](https://github.com/agramfort), [Jean-Remi King](https://sites.google.com/site/jeanremiking/)
 
 Related issue: https://github.com/mne-tools/mne-python/issues/4859
