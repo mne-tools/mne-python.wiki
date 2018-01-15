@@ -11,7 +11,9 @@ Difficulty: medium (provided you know even MEG/EEG data analysis)
 
 Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL), [Mainak Jas](https://perso.telecom-paristech.fr/mjas/)
 
-**Goal:** The aim of this project is to automate as much as possible processing of MEG datasets exposed in the newly created MEG-BIDS format.
+**Goal:** The aim of this project is to automate as much as possible processing of MEG datasets exposed in the newly created [MEG-BIDS format](https://www.biorxiv.org/content/early/2017/08/08/172684).
+
+Some MEG data available in BIDS format are available on OpenfMRI such as https://openfmri.org/dataset/ds000248/
 
 # 1. Facilitate access to open EEG/MEG databases via the mne.datasets module
 
