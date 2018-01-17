@@ -41,6 +41,8 @@ Possible Mentor: [Chris Holdgraf](https://bids.berkeley.edu/people/chris-holdgra
 
 **Goal:** The aim of this project is to improve the visualization of 3D data in MNE when working in the Jupyter notebook.
 
+![](https://files.gitter.im/mne-tools/mne-python/APGF/thumb/topo.gif)
+
 ### Subgoals: 
 
 We currently use Mayavi for 3D visualization, but the world of 3D visualization in the browser using WebGL is moving fast. The idea is to develop a working alternative to mayavi built on top of ipyvolume and ipywidgets. One approach would be to add an ipyvolume to the pysurfer package.
