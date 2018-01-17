@@ -41,11 +41,14 @@ Possible Mentor: [Chris Holdgraf](https://bids.berkeley.edu/people/chris-holdgra
 
 **Goal:** The aim of this project is to improve the visualization of 3D data in MNE when working in the Jupyter notebook.
 
-![](https://files.gitter.im/mne-tools/mne-python/APGF/thumb/topo.gif)
-
 ### Subgoals: 
 
-We currently use Mayavi for 3D visualization, but the world of 3D visualization in the browser using WebGL is moving fast. The idea is to develop a working alternative to mayavi built on top of ipyvolume and ipywidgets. One approach would be to add an ipyvolume to the pysurfer package.
+* 2D: We currently use matplotlib for 2D visualization. However matplotlib's backend can be slow and difficult to interact with. In particular, it remains slow and/or difficult to make [movies of moving topographies](https://martinos.org/mne/stable/auto_examples/visualization/make_report.html). One milestone would be to adapt the snapshots of [plot_evoked_topomap](https://martinos.org/mne/stable/generated/mne.viz.plot_evoked_topomap.html#mne.viz.plot_evoked_topomap) to sliding movies. An example of such enhancement based on [ipyvolume](http://ipyvolume.readthedocs.io/en/latest/) can be found [here](https://gist.github.com/kingjr/061f28265555ac97329d2c80132d1b57)
+![](https://files.gitter.im/mne-tools/mne-python/APGF/thumb/topo.gif)
+
+* 3D: We currently use Mayavi for 3D visualization, but the world of 3D visualization in the browser using WebGL is moving fast. The idea is to develop a working alternative to mayavi built on top of ipyvolume and ipywidgets. One approach would be to add an ipyvolume to the pysurfer package. An example of such enhancement can be found [here](https://gist.github.com/kingjr/cdadefbb5f522ab7450ead746dc0a5b2)
+
+![](https://media.giphy.com/media/l0HUoiKA0Rqp4pHJm/giphy.gif)
 
 # 3. Improve non-parametric statistical functions in MNE
 
