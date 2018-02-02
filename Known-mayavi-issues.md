@@ -3,7 +3,7 @@
 ```py
 $ ipython --matplotlib=qt -c "from mayavi import mlab"
 ```
-```
+```py
 Traceback (most recent call last):
   File "<ipython-input-3-3f0e4b94a8ea>", line 1, in <module>
     from mayavi import mlab
