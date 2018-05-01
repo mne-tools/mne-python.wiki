@@ -10,6 +10,18 @@
 
     2. Change "Current" to "vX.XX".
 
+  * Update doc versions on CircleCI:
+
+    1. In mne-tools.github.io, manually do::
+
+         mkdir 0.18
+         mv 0.17/index.html 0.18/index.html
+         rmdir 0.17
+         cp -a stable 0.17
+         git add -a 0.17/*
+
+    2. Update doc/_templates/navbar.html to add an entry (as done [here](https://github.com/mne-tools/mne-python/pull/5175))
+
   * Change the version number in ``mne/__init__.py`` and ``circle.yml`` to the latest release
 
   * Commit, push to ``upstream/master``
