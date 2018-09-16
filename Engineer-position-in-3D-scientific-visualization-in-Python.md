@@ -9,7 +9,9 @@ allowing for the design of better models, such as machine learning models.
 What?
 -----
 The aim of this position is to improve core 3D visualization libraries
-in Python, taking the motivation from neuroimaging use cases.
+in Python, taking the motivation from neuroimaging use cases such as:
+
+![](http://martinos.org/mne/stable/_images/sphx_glr_plot_mne_dspm_source_localization_009.png)
 
 How?
 ----
