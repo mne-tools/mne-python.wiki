@@ -42,6 +42,15 @@ As soon as possible.
 
 Position is originally for 18 months.
 
+Experience / Requirements?
+--------------------------
+
+- a public github profile with code one can review
+- experience with Python scientific stack (worked with Numpy, Scipy, matplotlib)
+- experience in 3D visualization (worked with OpenGL, vtk, mayavi, vispy or equivalent)
+- position cannot be remote. Must be in Paris.
+- motivation to write code for others and to learn many new things in a great research team!
+
 Contact
 -------
 Alexandre Gramfort, alexandre.gramfort@inria.fr
