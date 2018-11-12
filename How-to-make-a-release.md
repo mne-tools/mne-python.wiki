@@ -4,7 +4,7 @@
 
   * Write the changelog (doc/whats_new.rst):
 
-    1. Add "Authors" section. Commit counts can be generated using:
+    1. Add "Authors" section. Committer list can be generated using:
 
            git rev-list -n 1 <last_release_tag> | xargs -I commit git log commit..  git shortlog -s | sed "s/^\s*[0-9]*[ \t]*/- /"
 
