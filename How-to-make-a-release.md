@@ -12,13 +12,13 @@
 
   * Update doc versions on CircleCI:
 
-    1. In mne-tools.github.io, manually do::
+    1. In mne-tools.github.io, manually do:
 
-         mkdir 0.18
-         mv 0.17/index.html 0.18/index.html
-         rmdir 0.17
-         cp -a stable 0.17
-         git add -a 0.17/*
+           mkdir 0.18
+           mv 0.17/index.html 0.18/index.html
+           rmdir 0.17
+           cp -a stable 0.17
+           git add -a 0.17/*
 
     2. Update doc/_templates/navbar.html to add an entry (as done [here](https://github.com/mne-tools/mne-python/pull/5175))
 
