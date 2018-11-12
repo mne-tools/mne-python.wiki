@@ -12,7 +12,7 @@
 
   * Update doc versions on CircleCI:
 
-    1. In mne-tools.github.io, manually do:
+    1. In `mne-tools.github.io`, manually do:
 
            mkdir 0.18
            mv 0.17/index.html 0.18/index.html
@@ -20,29 +20,31 @@
            cp -a stable 0.17
            git add -a 0.17/*
 
-    2. Update doc/_templates/navbar.html to add an entry (as done [here](https://github.com/mne-tools/mne-python/pull/5175))
+    2. Update `doc/_templates/navbar.html` to add an entry (as done [here](https://github.com/mne-tools/mne-python/pull/5175))
 
-  * Change the version number in ``mne/__init__.py`` and ``circle.yml`` to the latest release
+  * Change the version number in `mne/__init__.py` and `circle.yml` to the latest release
 
   * Commit, push to ``upstream/master``
 
   * Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
-  * Create and check out a new branch maint/X.X eg. maint/0.6, push it like ``git push upstream maint/0.6``
+  * Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
 
-  * Do ``python setup.py sdist`` to create a .tar.gz in the dist/ directory.
+  * Do `python setup.py sdist` to create a .tar.gz in the `dist/` directory.
 
   * Untar and test it
 
-  * Upload to PyPi with ``python setup.py sdist register upload``
+  * Upload to PyPi with
+
+        python setup.py sdist register upload
   
-  * Checkout ``master`` branch, and make the following changes:
+  * Checkout `master` branch, and make the following changes:
 
-    1. Change the version number in ``mne/__init__.py`` to next dev version, e.g. ``0.12.dev0``
+    1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
 
-    2. Add new heading to ``whats_new.py``
+    2. Add new heading to `doc/whats_new.py`
 
-    3. Remove all deprecated features from dev that are to be removed in the next version.
+    3. Remove all deprecated features from `master` that are to be removed in the next version.
 
   * email listserv
 
