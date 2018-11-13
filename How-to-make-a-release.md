@@ -1,5 +1,5 @@
-Preparation and PyPi
-====================
+Preparation, PyPi, website
+==========================
 
   * Fix Milestone issues
 
@@ -31,6 +31,10 @@ Preparation and PyPi
   * Change the version number in `mne/__init__.py` and `circle.yml` to the latest release
 
   * Commit, push to ``upstream/master``
+
+  * After CircleCI completes, check https://mne-tools.github.io/dev and https://mne-tools.github.io/stable
+
+  * Bother Alex to push `mne-tools.github.io/stable` to `martinos.org/mne`
 
   * Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
