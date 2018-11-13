@@ -6,7 +6,7 @@
 
     1. Add "Authors" section. Committer list can be generated using:
 
-           git rev-list -n 1 <last_release_tag> | xargs -I commit git log commit..  git shortlog -s | sed "s/^\s*[0-9]*[ \t]*/- /"
+           git rev-list -n 1 v0.16 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^[      ]*[0-9]*[        ]*/* /"
 
     2. Change "Current" to "vX.XX".
 
