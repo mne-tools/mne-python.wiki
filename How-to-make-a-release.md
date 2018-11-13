@@ -2,11 +2,12 @@
 
   * Check CircleCI docs for latest dev version, make sure they look okay *and that there are no meaningful warnings*.
 
-  * Write the changelog (doc/whats_new.rst):
+  * Update `doc/whats_new.rst`:
 
     1. Add "Authors" section. Committer list can be generated using:
 
            git rev-list -n 1 v0.16 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^[      ]*[0-9]*[        ]*/* /"
+       Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `whats_new.rst` and re-run this line.
 
     2. Change "Current" to "vX.XX".
 
