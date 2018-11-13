@@ -9,6 +9,8 @@
            git rev-list -n 1 v0.16 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^[      ]*[0-9]*[        ]*/* /"
        Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `whats_new.rst` and re-run this line.
 
+       It's also worth `| wc -l`'ing the above command to get a "contributor count" for the release email.
+
     2. Change "Current" to "vX.XX".
 
   * Update doc versions on CircleCI:
