@@ -1,3 +1,6 @@
+Preparation and PyPi
+====================
+
   * Fix Milestone issues
 
   * Check CircleCI docs for latest dev version, make sure they look okay.
@@ -53,7 +56,8 @@
 
   * close milestone on GitHub
 
-**MNE-Python as Anaconda python environment**
+Anaconda
+========
 
   * download & extract `<architecture>-mne-<version>-npXpyY.tar.bz2` from https://binstar.org/uw-ilabs/mne 
 
@@ -71,7 +75,8 @@
 
   * upload resulting package-archives to binstar.org
 
-**Debian packaging**
+Debian
+======
 
 ```
 git clone ssh://git.debian.org/git/debian-med/python-mne.git # make sure your ssh key + ssh config is configured
