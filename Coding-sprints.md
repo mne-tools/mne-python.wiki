@@ -14,7 +14,7 @@ People present:
 - Alexandre Gramfort
 - Denis Engemann
 - Eric Larson
-- ...
+- Mainak Jas
 
 People remote:
 
