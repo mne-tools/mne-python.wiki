@@ -15,6 +15,7 @@ People present:
 - Denis Engemann
 - Eric Larson
 - Mainak Jas
+- Joan Massich
 
 People remote:
 
