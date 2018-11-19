@@ -22,17 +22,17 @@ Preparation, PyPi, website
 
   * Update doc versions on CircleCI:
 
-    1. In `mne-tools.github.io`, manually do:
+    1. In `mne-tools.github.io`, manually archive the current version and link the new version to stable (see [this PR](https://github.com/mne-tools/mne-tools.github.io/pull/13) to see how we transition from 0.16 to 0.17):
 
-           mkdir 0.18
-           mv 0.17/index.html 0.18/index.html
-           rmdir 0.17
-           cp -a stable 0.17
-           git add -a 0.17/*
+          ```sh
+          $ mv 0.16 0.17
+          $ git add 0.17 && git commit -am "create 0.17 index html"
+          $ git add 0.16/*
+          $ git commit -am "Archive 0.16"
+          ```
+    2. Update `doc/_templates/navbar.html` to add an entry (as done [here for 0.16](https://github.com/mne-tools/mne-python/pull/5175) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723))
 
-    2. Update `doc/_templates/navbar.html` to add an entry (as done [here](https://github.com/mne-tools/mne-python/pull/5175))
-
-  * Change the version number in `mne/__init__.py` and `circle.yml` to the latest release
+  * Change the version number in `mne/__init__.py` and `circle.yml` to the latest release (as done [here for 0.16](https://github.com/mne-tools/mne-python/commit/ff5dd47a45daa65884ccd8351cc6ba92218b9248) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723/commits/5d20f29ee0284c3dba5ee064ec7899dfdabcdc90))
 
   * Commit, push to ``upstream/master``
 
