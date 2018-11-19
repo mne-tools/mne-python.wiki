@@ -5,6 +5,10 @@ Preparation, PyPi, website
 
   * Check CircleCI docs for latest dev version, make sure they look okay.
 
+  * Run and ensure there are no errors:
+
+        python setup.py check --restructuredtext
+
   * Update `doc/whats_new.rst`:
 
     1. Add "Authors" section. Committer list can be generated using:
