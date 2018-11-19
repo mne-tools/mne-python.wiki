@@ -41,8 +41,11 @@ Preparation, PyPi, website
 
   * tag the verison (make sure that `origin` points to `mne-tools/mne-python`)
 
-      $ git tag x.xx
-      $ git push origin x.xx
+          ```sh
+          $ git tag x.xx
+          $ git push origin x.xx
+          ```
+
 
   * Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
