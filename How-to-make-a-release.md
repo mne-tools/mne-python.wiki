@@ -39,6 +39,11 @@ Preparation, PyPi, website
 
   * Bother Alex to push `mne-tools.github.io/stable` to `martinos.org/mne`
 
+  * tag the verison (make sure that `origin` points to `mne-tools/mne-python`)
+
+      $ git tag x.xx
+      $ git push origin x.xx
+
   * Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
   * Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
