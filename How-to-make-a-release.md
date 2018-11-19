@@ -3,7 +3,7 @@ Preparation, PyPi, website
 
   * Fix Milestone issues
 
-  * Check CircleCI docs for latest dev version, make sure they look okay.
+  * Check [CircleCI docs for latest dev version](https://mne-tools.github.io/dev/), make sure they look okay.
 
   * Update `doc/whats_new.rst`:
 
