@@ -23,6 +23,7 @@ Preparation, PyPi, website
           ```sh
           $ mv 0.16 0.17
           $ git add 0.17 && git commit -am "create 0.17 index html"
+          $ cp -a stable 0.16
           $ git add 0.16/*
           $ git commit -am "Archive 0.16"
           ```
