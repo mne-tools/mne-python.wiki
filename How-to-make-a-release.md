@@ -86,6 +86,7 @@ Annaconda (using conda-forge)
 =============================
 
 * Wait for conda-forge's bot to open a PR in https://github.com/conda-forge/mne-feedstock based on the github's release. (see [mne 0.16.1](https://github.com/conda-forge/mne-feedstock/pull/8) and [mne 0.17.0](https://github.com/conda-forge/mne-feedstock/pull/11) PRs)
+    - check [this comment](https://github.com/conda-forge/mne-feedstock/pull/11#issuecomment-440331962) to see how we tested the package before merging the PR into `mne-feedstock`. 
 
 Debian
 ======
