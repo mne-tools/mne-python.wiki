@@ -1,7 +1,7 @@
 2019 Sprint
 ===========
 
-Date: Somewhere around April 2019
+Date: Monday April 15 to Friday April 19.
 
 Location: Somewhere in Paris
 
