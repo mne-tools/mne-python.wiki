@@ -20,7 +20,14 @@ Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort]
 
 **Goal:** The aim of this project is to automate as much as possible processing of MEG datasets exposed in the newly created [MEG-BIDS format](https://www.biorxiv.org/content/early/2017/08/08/172684).
 
-Some MEG data available in BIDS format are available on OpenfMRI such as https://openfmri.org/dataset/ds000248/
+Some MEG data available in BIDS format are available on OpenNeuro such as [MNE sample data](https://openfmri.org/dataset/ds000248/) or [ds000117](https://openneuro.org/datasets/ds000117). [mne-bids](https://github.com/mne-tools/mne-bids) already converts existing datasets into BIDS format for MEG/EEG/iEEG data. However, there is only minimal support for processing the data already in BIDS format.
+
+### Subgoals:
+
+- read BIDS data into raw object, convert to evoked and compute grand average
+- query data using the BIDS filenames (see also [pybids](https://github.com/bids-standard/pybids))
+- automatic report generation and summary statistics of a BIDS folder using MNE report
+- integration of [mne-bids](https://github.com/mne-tools/mne-bids) I/O into MNE 
 
 # 1. Facilitate access to open EEG/MEG databases via the mne.datasets module
 
