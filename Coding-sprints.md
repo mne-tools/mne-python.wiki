@@ -16,6 +16,7 @@ People present:
 - Eric Larson
 - Mainak Jas
 - Joan Massich
+- Stefan Appelhoff (depending on funding, else remote)
 
 People remote:
 
