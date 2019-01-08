@@ -2,7 +2,7 @@
 
 and from PSF: http://python-gsoc.org/
 
-MNE-Python is planning to participate in the GSOC 2018 under the  Python Software Foundation (PSF) umbrella. Here is our list of potential projects.
+MNE-Python is planning to participate in the GSOC 2019 under the  Python Software Foundation (PSF) umbrella. Here is so-far our list of potential projects.
 
 
 ***
@@ -16,7 +16,7 @@ MNE-Python is planning to participate in the GSOC 2018 under the  Python Softwar
 
 Difficulty: medium (provided you know even MEG/EEG data analysis)
 
-Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL), [Mainak Jas](https://perso.telecom-paristech.fr/mjas/)
+Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner), [Mainak Jas](https://perso.telecom-paristech.fr/mjas/)
 
 **Goal:** The aim of this project is to automate as much as possible processing of MEG datasets exposed in the newly created [MEG-BIDS format](https://www.biorxiv.org/content/early/2017/08/08/172684).
 
@@ -48,25 +48,7 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 - Kymata Datasets (https://kymata-atlas.org/datasets). Current and archived EMEG measurement data, used to test hypotheses in the Kymata atlas. The participants are healthy human adults listening to the radio and/or watching films, and the data is comprised of (averaged) EEG and MEG sensor data and source current reconstructions.
 - http://www.brainsignals.de/ A website that lists a number of MEG datasets available for download.
 
-
-# 2. Improve 3D visualization in the Jupyter notebook using ipyvolume
-
-Difficulty: medium
-
-Possible Mentor: [Chris Holdgraf](https://bids.berkeley.edu/people/chris-holdgraf), [Jean-Remi King](https://sites.google.com/site/jeanremiking/)
-
-**Goal:** The aim of this project is to improve the visualization of 3D data in MNE when working in the Jupyter notebook.
-
-### Subgoals: 
-
-* 2D: We currently use matplotlib for 2D visualization. However matplotlib's backend can be slow and difficult to interact with. In particular, it remains slow and/or difficult to make [movies of moving topographies](https://martinos.org/mne/stable/auto_examples/visualization/make_report.html). One milestone would be to adapt the snapshots of [plot_evoked_topomap](https://martinos.org/mne/stable/generated/mne.viz.plot_evoked_topomap.html#mne.viz.plot_evoked_topomap) to sliding movies. An example of such enhancement based on [ipyvolume](http://ipyvolume.readthedocs.io/en/latest/) can be found [here](https://gist.github.com/kingjr/061f28265555ac97329d2c80132d1b57)
-![](https://files.gitter.im/mne-tools/mne-python/APGF/thumb/topo.gif)
-
-* 3D: We currently use Mayavi for 3D visualization, but the world of 3D visualization in the browser using WebGL is moving fast. The idea is to develop a working alternative to mayavi built on top of ipyvolume and ipywidgets. One approach would be to add an ipyvolume to the pysurfer package. An example of such enhancement can be found [here](https://gist.github.com/kingjr/cdadefbb5f522ab7450ead746dc0a5b2)
-
-![](https://media.giphy.com/media/l0HUoiKA0Rqp4pHJm/giphy.gif)
-
-# 3. Improve non-parametric statistical functions in MNE
+# 2. Improve API for statistical analysis in MNE
 
 Possible Mentor: [Mikolaj Magnuski](https://github.com/mmagnuski), [Alex Gramfort](https://github.com/agramfort), [Jean-Remi King](https://sites.google.com/site/jeanremiking/)
 
