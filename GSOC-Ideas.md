@@ -30,6 +30,7 @@ Some MEG data available in BIDS format are available on OpenNeuro such as [MNE s
 - query data using the BIDS filenames and sidecar files (see also [pybids](https://github.com/bids-standard/pybids))
 - automatic report generation and summary statistics of a BIDS folder using MNE report
 - integration of [mne-bids](https://github.com/mne-tools/mne-bids) I/O into MNE 
+- convert and upload MNE sample data to be BIDS compatible
 
 # 1. Facilitate access to open EEG/MEG databases via the mne.datasets module
 
