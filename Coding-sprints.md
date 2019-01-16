@@ -17,6 +17,7 @@ People present:
 - Mainak Jas
 - Joan Massich
 - Stefan Appelhoff (depending on funding, else remote)
+- David Sabbagh
 
 People remote:
 
