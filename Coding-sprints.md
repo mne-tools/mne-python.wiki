@@ -1,9 +1,9 @@
 2019 Sprint
 ===========
 
-Date: Monday April 15 to Friday April 19.
+Date: Monday April 22 to Friday April 26.
 
-Location: Somewhere in Paris
+Location: Facebook Office in Paris
 
 ```
 
