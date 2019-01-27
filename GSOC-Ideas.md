@@ -51,6 +51,6 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 
 # 2. Improve API for statistical analysis in MNE
 
-Possible Mentor: [Mikolaj Magnuski](https://github.com/mmagnuski), [Alex Gramfort](https://github.com/agramfort), [Jean-Remi King](https://sites.google.com/site/jeanremiking/), [Denis Engemann](www.denis-engemann.de), [Jona Sassenhagen]
+Possible Mentor: [Mikolaj Magnuski](https://github.com/mmagnuski), [Alex Gramfort](https://github.com/agramfort), [Jean-Remi King](https://sites.google.com/site/jeanremiking/), [Denis Engemann](www.denis-engemann.de), [Jona Sassenhagen]()
 
 Related issue: https://github.com/mne-tools/mne-python/issues/4859
