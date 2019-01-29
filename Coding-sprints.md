@@ -18,6 +18,7 @@ People present:
 - Joan Massich
 - Stefan Appelhoff (depending on funding, else remote)
 - David Sabbagh
+- Christian Kiefer
 
 People remote:
 
