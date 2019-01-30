@@ -20,6 +20,7 @@ People present:
 - David Sabbagh
 - Christian Kiefer
 - Britta Westner
+- Quentin Bertrand
 
 People remote:
 
