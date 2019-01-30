@@ -19,6 +19,7 @@ People present:
 - Stefan Appelhoff (depending on funding, else remote)
 - David Sabbagh
 - Christian Kiefer
+- Britta Westner
 
 People remote:
 
