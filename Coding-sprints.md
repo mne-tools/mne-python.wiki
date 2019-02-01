@@ -21,6 +21,7 @@ People present:
 - Christian Kiefer
 - Britta Westner
 - Quentin Bertrand
+- Thomas Moreau
 
 People remote:
 
