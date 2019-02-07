@@ -51,7 +51,7 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 
 # 2. Enhance statistical inference using linear regression in MNE
 
-Possible Mentor: [Mikolaj Magnuski](https://github.com/mmagnuski), [Alex Gramfort](https://github.com/agramfort), [Jean-Remi King](https://sites.google.com/site/jeanremiking/), [Denis Engemann](www.denis-engemann.de), [Jona Sassenhagen]()
+Possible Mentor: [Denis Engemann](www.denis-engemann.de), [Jona Sassenhagen](), [Mikolaj Magnuski](https://github.com/mmagnuski), [Alex Gramfort](https://github.com/agramfort), [Jean-Remi King](https://sites.google.com/site/jeanremiking/)
 
 **Goal** The aim of this GSOC is to extend the [linear regression](https://mne-tools.github.io/0.13/generated/mne.stats.linear_regression.html) functionality in MNE-Python. Currently the function is capable of handling flexible designs for encoding models. However documentation with examples for common designs in cognitive neuroscience, auxiliary code creating designs and inspecting models, as well as extended inference options are missing.
 
