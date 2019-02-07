@@ -49,8 +49,17 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 - Kymata Datasets (https://kymata-atlas.org/datasets). Current and archived EMEG measurement data, used to test hypotheses in the Kymata atlas. The participants are healthy human adults listening to the radio and/or watching films, and the data is comprised of (averaged) EEG and MEG sensor data and source current reconstructions.
 - http://www.brainsignals.de/ A website that lists a number of MEG datasets available for download.
 
-# 2. Improve API for statistical analysis in MNE
+# 2. Enhance statistical inference using linear regression in MNE
 
 Possible Mentor: [Mikolaj Magnuski](https://github.com/mmagnuski), [Alex Gramfort](https://github.com/agramfort), [Jean-Remi King](https://sites.google.com/site/jeanremiking/), [Denis Engemann](www.denis-engemann.de), [Jona Sassenhagen]()
 
-Related issue: https://github.com/mne-tools/mne-python/issues/4859
+**Goal** The aim of this GSOC is to extend the [linear regression](https://mne-tools.github.io/0.13/generated/mne.stats.linear_regression.html) functionality in MNE-Python. Currently the function is capable of handling flexible designs for encoding models. However documentation with examples for common designs in cognitive neuroscience, auxiliary code creating designs and inspecting models, as well as extended inference options are missing.
+
+### Subgoals
+
+- Regression models with complex designs can break assumptions of exchangeabilty. Simulation-based uncertainty estimation of model parameters, therefore, requires special care. We therefore shall implement options such as residual bootstrap and parametric bootstrap that both do not require to resample the data.
+- These strategies should be extended to work with spatiotemporal permutation tests.
+- Increasingly popular multi-level modeling allows one to combine predictors at different levels of observations (trials, subjects, sites, etc.). When no custom probability models are used and no regularizing priors have to be injected, this can often be implemented through interaction effects with categorical indicators and (weighted) least square regression. This would have the advantage of providing fast simultaneous computation of thousands of models. Hence, one major outcome will be to implement several common models for multi-level problems using tools currently available in NumPy, SciPy and MNE.
+- For more custom models, throughout this GSOC we want to provide examples of multi-level models with Bayesian Inference using probabilistic programming tools such as [Pymc3](https://pymc3.readthedocs.io/en/latest/) that can be easily compared to common reference models provided by the [lme4 R package](https://cran.r-project.org/web/packages/lme4/index.html).
+- A final element consists in tools that facilitate the restructuring of the MEG data to fit into the long table format commonly used with complex regression designs and multi-level modeling as well as visual inspection of model parameters and model predictions.
+- Validation should be performed against the LIMO dataset https://datashare.is.ed.ac.uk/handle/10283/2189?show=full which exposes hierarchical effects.
