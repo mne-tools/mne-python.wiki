@@ -22,6 +22,7 @@ People present:
 - Britta Westner
 - Quentin Bertrand
 - Thomas Moreau
+- Jona Sassenhagen
 
 People remote:
 
