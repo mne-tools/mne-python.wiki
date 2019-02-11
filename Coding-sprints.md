@@ -25,6 +25,7 @@ People present:
 - Jona Sassenhagen
 - Marijn van Vliet
 - Kostia Maksymenko
+- Stefan Repplinger
 
 People remote:
 
