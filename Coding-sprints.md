@@ -24,6 +24,7 @@ People present:
 - Thomas Moreau
 - Jona Sassenhagen
 - Marijn van Vliet
+- Kostia Maksymenko
 
 People remote:
 
@@ -43,3 +44,4 @@ Anything in the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - Unification of beamformer and MNE rank computations [#5690](https://github.com/mne-tools/mne-python/issues/5690)
 - Improve dynamic rank handling in movement compensation [#4676](https://github.com/mne-tools/mne-python/issues/4676)
 - Picking channels from data without preload [taking care of #1766](https://github.com/mne-tools/mne-python/issues/1766)
+- Simulation module, see[#5058](https://github.com/mne-tools/mne-python/issues/5058)
