@@ -23,6 +23,7 @@ People present:
 - Quentin Bertrand
 - Thomas Moreau
 - Jona Sassenhagen
+- Marijn van Vliet
 
 People remote:
 
