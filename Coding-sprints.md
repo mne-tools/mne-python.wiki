@@ -29,7 +29,7 @@ People present:
 
 People remote:
 
-- ...
+- Clemens Brunner (limited availability)
 
 Topics
 ------
