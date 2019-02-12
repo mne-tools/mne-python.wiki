@@ -38,7 +38,7 @@ Anything in the open issues : https://github.com/mne-tools/mne-python/issues?sta
 
 - Working with template anatomy with EEG data see https://github.com/mne-tools/mne-python/issues/5665#issuecomment-438348881
 - BIDS related features
-- visualization
+- visualization (e.g. [#5907](https://github.com/mne-tools/mne-python/issues/5907))
 - Potentially replacing the "standard electrode position files" with unifying code, see [#5269](https://github.com/mne-tools/mne-python/issues/5269)
 - Working on layouts / montages / digitizations?, see [#5472](https://github.com/mne-tools/mne-python/pull/5472) and [#3893](https://github.com/mne-tools/mne-python/issues/3893)
 - Work on plotting of MEG data relative to head, see [#5471](https://github.com/mne-tools/mne-python/issues/5471)
