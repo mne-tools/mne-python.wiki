@@ -30,6 +30,7 @@ People present:
 People remote:
 
 - Clemens Brunner (limited availability)
+- Nathalie Gayraud
 
 Topics
 ------
