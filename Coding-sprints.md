@@ -26,6 +26,7 @@ People present:
 - Marijn van Vliet
 - Kostia Maksymenko
 - Stefan Repplinger
+- Guillaume Dumas
 
 People remote:
 
