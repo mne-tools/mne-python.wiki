@@ -27,6 +27,7 @@ People present:
 - Kostia Maksymenko
 - Stefan Repplinger
 - Guillaume Dumas
+- Teon Brooks (tentative yes)
 
 People remote:
 
