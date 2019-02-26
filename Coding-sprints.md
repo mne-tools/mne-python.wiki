@@ -28,6 +28,7 @@ People present:
 - Stefan Repplinger
 - Guillaume Dumas
 - Teon Brooks (tentative yes)
+- Guillaume Favelier
 
 People remote:
 
