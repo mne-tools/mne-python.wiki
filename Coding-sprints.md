@@ -11,6 +11,7 @@ Location: Facebook Office in Paris
 
 People present:
 
+- Jean-Remi King
 - Alexandre Gramfort
 - Denis Engemann
 - Eric Larson
