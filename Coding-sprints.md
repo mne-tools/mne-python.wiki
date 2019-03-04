@@ -5,9 +5,7 @@ Date: Monday April 22 to Friday April 26.
 
 Location: Facebook Office in Paris
 
-```
-
-```
+------
 
 People present:
 
@@ -43,6 +41,7 @@ Topics
 Anything in the open issues : https://github.com/mne-tools/mne-python/issues?state=open
 
 - Working with template anatomy with EEG data see https://github.com/mne-tools/mne-python/issues/5665#issuecomment-438348881
+- Establishing a CoC (adopt SciPy's?)
 - BIDS related features
 - visualization (e.g. [#5907](https://github.com/mne-tools/mne-python/issues/5907))
 - Potentially replacing the "standard electrode position files" with unifying code, see [#5269](https://github.com/mne-tools/mne-python/issues/5269)
