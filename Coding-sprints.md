@@ -53,4 +53,4 @@ Anything in the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - Picking channels from data without preload [taking care of #1766](https://github.com/mne-tools/mne-python/issues/1766)
 - Simulation module, see [#5058](https://github.com/mne-tools/mne-python/issues/5058)
 - Inverse solution validation, see [#5680](https://github.com/mne-tools/mne-python/issues/5680)
-- Maybe out of scope, but if anyone is interested in adding features to [MNELAB](https://github.com/cbrnr/mnelab) I'd be happy to lead this activity
+- Maybe out of scope, but if anyone is interested in adding features to [MNELAB](https://github.com/cbrnr/mnelab) I (@cbrnr) would be happy to lead this activity
