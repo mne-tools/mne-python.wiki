@@ -45,7 +45,7 @@ Anything in the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - BIDS related features
 - visualization (e.g. [#5907](https://github.com/mne-tools/mne-python/issues/5907))
 - Potentially replacing the "standard electrode position files" with unifying code, see [#5269](https://github.com/mne-tools/mne-python/issues/5269)
-- Working on layouts / montages / digitizations?, see [#5472](https://github.com/mne-tools/mne-python/pull/5472) and [#3893](https://github.com/mne-tools/mne-python/issues/3893)
+- Working on layouts / montages / digitizations?, see [#5472](https://github.com/mne-tools/mne-python/pull/5472),  [#3893](https://github.com/mne-tools/mne-python/issues/3893), and [#5836](https://github.com/mne-tools/mne-python/pull/5836)
 - Work on plotting of MEG data relative to head, see [#5471](https://github.com/mne-tools/mne-python/issues/5471)
 - Unification of beamformer and MNE rank computations [#5690](https://github.com/mne-tools/mne-python/issues/5690)
 - Improve dynamic rank handling in movement compensation [#4676](https://github.com/mne-tools/mne-python/issues/4676)
