@@ -54,4 +54,5 @@ Anything in the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - Simulation module, see [#5058](https://github.com/mne-tools/mne-python/issues/5058)
 - Inverse solution validation, see [#5680](https://github.com/mne-tools/mne-python/issues/5680)
 - Maybe out of scope, but if anyone is interested in adding features to [MNELAB](https://github.com/cbrnr/mnelab) I (@cbrnr) would be happy to lead this activity
-- Add support for OpenMeeg
+- Add support for OpenMEEG
+- Kubernetes/dask/joblib
