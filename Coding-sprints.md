@@ -56,3 +56,4 @@ Anything in the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - Maybe out of scope, but if anyone is interested in adding features to [MNELAB](https://github.com/cbrnr/mnelab) I (@cbrnr) would be happy to lead this activity
 - Add support for OpenMEEG
 - Scale (Kubernetes/dask/joblib) and quantify scaling performance
+- Pipeline unification: create flow chart, think about `mne-study-template` and `MNE-biomag`
