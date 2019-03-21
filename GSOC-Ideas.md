@@ -77,6 +77,7 @@ Example of NutmegTrip's source-time-frequency mode in action (click for link to 
 [![NutmegTrip source-time-frequency viewer example](https://i.ytimg.com/vi/xKdjZZphdNc/maxresdefault.jpg)](https://www.youtube.com/watch?v=xKdjZZphdNc)
 
 ### Subgoals
-- extend source time series (4-D) viewer created by Mainak Jas
+- extend source time series (4-D) viewer created by Mainak Jas to a time-frequency (5-D) viewer
 - capability to output source map animations directly as GIFs
+- ability to plot on 3D rendered brains not necessary at this stage, but would be helpful if it is written such that it can be extended in the future
 - extra credit: plot corresponding EEG/MEG topography at selected time point. (Not in video, but this can be done in NutmegTrip as well – very useful as a sanity check for source results.)
