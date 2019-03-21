@@ -58,4 +58,4 @@ Anything in the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - Add support for OpenMEEG
 - Scale (Kubernetes/dask/joblib) and quantify scaling performance
 - Pipeline unification: create flow chart, think about `mne-study-template` and `MNE-biomag`
-- @drammock will mostly focus on docs: #6030, #6000, #5961, #5937, #5944
+- @drammock will mostly focus on docs: [#6030](https://github.com/mne-tools/mne-python/issues/6030), [#6000](https://github.com/mne-tools/mne-python/issues/6000), [#5961](https://github.com/mne-tools/mne-python/issues/5961), [#5937](https://github.com/mne-tools/mne-python/pull/5944), [#5944](https://github.com/mne-tools/mne-python/issues/5937)
