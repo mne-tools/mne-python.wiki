@@ -29,6 +29,7 @@ People present:
 - Yann Beauxis
 - Teon Brooks (tentative yes)
 - Guillaume Favelier
+- Dan McCloy
 
 People remote:
 
@@ -57,3 +58,4 @@ Anything in the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - Add support for OpenMEEG
 - Scale (Kubernetes/dask/joblib) and quantify scaling performance
 - Pipeline unification: create flow chart, think about `mne-study-template` and `MNE-biomag`
+- @drammock will mostly focus on docs: #6030, #6000, #5961, #5937, #5944
