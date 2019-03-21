@@ -78,6 +78,7 @@ Example of NutmegTrip's source-time-frequency mode in action (click for link to 
 
 ### Subgoals
 - extend source time series (4-D) viewer created by Mainak Jas to a time-frequency (5-D) viewer
+- Allow plotting surface data in volume using cortical ribbon (see closed glass brain PR: https://github.com/mne-tools/mne-python/pull/4496)
 - capability to output source map animations directly as GIFs
 - ability to plot on 3D rendered brains not necessary at this stage, but would be helpful if it is written such that it can be extended in the future
 - extra credit: plot corresponding EEG/MEG topography at selected time point. (Not in video, but this can be done in NutmegTrip as well – very useful as a sanity check for source results.)
