@@ -71,12 +71,12 @@ Possible Mentor: [Mainak Jas](https://perso.telecom-paristech.fr/mjas/), [Britta
 
 
 **Goal**
-Implement viewer for interactive visualization of volumetric source-time-frequency (5-D) maps on MRI slices (orthogonal 2D viewer). NutmegTrip (written by Sarang Dalal) provides similar functionality in Matlab in conjunction with FieldTrip.
+Implement viewer for interactive visualization of volumetric source-time-frequency (5-D) maps on MRI slices (orthogonal 2D viewer). [NutmegTrip](https://github.com/fieldtrip/fieldtrip/tree/master/contrib/nutmegtrip) (written by Sarang Dalal) provides similar functionality in Matlab in conjunction with FieldTrip.
 
 Example of NutmegTrip's source-time-frequency mode in action (click for link to YouTube):
 [![NutmegTrip source-time-frequency viewer example](https://i.ytimg.com/vi/xKdjZZphdNc/maxresdefault.jpg)](https://www.youtube.com/watch?v=xKdjZZphdNc)
 
 ### Subgoals
 - extend source time series (4-D) viewer created by Mainak Jas
-- Capability to output source map animations directly as GIFs
-- extra credit: plot corresponding EEG/MEG topography at selected time point. (Not in video, but this can be done in NutmegTrip as well – very useful as a sanity check for a given activation.)
+- capability to output source map animations directly as GIFs
+- extra credit: plot corresponding EEG/MEG topography at selected time point. (Not in video, but this can be done in NutmegTrip as well – very useful as a sanity check for source results.)
