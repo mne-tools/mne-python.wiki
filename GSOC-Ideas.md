@@ -63,3 +63,18 @@ Possible Mentor: [Denis Engemann](www.denis-engemann.de), [Jona Sassenhagen](), 
 - For more custom models, throughout this GSOC we want to provide examples of multi-level models with Bayesian Inference using probabilistic programming tools such as [Pymc3](https://pymc3.readthedocs.io/en/latest/) that can be easily compared to common reference models provided by the [lme4 R package](https://cran.r-project.org/web/packages/lme4/index.html).
 - A final element consists in tools that facilitate the restructuring of the MEG data to fit into the long table format commonly used with complex regression designs and multi-level modeling as well as visual inspection of model parameters and model predictions.
 - Validation should be performed against the LIMO dataset https://datashare.is.ed.ac.uk/handle/10283/2189?show=full which exposes hierarchical effects.
+
+
+# 3. Implement source-time-frequency visualization of brain activation data
+
+Possible Mentor: [Mainak Jas](https://perso.telecom-paristech.fr/mjas/), [Britta Westner](https://github.com/britta-wstnr), [Sarang Dalal](https://cfin.au.dk/nemo), [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+
+
+**Goal**
+Implement viewer for interactive visualization of volumetric source-time-frequency maps on MRI slices (orthogonal 2D viewer). NutmegTrip (written by Sarang Dalal) provides similar functionality in Matlab in conjunction with FieldTrip.
+
+[Example of NutmegTrip's source-time-frequency mode in action (YouTube)](https://www.youtube.com/watch?v=xKdjZZphdNc)
+
+### Subgoals
+- Capability to output source map animations directly as GIFs
+- extra credit: plot corresponding EEG/MEG topography at selected time point. (Not in video, but this can be done in NutmegTrip as well – very useful as a sanity check for a given activation.)
