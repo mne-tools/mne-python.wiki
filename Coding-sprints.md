@@ -30,6 +30,8 @@ People present:
 - Teon Brooks (tentative yes)
 - Guillaume Favelier
 - Dan McCloy
+- Samuel Deslauriers-Gauthier
+- Ivana Kojcic
 
 People remote:
 
