@@ -43,8 +43,6 @@ Topics
 
 Anything in the open issues : https://github.com/mne-tools/mne-python/issues?state=open
 
-- Working with template anatomy with EEG data see https://github.com/mne-tools/mne-python/issues/5665#issuecomment-438348881
-- Establishing a CoC (adopt SciPy's?)
 - Work out eLORETA units [#6049](https://github.com/mne-tools/mne-python/issues/6049)
 - BIDS related features
 - visualization (e.g. [#5907](https://github.com/mne-tools/mne-python/issues/5907))
