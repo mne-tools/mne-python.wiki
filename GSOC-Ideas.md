@@ -24,7 +24,7 @@ The aim of this project is to automate as much as possible processing of MEG dat
 
 BIDS is a new standard for naming neuroimaging files and describing associated metadata in plaintext files. Adopting this format will facilitate interoperability with other software packages and lower the barrier for sharing data publicly and between labs.
 
-Some MEG data available in BIDS format are available on OpenNeuro such as [MNE sample data](https://openfmri.org/dataset/ds000248/) or [ds000117](https://openneuro.org/datasets/ds000117). [mne-bids](https://github.com/mne-tools/mne-bids) already converts existing datasets into BIDS format for MEG/EEG/iEEG data. However, there is only minimal support for processing the data already in BIDS format.
+Some MEG data available in BIDS format are available on OpenNeuro such as [MNE sample data](https://openfmri.org/dataset/ds000248/) or [ds000117](https://openneuro.org/datasets/ds000117). [mne-bids](https://github.com/mne-tools/mne-bids) already converts existing datasets into BIDS format for MEG/EEG/iEEG data. See also [biscuit](https://github.com/Macquarie-MEG-Research/Biscuit) for a GUI. However, there is only minimal support for processing the data already in BIDS format.
 
 ### Subgoals:
 
