@@ -18,7 +18,9 @@ Difficulty: medium (provided you know even MEG/EEG data analysis)
 
 Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner), [Mainak Jas](https://perso.telecom-paristech.fr/mjas/)
 
-**Goal:** The aim of this project is to automate as much as possible processing of MEG datasets exposed in the newly created [MEG-BIDS format](https://www.biorxiv.org/content/early/2017/08/08/172684).
+## Goal
+
+The aim of this project is to automate as much as possible processing of MEG datasets exposed in the newly created [MEG-BIDS format](https://www.biorxiv.org/content/early/2017/08/08/172684).
 
 BIDS is a new standard for naming neuroimaging files and describing associated metadata in plaintext files. Adopting this format will facilitate interoperability with other software packages and lower the barrier for sharing data publicly and between labs.
 
@@ -34,15 +36,19 @@ Some MEG data available in BIDS format are available on OpenNeuro such as [MNE s
 
 # 1. Facilitate access to open EEG/MEG databases via the mne.datasets module
 
-Difficulty: medium
+Difficulty:
+- Medium
 
-Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL),
+Possible mentors:
+- [Denis Engemann](https://github.com/dengemann)
+- [Alex Gramfort](https://github.com/agramfort)
+- [Eric Larson](https://github.com/larsoner)
 
 ## Goal:
 
 The aim of this project is to improve the access to open EEG/MEG databases via the mne.datasets module, in other works improve our dataset fetchers. There is physionet, but much more. Having a consistent API to access multiple data source would be great.
 
-### Subgoals: 
+### Subgoals
 
 See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/mne-tools/mne-python/issues/3585 for some ideas, or:
 
@@ -53,9 +59,16 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 
 # 2. Enhance statistical inference using linear regression in MNE
 
-Possible Mentor: [Denis Engemann](www.denis-engemann.de), [Jona Sassenhagen](), [Mikolaj Magnuski](https://github.com/mmagnuski), [Alex Gramfort](https://github.com/agramfort), [Jean-Remi King](https://sites.google.com/site/jeanremiking/)
+Possible Mentors:[
+- [Denis Engemann](www.denis-engemann.de)
+- [Jona Sassenhagen]()
+- [Mikolaj Magnuski](https://github.com/mmagnuski)
+- [Alex Gramfort](https://github.com/agramfort)
+- [Jean-Remi King](https://sites.google.com/site/jeanremiking/)
 
-**Goal** The aim of this GSOC is to extend the [linear regression](https://mne-tools.github.io/0.13/generated/mne.stats.linear_regression.html) functionality in MNE-Python. Currently the function is capable of handling flexible designs for encoding models. However documentation with examples for common designs in cognitive neuroscience, auxiliary code for easily creating designs, inspecting models, as well as extended inference options are missing.
+## Goal
+
+The aim of this GSOC is to extend the [linear regression](https://mne-tools.github.io/0.13/generated/mne.stats.linear_regression.html) functionality in MNE-Python. Currently the function is capable of handling flexible designs for encoding models. However documentation with examples for common designs in cognitive neuroscience, auxiliary code for easily creating designs, inspecting models, as well as extended inference options are missing.
 
 ### Subgoals
 
@@ -69,16 +82,26 @@ Possible Mentor: [Denis Engemann](www.denis-engemann.de), [Jona Sassenhagen](), 
 
 # 3. Implement source-time-frequency visualization of brain activation data
 
-Possible Mentor: [Mainak Jas](https://perso.telecom-paristech.fr/mjas/), [Britta Westner](https://github.com/britta-wstnr), [Sarang Dalal](https://cfin.au.dk/nemo), [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+Difficulty:
+- Medium (requires visualization and time-frequency analysis knowledge)
 
+Possible mentors:
+- [Mainak Jas](https://perso.telecom-paristech.fr/mjas/)
+- [Britta Westner](https://github.com/britta-wstnr)
+- [Sarang Dalal](https://cfin.au.dk/nemo)
+- [Denis Engemann](https://github.com/dengemann)
+- [Alex Gramfort](https://github.com/agramfort)
+- [Eric Larson](https://github.com/larsoner)
 
-**Goal**
+## Goal
+
 Implement viewer for interactive visualization of volumetric source-time-frequency (5-D) maps on MRI slices (orthogonal 2D viewer). [NutmegTrip](https://github.com/fieldtrip/fieldtrip/tree/master/contrib/nutmegtrip) (written by Sarang Dalal) provides similar functionality in Matlab in conjunction with FieldTrip.
 
 Example of NutmegTrip's source-time-frequency mode in action (click for link to YouTube):
 [![NutmegTrip source-time-frequency viewer example](https://i.ytimg.com/vi/xKdjZZphdNc/maxresdefault.jpg)](https://www.youtube.com/watch?v=xKdjZZphdNc)
 
 ### Subgoals
+
 - extend source time series (4-D) viewer created by Mainak Jas to a time-frequency (5-D) viewer
 - Allow plotting surface data in volume using cortical ribbon (see closed glass brain PR: https://github.com/mne-tools/mne-python/pull/4496)
 - capability to output source map animations directly as GIFs
@@ -87,11 +110,18 @@ Example of NutmegTrip's source-time-frequency mode in action (click for link to 
 
 # 4. Implement cloud computing backend for processing
 
-Possible Mentor: [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+Possible mentors:
+- [Alex Gramfort](https://github.com/agramfort)
+- [Eric Larson](https://github.com/larsoner)
 
-Difficulty: hard (requires cloud computing and Python knowledge)
+Difficulty:
+- Hard (requires cloud computing and Python knowledge)
 
-Goal: Currently, cloud computing with M/EEG data requires multiple manual steps, including remote environment setup, data transfer, monitoring of remote jobs, and retrieval of output data/results. These steps are usually not specific to the analysis of interest, and thus should be something that can be taken care of by MNE.
+## Goal
+
+Currently, cloud computing with M/EEG data requires multiple manual steps, including remote environment setup, data transfer, monitoring of remote jobs, and retrieval of output data/results. These steps are usually not specific to the analysis of interest, and thus should be something that can be taken care of by MNE.
+
+### Subgoals
 
 - Leverage `dask` and `joblib` or other libs to allow simple integration with MNE processing steps. Ideally this would be achieved in practice by:
   - One-time (or per-project) setup steps, setting up host keys, access tokens, etc.
