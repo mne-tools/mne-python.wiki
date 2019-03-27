@@ -64,7 +64,7 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 
 # 2. Enhance statistical inference using linear regression in MNE
 
-Possible Mentors:[
+Possible Mentors:
 - [Denis Engemann](www.denis-engemann.de)
 - [Jona Sassenhagen]()
 - [Mikolaj Magnuski](https://github.com/mmagnuski)
