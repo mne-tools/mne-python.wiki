@@ -15,7 +15,7 @@ People present:
 - Eric Larson
 - Mainak Jas
 - Joan Massich
-- Stefan Appelhoff (depending on funding, else remote)
+- Stefan Appelhoff
 - David Sabbagh
 - Christian Kiefer
 - Britta Westner
