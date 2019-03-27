@@ -14,9 +14,14 @@ MNE-Python is planning to participate in the GSOC 2019 under the  Python Softwar
 
 # 0. Write a BIDS application for standard ERP/ERF analysis from sensor analysis to source space
 
-Difficulty: medium (provided you know even MEG/EEG data analysis)
+Difficulty:
+- Medium (provided you know even MEG/EEG data analysis)
 
-Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner), [Mainak Jas](https://perso.telecom-paristech.fr/mjas/)
+Possible mentors:
+- [Denis Engemann](https://github.com/dengemann)
+- [Alex Gramfort](https://github.com/agramfort)
+- [Eric Larson](https://github.com/larsoner)
+- [Mainak Jas](https://perso.telecom-paristech.fr/mjas/)
 
 ## Goal
 
