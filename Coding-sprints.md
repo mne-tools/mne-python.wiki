@@ -32,6 +32,7 @@ People present:
 - Dan McCloy
 - Samuel Deslauriers-Gauthier
 - Ivana Kojcic
+- Oleh Kozynets
 
 People remote:
 
