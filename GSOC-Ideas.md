@@ -126,5 +126,5 @@ Currently, cloud computing with M/EEG data requires multiple manual steps, inclu
 - Leverage `dask` and `joblib` or other libs to allow simple integration with MNE processing steps. Ideally this would be achieved in practice by:
   - One-time (or per-project) setup steps, setting up host keys, access tokens, etc.
   - In code, switch to cloud computing rather than local computing via a simple change of `n_jobs` parameter, and/or context manager like `with use_dask(...): ...`.
-- Develop a (short as possible) example that shows people how to run a minimal task remotely.
+- Develop a (short as possible) example that shows people how to run a minimal task remotely, including setting up access, cluster, nodes, etc.
 - Adapt MNE-biomag-group-demo code to use cloud computing (optionally, based on config) rather than local resources.
