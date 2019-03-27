@@ -88,6 +88,7 @@ Example of NutmegTrip's source-time-frequency mode in action (click for link to 
 Possible Mentor: [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
 
 **Goal**
+
 Currently, cloud computing with M/EEG data requires multiple manual steps, including remote environment setup, data transfer, monitoring of remote jobs, and retrieval of output data/results. These steps are usually not specific to the analysis of interest, and thus should be something that can be taken care of by MNE.
 
 - Leverage `dask` and `joblib` or other libs to allow simple integration with MNE processing steps. Ideally this would be achieved in practice by:
