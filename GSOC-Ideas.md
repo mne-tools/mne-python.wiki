@@ -82,3 +82,16 @@ Example of NutmegTrip's source-time-frequency mode in action (click for link to 
 - capability to output source map animations directly as GIFs
 - ability to plot on 3D rendered brains not necessary at this stage, but would be helpful if it is written such that it can be extended in the future
 - extra credit: plot corresponding EEG/MEG topography at selected time point. (Not in video, but this can be done in NutmegTrip as well – very useful as a sanity check for source results.)
+
+# 4. Implement cloud computing backend for processing
+
+Possible Mentor: [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+
+**Goal**
+Currently, cloud computing with M/EEG data requires multiple manual steps, including remote environment setup, data transfer, monitoring of remote jobs, and retrieval of output data/results. These steps are usually not specific to the analysis of interest, and thus should be something that can be taken care of by MNE.
+
+- Leverage `dask` and `joblib` or other libs to allow simple integration with MNE processing steps. Ideally this would be achieved in practice by:
+  - One-time (or per-project) setup steps, setting up host keys, access tokens, etc.
+  - In code, switch to cloud computing rather than local computing via a simple change of `n_jobs` parameter, and/or context manager like `with use_dask(...): ...`.
+- Develop a (short as possible) example that shows people how to run a minimal task remotely.
+- Adapt MNE-biomag-group-demo code to use cloud computing (optionally, based on config) rather than local resources.
