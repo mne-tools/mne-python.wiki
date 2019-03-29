@@ -33,7 +33,7 @@ People present:
 - Samuel Deslauriers-Gauthier
 - Ivana Kojcic
 - Oleh Kozynets
-- Olivier Pallanca
+
 
 People remote:
 
