@@ -33,13 +33,13 @@ People present:
 - Samuel Deslauriers-Gauthier
 - Ivana Kojcic
 - Oleh Kozynets
+- Nathalie Gayraud
+
 
 
 People remote:
 
 - Clemens Brunner (limited availability)
-- Nathalie Gayraud
-
 Topics
 ------
 
