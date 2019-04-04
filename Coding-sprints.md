@@ -27,7 +27,7 @@ People present:
 - Stefan Repplinger
 - Guillaume Dumas
 - Yann Beauxis
-- Teon Brooks (tentative yes)
+- Teon Brooks
 - Guillaume Favelier
 - Dan McCloy
 - Samuel Deslauriers-Gauthier
