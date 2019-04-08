@@ -66,7 +66,7 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 
 Possible Mentors:
 - [Denis Engemann](www.denis-engemann.de)
-- [Jona Sassenhagen]()
+- [Jona Sassenhagen](https://jona-sassenhagen.github.io/cv/)
 - [Mikolaj Magnuski](https://github.com/mmagnuski)
 - [Alex Gramfort](https://github.com/agramfort)
 - [Jean-Remi King](https://sites.google.com/site/jeanremiking/)
