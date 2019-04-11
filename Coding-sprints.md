@@ -26,7 +26,6 @@ People present:
 - Kostia Maksymenko
 - Stefan Repplinger
 - Guillaume Dumas
-- Yann Beauxis
 - Teon Brooks
 - Guillaume Favelier
 - Dan McCloy
