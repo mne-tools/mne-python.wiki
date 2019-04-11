@@ -20,7 +20,7 @@ People present:
 - Christian Kiefer
 - Britta Westner
 - Quentin Bertrand
-- Thomas Moreau
+- Vladimir Litvak
 - Jona Sassenhagen
 - Marijn van Vliet
 - Kostia Maksymenko
