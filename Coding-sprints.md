@@ -15,7 +15,7 @@ People present:
 - Eric Larson
 - Mainak Jas, Massachusetts General Hospital
 - Joan Massich
-- Stefan Appelhoff
+- Stefan Appelhoff, Max Planck Institute for Human Development
 - David Sabbagh, INRIA
 - Christian Kiefer
 - Britta Westner
