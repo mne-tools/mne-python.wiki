@@ -15,7 +15,7 @@ People present:
 - Eric Larson, University of Washington, Seattle, WA USA
 - Mainak Jas, Massachusetts General Hospital
 - Joan Massich
-- Stefan Appelhoff, Max Planck Institute for Human Development
+- Stefan Appelhoff, Max Planck Institute for Human Development, Berlin, Germany
 - David Sabbagh, INRIA
 - Christian Kiefer
 - Britta Westner
