@@ -21,7 +21,7 @@ People present:
 - Christian Kiefer
 - Britta Westner
 - Quentin Bertrand
-- Vladimir Litvak
+- Vladimir Litvak, UCL Queen Square Institute of Neurology, London, UK
 - Jona Sassenhagen
 - Marijn van Vliet, Aalto University, Espoo, Finland
 - Kostia Maksymenko
