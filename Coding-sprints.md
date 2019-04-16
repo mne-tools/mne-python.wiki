@@ -4,8 +4,9 @@
 Date: Monday April 22 to Friday April 26.
 
 Location: Facebook Office in Paris
-Time: 9:45 am on Monday in front of the building: 8 rue Ménars, 75002. The following days will likely start at 9h, with a break fast until 9:20 - but we'll confirm this together on monday
 ------
+Time: 9:45 am on Monday in front of the building: 8 rue Ménars, 75002. The following days will likely start at 9h, with a break fast until 9:20 - but we'll confirm this together on monday
+
 
 People present:
 
