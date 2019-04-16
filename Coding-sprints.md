@@ -12,7 +12,7 @@ People present:
 - Jean-Remi King, CNRS / FAIR
 - Alexandre Gramfort
 - Denis Engemann
-- Eric Larson
+- Eric Larson, University of Washington, Seattle, WA USA
 - Mainak Jas, Massachusetts General Hospital
 - Joan Massich
 - Stefan Appelhoff, Max Planck Institute for Human Development
