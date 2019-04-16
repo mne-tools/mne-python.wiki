@@ -10,29 +10,29 @@ Location: Facebook Office in Paris
 People present:
 
 - Jean-Remi King, CNRS / FAIR
-- Alexandre Gramfort
-- Denis Engemann
+- Alexandre Gramfort, Inria, France
+- Denis Engemann, Inria, France
 - Eric Larson, University of Washington, Seattle, WA USA
-- Mainak Jas, Massachusetts General Hospital
-- Joan Massich
+- Mainak Jas, Harvard, Massachusetts General Hospital, USA
+- Joan Massich, Inria, France
 - Stefan Appelhoff, Max Planck Institute for Human Development, Berlin, Germany
-- David Sabbagh, INRIA
-- Christian Kiefer
-- Britta Westner
-- Quentin Bertrand
-- Vladimir Litvak
-- Jona Sassenhagen
-- Marijn van Vliet
-- Kostia Maksymenko
-- Stefan Repplinger
-- Guillaume Dumas
+- David Sabbagh, Inria, France
+- Christian Kiefer, Jülich Research Center, Germany
+- Britta Westner, Aarhus Univ., Danmark
+- Quentin Bertrand, Inria, France
+- Vladimir Litvak, Univ. College London
+- Jona Sassenhagen, Goethe-University Frankfurt, Germany
+- Marijn van Vliet, Aalto Univ., Finland
+- Kostia Maksymenko, Inria, France
+- Stefan Repplinger, Die Otto-von-Guericke-Universität Magdeburg, Germany
+- Guillaume Dumas, Pasteur, France
 - Teon Brooks, Mozilla
-- Guillaume Favelier
+- Guillaume Favelier, Inria, France
 - Dan McCloy, University of Washington, Seattle, WA, USA
-- Samuel Deslauriers-Gauthier
-- Ivana Kojcic
-- Oleh Kozynets
-- Nathalie Gayraud
+- Samuel Deslauriers-Gauthier, Inria, France
+- Ivana Kojcic, Inria, France
+- Oleh Kozynets, Inria, France
+- Nathalie Gayraud, Inria, France
 
 
 
