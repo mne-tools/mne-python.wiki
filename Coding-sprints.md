@@ -26,7 +26,7 @@ People present:
 - Kostia Maksymenko
 - Stefan Repplinger
 - Guillaume Dumas
-- Teon Brooks
+- Teon Brooks, Mozilla
 - Guillaume Favelier
 - Dan McCloy
 - Samuel Deslauriers-Gauthier
