@@ -28,7 +28,7 @@ People present:
 - Guillaume Dumas
 - Teon Brooks, Mozilla
 - Guillaume Favelier
-- Dan McCloy
+- Dan McCloy, University of Washington, Seattle, WA, USA
 - Samuel Deslauriers-Gauthier
 - Ivana Kojcic
 - Oleh Kozynets
