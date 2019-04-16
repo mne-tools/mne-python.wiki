@@ -14,7 +14,7 @@ People present:
 - Alexandre Gramfort
 - Denis Engemann
 - Eric Larson, University of Washington, Seattle, WA USA
-- Mainak Jas, Massachusetts General Hospital
+- Mainak Jas, Massachusetts General Hospital, Boston, USA
 - Joan Massich
 - Stefan Appelhoff, Max Planck Institute for Human Development, Berlin, Germany
 - David Sabbagh, INRIA
