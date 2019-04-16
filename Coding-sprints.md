@@ -13,7 +13,7 @@ People present:
 - Alexandre Gramfort
 - Denis Engemann
 - Eric Larson
-- Mainak Jas
+- Mainak Jas, Massachusetts General Hospital
 - Joan Massich
 - Stefan Appelhoff
 - David Sabbagh
