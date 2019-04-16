@@ -9,7 +9,7 @@ Location: Facebook Office in Paris
 
 People present:
 
-- Jean-Remi King
+- Jean-Remi King, CNRS / FAIR
 - Alexandre Gramfort
 - Denis Engemann
 - Eric Larson
