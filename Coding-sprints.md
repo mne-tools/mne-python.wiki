@@ -24,7 +24,7 @@ People present:
 - Jona Sassenhagen
 - Marijn van Vliet
 - Kostia Maksymenko
-- Stefan Repplinger, Otto von Guericke University Magdeburg, Germany
+- Stefan Repplinger, Otto von Guericke University, Magdeburg, Germany
 - Guillaume Dumas
 - Teon Brooks, Mozilla
 - Guillaume Favelier
