@@ -16,7 +16,7 @@ People present:
 - Mainak Jas, Massachusetts General Hospital
 - Joan Massich
 - Stefan Appelhoff
-- David Sabbagh
+- David Sabbagh, INRIA
 - Christian Kiefer
 - Britta Westner
 - Quentin Bertrand
