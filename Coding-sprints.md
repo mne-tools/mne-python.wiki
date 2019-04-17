@@ -8,33 +8,33 @@ Location: Facebook Office in Paris
 Time: 9:45 am on Monday in front of the building: 8 rue Ménars, 75002. The following days will likely start at 9h, with a break fast until 9:20 - but we'll confirm this together on monday
 
 
-People present:
+People present (including Monday):
 
 - Jean-Remi King, CNRS / FAIR
-- Alexandre Gramfort
-- Denis Engemann
+- Alexandre Gramfort, Inria, France
+- Denis Engemann, Inria, France
 - Eric Larson, University of Washington, Seattle, WA USA
 - Mainak Jas, Massachusetts General Hospital, Boston, USA
-- Joan Massich
+- Joan Massich, Inria, France
 - Stefan Appelhoff, Max Planck Institute for Human Development, Berlin, Germany
-- David Sabbagh, INRIA
 - Christian Kiefer, Forschungszentrum Jülich GmbH, Jülich, Germany
 - Britta Westner, Aarhus University, Aarhus, Denmark
-- Quentin Bertrand
-- Vladimir Litvak, UCL Queen Square Institute of Neurology, London, UK
-- Jona Sassenhagen
+- Quentin Bertrand, Inria, France
+- Jona Sassenhagen, Goethe-University Frankfurt, Germany
 - Marijn van Vliet, Aalto University, Espoo, Finland
-- Kostia Maksymenko
+- Kostia Maksymenko, Inria, France
 - Stefan Repplinger, Otto von Guericke University, Magdeburg, Germany
 - Teon Brooks, Mozilla
-- Guillaume Favelier
+- Guillaume Favelier, Inria, France
 - Dan McCloy, University of Washington, Seattle, WA, USA
-- Samuel Deslauriers-Gauthier
-- Ivana Kojcic
-- Oleh Kozynets
-- Nathalie Gayraud
+- Samuel Deslauriers-Gauthier, Inria, France
+- Ivana Kojcic, Inria, France
+- Oleh Kozynets, Inria, France
+- Nathalie Gayraud, Inria, France
 
+People present (not Monday):
 
+- Vladimir Litvak, UCL Queen Square Institute of Neurology, London, UK
 
 People remote:
 
