@@ -19,7 +19,7 @@ People present:
 - Stefan Appelhoff, Max Planck Institute for Human Development, Berlin, Germany
 - David Sabbagh, INRIA
 - Christian Kiefer, Forschungszentrum Jülich GmbH, Jülich, Germany
-- Britta Westner
+- Britta Westner, Aarhus University, Aarhus, Denmark
 - Quentin Bertrand
 - Vladimir Litvak, UCL Queen Square Institute of Neurology, London, UK
 - Jona Sassenhagen
