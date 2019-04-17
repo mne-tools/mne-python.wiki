@@ -18,7 +18,7 @@ People present:
 - Joan Massich
 - Stefan Appelhoff, Max Planck Institute for Human Development, Berlin, Germany
 - David Sabbagh, INRIA
-- Christian Kiefer
+- Christian Kiefer, Forschungszentrum Jülich GmbH, Jülich, Germany
 - Britta Westner
 - Quentin Bertrand
 - Vladimir Litvak, UCL Queen Square Institute of Neurology, London, UK
