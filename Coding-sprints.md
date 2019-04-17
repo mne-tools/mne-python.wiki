@@ -26,7 +26,6 @@ People present:
 - Marijn van Vliet, Aalto University, Espoo, Finland
 - Kostia Maksymenko
 - Stefan Repplinger, Otto von Guericke University, Magdeburg, Germany
-- Guillaume Dumas
 - Teon Brooks, Mozilla
 - Guillaume Favelier
 - Dan McCloy, University of Washington, Seattle, WA, USA
@@ -40,6 +39,8 @@ People present:
 People remote:
 
 - Clemens Brunner (limited availability)
+- Guillaume Dumas & Yann Beauxis, Institut Pasteur
+
 Topics
 ------
 
