@@ -19,7 +19,6 @@ People present (including Monday):
 - Stefan Appelhoff, Max Planck Institute for Human Development, Berlin, Germany
 - Christian Kiefer, Forschungszentrum Jülich GmbH, Jülich, Germany
 - Britta Westner, Aarhus University, Aarhus, Denmark
-- Quentin Bertrand, Inria, France
 - Jona Sassenhagen, Goethe-University Frankfurt, Germany
 - Marijn van Vliet, Aalto University, Espoo, Finland
 - Kostia Maksymenko, Inria, France
@@ -34,6 +33,7 @@ People present (including Monday):
 
 People present (not Monday):
 
+- Quentin Bertrand, Inria, France
 - Vladimir Litvak, UCL Queen Square Institute of Neurology, London, UK
 
 People remote:
