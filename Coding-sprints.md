@@ -40,6 +40,7 @@ People remote:
 
 - Clemens Brunner (limited availability)
 - Guillaume Dumas & Yann Beauxis, Institut Pasteur
+- Alexander Kovrig, OpenSatori
 
 Topics
 ------
