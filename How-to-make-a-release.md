@@ -37,6 +37,8 @@ Preparation, PyPi, website
 
   * After CircleCI completes, check https://mne-tools.github.io/dev and https://mne-tools.github.io/stable
 
+  * Squash all commits between the last release and the current one to a single commit for https://github.com/mne-tools/mne-tools.github.io (imperative to keep repos size manageable)
+
   * Bother Alex to push `mne-tools.github.io/stable` to `martinos.org/mne`
 
   * Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
