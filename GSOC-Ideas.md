@@ -14,6 +14,8 @@ MNE-Python is planning to participate in the GSOC 2019 under the  Python Softwar
 
 # 0. Write a BIDS application for standard ERP/ERF analysis from sensor analysis to source space
 
+**in progress, see: https://github.com/sappelhoff/gsoc2019**
+
 Difficulty:
 - Medium (provided you know even MEG/EEG data analysis)
 
