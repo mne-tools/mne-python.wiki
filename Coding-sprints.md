@@ -24,6 +24,11 @@ People present:
 - Alex Rockhill, MGH Psychiatry, USA
 - Olaf Hauk, Cambridge, USA
 
+Topics
+------
+
+Please add issues or ideas here: https://github.com/mne-tools/mne-python/projects/5.
+
 2019 Sprint (summer)
 ===========
 
