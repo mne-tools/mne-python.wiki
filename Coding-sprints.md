@@ -1,4 +1,30 @@
-2019 Sprint
+2019 Sprint (fall)
+===========
+
+- **Location:** Marine Biological Laboratory, Woods Hole, MA
+- **Dates:** Monday, 30th September -- Friday, 4th October
+- **Accommodation + meals:** 
+    - Paid by the participants, $970 (single occupancy) or $686 (double occupancy)
+    - Meals include: Dinner arrival day (Monday); Breakfast, Lunch, Dinner each full day; Breakfast, Lunch departure day (Friday).
+
+People present:
+
+- Mainak Jas, Martinos Center, USA
+- Lorenz Esch, Martinos Center, USA
+- Matti Hämäläinen, Martinos Center, USA
+- John Samuelsson, Martinos Center, USA
+- Noam Peled, Martinos Center, USA
+- Sheraz Khan, Martinos Center, USA
+- Padma Sundaram, Martinos Center, USA
+- Kaisu Lankinen, Martinos Center, USA
+- Samu Taulu, UW, USA
+- Eric Larson, UW, USA
+- Alex Gramfort, Inria, France
+- Denis Engemann, Inria, France
+- Alex Rockhill, MGH Psychiatry, USA
+- Olaf Hauk, Cambridge, USA
+
+2019 Sprint (summer)
 ===========
 
 Date: Monday April 22 to Friday April 26.
