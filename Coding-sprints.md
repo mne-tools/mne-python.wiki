@@ -9,7 +9,7 @@
 
 People present:
 
-- Mainak Jas, Martinos Center, USA
+- Mainak Jas, Martinos Center, USA (topics: BIDS related stuff, realtime stuff, and anything else)
 - Lorenz Esch, Martinos Center, USA
 - Matti Hämäläinen, Martinos Center, USA
 - John Samuelsson, Martinos Center, USA
@@ -27,7 +27,7 @@ People present:
 Topics
 ------
 
-Please add issues or ideas here: https://github.com/mne-tools/mne-python/projects/5.
+Please add issues or ideas here: https://github.com/mne-tools/mne-python/projects/5; or against your name above.
 
 2019 Sprint (summer)
 ===========
