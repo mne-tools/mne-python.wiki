@@ -22,7 +22,7 @@ People present:
 - Alex Gramfort, Inria, France
 - Denis Engemann, Inria, France
 - Alex Rockhill, MGH Psychiatry, USA
-- Olaf Hauk, Cambridge, USA
+- Olaf Hauk, Cambridge, UK
 
 Topics
 ------
