@@ -28,6 +28,7 @@ Topics
 ------
 
 Please add issues or ideas here: https://github.com/mne-tools/mne-python/projects/5; or against your name above.
+Gitter channel: https://gitter.im/mne-tools/code-sprint-2019-woodshole
 
 2019 Sprint (summer)
 ===========
