@@ -6,6 +6,7 @@
 - **Accommodation + meals:** 
     - Paid by the participants, $970 (single occupancy) or $686 (double occupancy)
     - Meals include: Dinner arrival day (Monday); Breakfast, Lunch, Dinner each full day; Breakfast, Lunch departure day (Friday).
+- **Gitter channel:** https://gitter.im/mne-tools/code-sprint-2019-woodshole
 
 People present:
 
@@ -29,7 +30,7 @@ Topics
 
 Please add issues or ideas here: https://github.com/mne-tools/mne-python/projects/5; or against your name above.
 
-Gitter channel: https://gitter.im/mne-tools/code-sprint-2019-woodshole
+Preparation: Read the [contributing guide](https://martinos.org/mne/stable/contributing.html)
 
 2019 Sprint (summer)
 ===========
