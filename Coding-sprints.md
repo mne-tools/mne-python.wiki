@@ -15,7 +15,7 @@ People present:
 - Matti Hämäläinen, Martinos Center, USA
 - John Samuelsson, Martinos Center, USA
 - Noam Peled, Martinos Center, USA
-- Sheraz Khan, Martinos Center, USA
+- Sheraz Khan, Martinos Center, USA (Remote visualization and cloud computing)
 - Padma Sundaram, Martinos Center, USA
 - Kaisu Lankinen, Martinos Center, USA
 - Samu Taulu, UW, USA
