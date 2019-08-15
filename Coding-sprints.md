@@ -17,6 +17,7 @@ People present:
 - Noam Peled, Martinos Center, USA
 - Sheraz Khan, Martinos Center, USA (Remote visualization and cloud computing)
 - Padma Sundaram, Martinos Center, USA
+- Fahimeh Mamashli, Martinos Center, USA
 - Kaisu Lankinen, Martinos Center, USA
 - Samu Taulu, UW, USA
 - Eric Larson, UW, USA
@@ -24,6 +25,8 @@ People present:
 - Denis Engemann, Inria, France
 - Alex Rockhill, MGH Psychiatry, USA
 - Olaf Hauk, Cambridge, UK
+- John Mosher, UTH, USA
+- Luke Bloy, CHOP, USA
 
 Preparation
 ------
