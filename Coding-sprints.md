@@ -10,7 +10,7 @@
 
 People present:
 
-- Mainak Jas, Martinos Center, USA (topics: BIDS related stuff, realtime stuff, and anything else)
+- Mainak Jas, Martinos Center, USA (topics: [mne-bids](https://github.com/mne-tools/mne-bids), [mne-realtime](https://github.com/mne-tools/mne-realtime), [mne-neuron](https://github.com/jasmainak/mne-neuron) and anything else)
 - Lorenz Esch, Martinos Center, USA
 - Matti Hämäläinen, Martinos Center, USA
 - John Samuelsson, Martinos Center, USA
