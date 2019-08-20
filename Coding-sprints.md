@@ -31,7 +31,7 @@ People present:
 Preparation
 ------
 - Read the [contributing guide](https://martinos.org/mne/stable/contributing.html) and have a development environment ready
-- Decide on a topic and add it here: https://github.com/mne-tools/mne-python/projects/5; or against your name above.
+- Decide on a topic and add it here: https://github.com/orgs/mne-tools/projects/1; or against your name above.
 A good starting point is the [Github issues page](https://github.com/mne-tools/mne-python/issues?q=is%3Aissue+is%3Aopen). For new contributors, pick one easy and one medium difficulty topic.
 
 2019 Sprint (summer)
