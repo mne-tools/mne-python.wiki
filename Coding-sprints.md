@@ -8,7 +8,7 @@
     - Meals include: Dinner arrival day (Monday); Breakfast, Lunch, Dinner each full day; Breakfast, Lunch departure day (Friday).
 - **Gitter channel:** https://gitter.im/mne-tools/code-sprint-2019-woodshole
 
-People present:
+People present (confirmed):
 
 - Mainak Jas, Martinos Center, USA (topics: [mne-bids](https://github.com/mne-tools/mne-bids/projects/6), [mne-study-template](https://github.com/mne-tools/mne-study-template/projects/2), [mne-realtime](https://github.com/mne-tools/mne-realtime), [mne-neuron](https://github.com/jasmainak/mne-neuron) and anything else)
 - Lorenz Esch, Martinos Center, USA
@@ -19,14 +19,16 @@ People present:
 - Padma Sundaram, Martinos Center, USA
 - Fahimeh Mamashli, Martinos Center, USA
 - Kaisu Lankinen, Martinos Center, USA
+- Kathryn Macadams, MGH Psychiatry, USA
+- Alex Rockhill, MGH Psychiatry, USA
 - Samu Taulu, UW, USA
 - Eric Larson, UW, USA
 - Alex Gramfort, Inria, France
 - Denis Engemann, Inria, France
-- Alex Rockhill, MGH Psychiatry, USA
 - Olaf Hauk, Cambridge, UK
 - John Mosher, UTH, USA
 - Luke Bloy, CHOP, USA
+- Simona Temereanca, Brown University, USA
 
 Preparation
 ------
