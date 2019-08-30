@@ -30,12 +30,7 @@ People present (confirmed):
 - Luke Bloy, CHOP, USA
 - Simona Temereanca, Brown University, USA
 
-Preparation
-------
-- "Watch" the repository you are contributing to on github
-- Read the [contributing guide](https://martinos.org/mne/stable/contributing.html) and have a development environment ready
-- Decide on a topic and add it here: https://github.com/orgs/mne-tools/projects/1; or against your name above.
-A good starting point is the [Github issues page](https://github.com/mne-tools/mne-python/issues?q=is%3Aissue+is%3Aopen). For new contributors, pick one easy and one medium difficulty topic.
+Preparation: see this [google doc](https://docs.google.com/document/d/10A3YRbLIZ2j2sPalW6UNhKdPgMWpsm0P0lgsoGtP6UI/edit?usp=sharing)
 
 2019 Sprint (summer)
 ===========
