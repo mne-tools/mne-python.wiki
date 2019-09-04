@@ -23,6 +23,7 @@ People present (confirmed):
 - Alex Rockhill, MGH Psychiatry, USA
 - Samu Taulu, UW, USA
 - Eric Larson, UW, USA
+- Dan McCloy, UW, USA
 - Alex Gramfort, Inria, France
 - Denis Engemann, Inria, France
 - Olaf Hauk, Cambridge, UK
