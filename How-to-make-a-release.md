@@ -16,6 +16,11 @@ Preparation, PyPi, website
 
     2. Change "Current" to "vX.XX".
 
+       ```diff
+       -.. include:: changes/latest.inc
+       +.. include:: changes/0.19.inc
+       ```
+
   * Update doc versions on CircleCI:
     1. squash all the commits since the last release
          ```sh
