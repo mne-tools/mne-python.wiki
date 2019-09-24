@@ -16,9 +16,23 @@ Preparation, PyPi, website
 
     2. Change "Current" to "vX.XX".
 
+       ```sh
+       mv latest.inc 0.19.inc
+       ```
+       in `doc/wahts_new.rst`:
        ```diff
        -.. include:: changes/latest.inc
        +.. include:: changes/0.19.inc
+       ```
+       in `0.19.inc`
+       ```diff
+       -.. _current:
+       +.. _changes_0_19:
+
+       -Current (0.19.dev0)
+       --------------------
+       +Version 0.19
+       +------------
        ```
 
   * Update doc versions on CircleCI:
