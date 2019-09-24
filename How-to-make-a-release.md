@@ -70,14 +70,19 @@ Preparation, PyPi, website
 
   * Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
 
-  * Do `python setup.py sdist` to create a .tar.gz in the `dist/` directory.
+  * Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
 
-  * Untar and test it
+  * Test it e.g. with
+    ```
+    $ pip uninstall mne
+    $ pip install dist/mne-0.19.0-py3-none-any.whl
+    ...
+    $ pushd ~; python -c "import mne; mne.sys_info()" | grep mne; popd
+    mne:           0.19.0
+    ```
 
-  * Upload to PyPi with
+  * Upload to PyPi with `twine upload dist/*`
 
-        python setup.py sdist register upload
-  
   * Checkout `master` branch, and make the following changes:
 
     1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
