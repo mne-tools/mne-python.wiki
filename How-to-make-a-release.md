@@ -21,6 +21,7 @@ Preparation, PyPi, website
          ```sh
          $ git reset --soft 3c7b371fc5
          $ git commit -am "0.19 Squash"
+         $ git push origin master -f
          ```
 
     2. In `mne-tools.github.io`, manually archive the current version and link the new version to stable (see [this PR](https://github.com/mne-tools/mne-tools.github.io/pull/13) to see how we transition from 0.16 to 0.17):
