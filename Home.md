@@ -1,7 +1,10 @@
-Welcome to the mne-python wiki
-=====================================
+# Welcome to the mne-python wiki!
 
-Homepage http://martinos.org/mne
+## Homepage
+
+- https://mne.tools/stable  (latest release)
+- https://mne.tools/dev  (current master)
+
 
 [[MNE python features wish list]]
 
@@ -15,7 +18,6 @@ MNE python [[Paris-Saclay-Software-Project]]
 
 [[Coding sprints]]
 
-Troubleshooting
-===============
+# Troubleshooting
 
 [[Matplotlib and IPython related issues]]
