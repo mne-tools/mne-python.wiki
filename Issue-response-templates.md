@@ -8,7 +8,7 @@
 
 # Canned responses
 
-## usage question
+## no usage questions
 
 This is not a bug or feature request, it is a question about usage. Please use the [MNE mailing list](http://mail.nmr.mgh.harvard.edu/mailman/listinfo/mne_analysis) or the [gitter channel](https://gitter.im/mne-tools/mne-python) for such questions.
 
