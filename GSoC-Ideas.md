@@ -44,7 +44,7 @@ Medium (requires knowledge of M/EEG data)
 
 ### Goal
 
-The aim of this project is to improve the access to open EEG/MEG databases via the mne.datasets module, in other words, improve our dataset fetchers. There is physionet, but much more. Having a consistent API to access multiple data source would be great.
+The aim of this project is to improve the access to open EEG/MEG databases via the `mne.datasets` module, in other words, improve our dataset fetchers. There is physionet, but much more. Having a consistent API to access multiple data source would be great.
 
 ### Subgoals
 
