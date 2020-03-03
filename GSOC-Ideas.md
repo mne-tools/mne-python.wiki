@@ -7,7 +7,7 @@ Required reading:
 - [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 - https://python-gsoc.org/
 
-> Note: If you are not currently pursuing research activities in MEG or EEG and do not use or do not plan to use MNE-Python for your own research our GSOC might not be for you. Our projects all require domain-specific interest and are not simple coding jobs.
+> Note: If you are not currently pursuing research activities in MEG or EEG and do not use or do not plan to use MNE-Python for your own research, our GSoC might not be for you. Our projects all require domain-specific interest and are not simple coding jobs.
 
 
 # 1. Facilitate access to open EEG/MEG databases
