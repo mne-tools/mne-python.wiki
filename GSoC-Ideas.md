@@ -35,17 +35,18 @@ We list some potential project ideas below, but we welcome other ideas that coul
 
 ## 1. Facilitate access to open EEG/MEG databases
 
-Difficulty:
-- Medium (requires knowledge of M/EEG data)
+### Difficulty
 
-Possible mentors
-- [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+Medium (requires knowledge of M/EEG data)
+
+### Possible mentors
+[Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
 
 ### Goal
 
 The aim of this project is to improve the access to open EEG/MEG databases via the mne.datasets module, in other words, improve our dataset fetchers. There is physionet, but much more. Having a consistent API to access multiple data source would be great.
 
-#### Subgoals
+### Subgoals
 
 See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/mne-tools/mne-python/issues/3585 for some ideas, or:
 
@@ -57,11 +58,13 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 
 ## 2. Source-time-frequency visualization of brain data
 
-Difficulty:
-- Medium (requires visualization and time-frequency analysis knowledge)
+### Difficulty
 
-Possible mentors:
-- [Mainak Jas](https://perso.telecom-paristech.fr/mjas/), [Britta Westner](https://github.com/britta-wstnr), [Sarang Dalal](https://cfin.au.dk/nemo), [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+Medium (requires visualization and time-frequency analysis knowledge)
+
+### Possible mentors
+
+[Mainak Jas](https://perso.telecom-paristech.fr/mjas/), [Britta Westner](https://github.com/britta-wstnr), [Sarang Dalal](https://cfin.au.dk/nemo), [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
 
 ### Goal
 
@@ -70,7 +73,7 @@ Implement viewer for interactive visualization of volumetric source-time-frequen
 Example of NutmegTrip's source-time-frequency mode in action (click for link to YouTube):
 [![NutmegTrip source-time-frequency viewer example](https://i.ytimg.com/vi/xKdjZZphdNc/maxresdefault.jpg)](https://www.youtube.com/watch?v=xKdjZZphdNc)
 
-#### Subgoals
+### Subgoals
 
 - extend source time series (4-D) viewer created by Mainak Jas to a time-frequency (5-D) viewer
 - Allow plotting surface data in volume using cortical ribbon (see closed glass brain PR: https://github.com/mne-tools/mne-python/pull/4496)
@@ -80,17 +83,19 @@ Example of NutmegTrip's source-time-frequency mode in action (click for link to 
 
 ## 3. Facilitate cloud computing
 
-Possible mentors:
-- [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+### Possible mentors
 
-Difficulty:
-- Hard (requires cloud computing and Python knowledge)
+[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+
+### Difficulty
+
+Hard (requires cloud computing and Python knowledge)
 
 ### Goal
 
 Currently, cloud computing with M/EEG data requires multiple manual steps, including remote environment setup, data transfer, monitoring of remote jobs, and retrieval of output data/results. These steps are usually not specific to the analysis of interest, and thus should be something that can be taken care of by MNE.
 
-#### Subgoals
+### Subgoals
 
 - Leverage `dask` and `joblib` or other libs to allow simple integration with MNE processing steps. Ideally this would be achieved in practice by:
   - One-time (or per-project) setup steps, setting up host keys, access tokens, etc.
@@ -100,11 +105,13 @@ Currently, cloud computing with M/EEG data requires multiple manual steps, inclu
 
 ## 4. Coregistration / 3D viewer
 
-Difficulty:
-- Medium (requires refactoring of code and user interaction testing)
+### Difficulty
 
-Possible mentors:
-- [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+Medium (requires refactoring of code and user interaction testing)
+
+### Possible mentors
+
+[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
 
 ### Goal
 
@@ -114,7 +121,7 @@ Possible mentors:
 
 However, it is limited by being tied to Mayavi, Traits, and TraitsUI. We should make the code more general so that we can switch to more sustainable backends (e.g., PyVista).
 
-#### Subgoals
+### Subgoals
 
 We can refactor and improve things in several (mostly) separable steps:
 
