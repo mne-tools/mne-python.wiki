@@ -76,7 +76,7 @@ Currently, cloud computing with M/EEG data requires multiple manual steps, inclu
 # 4. Coregistration / 3D viewer
 
 Difficulty:
-- Medium (refactoring of code and user interaction testing)
+- Medium (requires refactoring of code and user interaction testing)
 
 Possible mentors:
 - [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
