@@ -5,7 +5,7 @@ and from PSF: http://python-gsoc.org/
 MNE-Python is planning to participate in the GSOC 2020 under the  Python Software Foundation (PSF) umbrella. Here is so far our list of potential projects.
 
 
-    If you are not currently pursuing research activities in MEG or EEG and do not use or do not plan to use MNE-Python for your own research our GSOC might not be for you. Our projects all require domain-specific interest and are not simple coding jobs.**
+> Note: If you are not currently pursuing research activities in MEG or EEG and do not use or do not plan to use MNE-Python for your own research our GSOC might not be for you. Our projects all require domain-specific interest and are not simple coding jobs.**
 
 
 # 0. Write a BIDS application for standard ERP/ERF analysis from sensor analysis to source space
