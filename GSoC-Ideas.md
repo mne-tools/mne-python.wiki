@@ -129,3 +129,25 @@ We can refactor and improve things in several (mostly) separable steps:
 2. GUI elements to use PyQt5 (rather than TraitsUI/pyface)
 3. 3D plotting to use our abstracted 3D viz functions rather than Mayavi
 4. Implement a PyVista backend
+
+
+## 5. Integrate MNE and OpenMEEG via its python binding
+
+### Difficulty
+
+Medium (requires working with C++ bindings)
+
+### Possible mentors
+
+[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+
+### Goal
+
+`OpenMEEG <http://openmeeg.github.io>`__ is a state-of-the art solver for forward modeling in the field of brain imaging with MEG/EEG. It solves numerically partial differential equations (PDE). It is written in C++ with Python bindings written in ``SWIG <https://github.com/openmeeg/openmeeg>``__. The ambition of the project is to integrate OpenMEEG into MNE offering to MNE the ability to solve more forward problems (cortical mapping, intracranial recordings, etc.).
+
+### Subgoals
+
+- Revamp Python bindings (remove useless functions, check memory managements, etc.)
+- Write example scripts for OpenMEEG that automatically generate web pages [as for MNE]( https://mne.tools/stable/auto_examples/index.html)
+- Package OpenMEEG for Debian/Ubuntu
+- Update [the continuous integration system](https://ci.inria.fr/openmeeg/)
