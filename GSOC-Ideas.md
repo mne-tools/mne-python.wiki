@@ -11,7 +11,7 @@ MNE-Python is planning to participate in the GSOC 2020 under the  Python Softwar
 # 1. Facilitate access to open EEG/MEG databases
 
 Difficulty:
-- Medium
+- Medium (requires knowledge of M/EEG data)
 
 Possible mentors
 - [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
