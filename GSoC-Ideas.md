@@ -31,6 +31,8 @@ For modes of communication see our [getting help](https://mne.tools/dev/overview
 
 # Project ideas
 
+We list some potential project ideas below, but we welcome other ideas that could fit within the scope of the project!
+
 ## 1. Facilitate access to open EEG/MEG databases
 
 Difficulty:
