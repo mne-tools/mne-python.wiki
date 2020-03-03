@@ -131,7 +131,7 @@ We can refactor and improve things in several (mostly) separable steps:
 4. Implement a PyVista backend
 
 
-## 5. Integrate MNE and OpenMEEG via improved Python bindings
+## 5. Integrate MNE via improved Python bindings
 
 ### Difficulty
 
