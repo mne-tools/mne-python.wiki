@@ -1,9 +1,11 @@
-**Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
+# MNE-Python
 
-and from PSF: http://python-gsoc.org/
+[MNE-Python](https://mne.tools/dev/) is planning to participate in the GSOC 2020 under the 🐍 Python Software Foundation (PSF) umbrella. Here is so far our list of potential projects.
 
-MNE-Python is planning to participate in the GSOC 2020 under the  Python Software Foundation (PSF) umbrella. Here is so far our list of potential projects.
+Required reading:
 
+- [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
+- https://python-gsoc.org/
 
 > Note: If you are not currently pursuing research activities in MEG or EEG and do not use or do not plan to use MNE-Python for your own research our GSOC might not be for you. Our projects all require domain-specific interest and are not simple coding jobs.
 
