@@ -8,7 +8,7 @@ MNE-Python is planning to participate in the GSOC 2020 under the  Python Softwar
 > Note: If you are not currently pursuing research activities in MEG or EEG and do not use or do not plan to use MNE-Python for your own research our GSOC might not be for you. Our projects all require domain-specific interest and are not simple coding jobs.**
 
 
-# 1. Facilitate access to open EEG/MEG databases via the mne.datasets module
+# 1. Facilitate access to open EEG/MEG databases
 
 Difficulty:
 - Medium
@@ -32,7 +32,7 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 - http://www.brainsignals.de/ A website that lists a number of MEG datasets available for download.
 - BNCI Horizon (http://bnci-horizon-2020.eu/database/data-sets) has several BCI datasets
 
-# 2. Implement source-time-frequency visualization of brain activation data
+# 2. Source-time-frequency visualization of brain data
 
 Difficulty:
 - Medium (requires visualization and time-frequency analysis knowledge)
