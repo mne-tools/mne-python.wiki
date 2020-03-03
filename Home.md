@@ -5,19 +5,14 @@
 - https://mne.tools/stable  (latest release)
 - https://mne.tools/dev  (current master)
 
+## Pages
 
-[[MNE python features wish list]]
+- MNE-Python [[GSOC-ideas]]
 
-MNE python [[GSOC-ideas]]
+- MNE-Python [[Paris-Saclay-Software-Project]]
 
-MNE python [[Paris-Saclay-Software-Project]]
+- [[MNE python useful code snippets and gists]]
 
-[[MNE python useful code snippets and gists]]
+- [[Coding sprints]]
 
-[[How to make a release]]
-
-[[Coding sprints]]
-
-# Troubleshooting
-
-[[Matplotlib and IPython related issues]]
+- [[How to make a release]]
