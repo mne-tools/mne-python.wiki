@@ -5,7 +5,7 @@
 - https://mne.tools/stable  (latest release)
 - https://mne.tools/dev  (current master)
 
-## Pages
+## Frequently-used pages
 
 - MNE-Python [[GSOC-ideas]]
 
