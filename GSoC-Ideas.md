@@ -143,7 +143,7 @@ Medium (requires working with C++ bindings)
 
 ### Goal
 
-`OpenMEEG <http://openmeeg.github.io>`__ is a state-of-the art solver for forward modeling in the field of brain imaging with MEG/EEG. It solves numerically partial differential equations (PDE). It is written in C++ with Python bindings written in ``SWIG <https://github.com/openmeeg/openmeeg>``__. The ambition of the project is to integrate OpenMEEG into MNE offering to MNE the ability to solve more forward problems (cortical mapping, intracranial recordings, etc.).
+[OpenMEEG](http://openmeeg.github.io) is a state-of-the art solver for forward modeling in the field of brain imaging with MEG/EEG. It solves numerically partial differential equations (PDE). It is written in C++ with Python bindings written in [SWIG](https://github.com/openmeeg/openmeeg). The ambition of the project is to integrate OpenMEEG into MNE offering to MNE the ability to solve more forward problems (cortical mapping, intracranial recordings, etc.).
 
 ### Subgoals
 
