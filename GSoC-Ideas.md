@@ -40,7 +40,7 @@ We list some potential project ideas below, but we welcome other ideas that coul
 Medium (requires knowledge of M/EEG data)
 
 ### Possible mentors
-[Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+[Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner), [Daniel McCloy](https://github.com/drammock)
 
 ### Goal
 
