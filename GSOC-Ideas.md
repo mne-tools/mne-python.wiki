@@ -13,10 +13,8 @@ MNE-Python is planning to participate in the GSOC 2020 under the  Python Softwar
 Difficulty:
 - Medium
 
-Possible mentors:
-- [Denis Engemann](https://github.com/dengemann)
-- [Alex Gramfort](https://github.com/agramfort)
-- [Eric Larson](https://github.com/larsoner)
+Possible mentors
+- [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
 
 ## Goal:
 
@@ -38,12 +36,7 @@ Difficulty:
 - Medium (requires visualization and time-frequency analysis knowledge)
 
 Possible mentors:
-- [Mainak Jas](https://perso.telecom-paristech.fr/mjas/)
-- [Britta Westner](https://github.com/britta-wstnr)
-- [Sarang Dalal](https://cfin.au.dk/nemo)
-- [Denis Engemann](https://github.com/dengemann)
-- [Alex Gramfort](https://github.com/agramfort)
-- [Eric Larson](https://github.com/larsoner)
+- [Mainak Jas](https://perso.telecom-paristech.fr/mjas/), [Britta Westner](https://github.com/britta-wstnr), [Sarang Dalal](https://cfin.au.dk/nemo), [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
 
 ## Goal
 
@@ -63,8 +56,7 @@ Example of NutmegTrip's source-time-frequency mode in action (click for link to 
 # 3. Facilitate cloud computing
 
 Possible mentors:
-- [Alex Gramfort](https://github.com/agramfort)
-- [Eric Larson](https://github.com/larsoner)
+- [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
 
 Difficulty:
 - Hard (requires cloud computing and Python knowledge)
@@ -83,15 +75,19 @@ Currently, cloud computing with M/EEG data requires multiple manual steps, inclu
 
 # 4. Coregistration / 3D viewer
 
+Difficulty:
+- Medium (refactoring of code and user interaction testing)
+
+Possible mentors:
+- [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+
+## Goal
+
 `mne coreg` is an excellent tool for coregistration:
 
 ![mne coreg](mne_coreg.png)
 
-However, it is limited by being tied to Mayavi, Traits, and TraitsUI.
-
-## Goal
-
-We should make the code more general so that we can switch to more sustainable backends (e.g., PyVista).
+However, it is limited by being tied to Mayavi, Traits, and TraitsUI. We should make the code more general so that we can switch to more sustainable backends (e.g., PyVista).
 
 ### Subgoals
 
