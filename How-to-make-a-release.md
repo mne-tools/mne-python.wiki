@@ -1,11 +1,11 @@
 Preparation, PyPi, website
 ==========================
 
-  * Fix Milestone issues
+  1. Fix Milestone issues
 
-  * Check [CircleCI docs for latest dev version](https://mne-tools.github.io/dev/), make sure they look okay and that [they were built/green](https://circleci.com/gh/mne-tools/mne-python/tree/master).
+  2. Check [CircleCI docs for latest dev version](https://mne-tools.github.io/dev/), make sure they look okay and that [they were built/green](https://circleci.com/gh/mne-tools/mne-python/tree/master).
 
-  * Update `doc/whats_new.rst`:
+  3. Update `doc/whats_new.rst`:
 
     1. Add "Authors" section. Committer list can be generated using:
 
@@ -19,7 +19,7 @@ Preparation, PyPi, website
 
     4. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
 
-  * Update doc versions on CircleCI:
+  4. Update doc versions on CircleCI:
     1. squash all the commits since the last release (look at [CircleCI commits](https://github.com/mne-tools/mne-tools.github.io/commits/master) to find the right hash)
          ```sh
          $ git reset --soft 3c7b371fc5
@@ -42,21 +42,19 @@ Preparation, PyPi, website
 
         In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
 
-  * Commit, push to ``upstream/master``
+  5. Commit, push to ``upstream/master``
 
-  * After CircleCI completes, check https://mne-tools.github.io/dev and https://mne-tools.github.io/stable
+  6. After CircleCI completes, check https://mne-tools.github.io/dev and https://mne-tools.github.io/stable
 
-  * Squash all commits between the last release and the current one to a single commit for https://github.com/mne-tools/mne-tools.github.io (imperative to keep repos size manageable)
+  7. Squash all commits between the last release and the current one to a single commit for https://github.com/mne-tools/mne-tools.github.io (imperative to keep repos size manageable)
 
-  * Bother Alex to push `mne-tools.github.io/stable` to `martinos.org/mne`
+  8. Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
-  * Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
+  9. Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
 
-  * Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
+  10. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
 
-  * Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
-
-  * Test it e.g. with
+  11. Test it e.g. with
     ```
     $ pip uninstall mne
     $ pip install dist/mne-0.19.0-py3-none-any.whl
@@ -65,9 +63,9 @@ Preparation, PyPi, website
     mne:           0.19.0
     ```
 
-  * Upload to PyPi with `twine upload dist/*`
+  12. Upload to PyPi with `twine upload dist/*`
 
-  * Checkout `master` branch, and make the following changes:
+  13. Checkout `master` branch, and make the following changes:
 
     1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
 
@@ -75,9 +73,9 @@ Preparation, PyPi, website
 
     3. Remove all deprecated features from `master` that are to be removed in the next version.
 
-  * email listserv
+  14. email listserv
 
-  * close milestone on GitHub
+  15. close milestone on GitHub
 
 Anaconda
 ========
