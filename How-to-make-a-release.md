@@ -75,30 +75,11 @@ Preparation, PyPi, website
 
   15. close milestone on GitHub
 
-Anaconda
-========
-
-  * download & extract `<architecture>-mne-<version>-npXpyY.tar.bz2` from https://binstar.org/uw-ilabs/mne 
-
-  * update conda-recipe `meta.yaml` file in `<architecture>-mne-<version>-npXpyY/info/recipe`
-
-  * in the `meta.yaml` update `package:version`, `source:fn`, `source:url`, & `source:md5` to match current release version in PyPI index for mne-python.
-
-  * within an existing Anaconda environment run `conda-build <architecture>-mne-<version>-npXpyY.tar.bz2/info/recipe` to create self contained conda-package
-
-  * conda-build will create and test a self contained Anaconda python environment as per the specification in the recipe meta.yaml file
-
-  * the resulting archive file will be written to the conda-bld/<architecture> directory in local Anaconda tree.
-
-  * note that the build process must be done for each platform i.e., linux and OSx separately
-https://github.com/conda-forge/mne-feedstock
-  * upload resulting package-archives to binstar.org
-
-Annaconda (using conda-forge)
-=============================
+Anaconda (using conda-forge)
+============================
 
 * Wait for conda-forge's bot to open a PR in https://github.com/conda-forge/mne-feedstock based on the github's release. (see [mne 0.16.1](https://github.com/conda-forge/mne-feedstock/pull/8) and [mne 0.17.0](https://github.com/conda-forge/mne-feedstock/pull/11) PRs)
-    - check [this comment](https://github.com/conda-forge/mne-feedstock/pull/11#issuecomment-440331962) to see how we tested the package before merging the PR into `mne-feedstock`. 
+    - check [this comment](https://github.com/conda-forge/mne-feedstock/pull/11#issuecomment-440331962) to see how we tested the package before merging the PR into `mne-feedstock`. Typically just the dependencies need to be updated.
 
 Debian
 ======
