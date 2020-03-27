@@ -67,13 +67,13 @@ Preparation, PyPi, website
 
       1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
 
-      2. Add new heading to `doc/whats_new.py`
-
-      3. Remove all deprecated features from `master` that are to be removed in the next version.
+      2. Create `doc/changes/latest.inc` and add it (back) to ` to `doc/whats_new.py`
 
   13. email listserv
 
-  14. close milestone on GitHub
+  14. Remove all deprecated features from `master` that are to be removed in the next version.
+
+  15. close milestone on GitHub
 
 Anaconda
 ========
