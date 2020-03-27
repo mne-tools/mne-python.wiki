@@ -53,13 +53,13 @@ Preparation, PyPi, website
   9. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
 
   10. Test it e.g. with
-    ```
-    $ pip uninstall mne
-    $ pip install dist/mne-0.19.0-py3-none-any.whl
-    ...
-    $ pushd ~; python -c "import mne; mne.sys_info()" | grep mne; popd
-    mne:           0.19.0
-    ```
+      ```
+      $ pip uninstall mne
+      $ pip install dist/mne-0.19.0-py3-none-any.whl
+      ...
+      $ pushd ~; python -c "import mne; mne.sys_info()" | grep mne; popd
+      mne:           0.19.0
+      ```
 
   11. Upload to PyPi with `twine upload dist/*`
 
