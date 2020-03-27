@@ -9,7 +9,7 @@ Preparation, PyPi, website
 
      1. Add "Authors" section. Committer list can be generated using:
 
-           git rev-list -n 1 v0.19.0 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^ *[0-9]* *\t*/* /"
+            git rev-list -n 1 v0.19.0 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^ *[0-9]* *\t*/* /"
 
         Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`.
 
