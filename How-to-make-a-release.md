@@ -35,6 +35,7 @@ Preparation, PyPi, website
           $ cp -a stable 0.16
           $ git add 0.16/*
           $ git commit -am "Archive 0.16"
+          $ git push origin master
           ```
      3. In `mne-python`, update `doc/_templates/navbar.html` to add an entry (as done [here for 0.16](https://github.com/mne-tools/mne-python/pull/5175) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723))
 
