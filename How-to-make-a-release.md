@@ -31,8 +31,7 @@ Preparation, PyPi, website
      2. In `mne-tools.github.io`, manually archive the current version and link the new version to stable (see [this PR](https://github.com/mne-tools/mne-tools.github.io/pull/13) to see how we transition from 0.16 to 0.17):
 
           ```sh
-          $ mv 0.16 0.17
-          $ git add 0.17 && git commit -am "create 0.17 index html"
+          $ git mv 0.16 0.17
           $ cp -a stable 0.16
           $ git add 0.16/*
           $ git commit -am "Archive 0.16"
