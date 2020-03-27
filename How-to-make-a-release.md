@@ -19,7 +19,8 @@ Preparation, PyPi, website
 
      4. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
 
-  4. Update doc versions on CircleCI:
+  4. Update doc versions on CircleCI after the commit from the previous step finishes building:
+
      1. squash all the commits since the last release (look at [CircleCI commits](https://github.com/mne-tools/mne-tools.github.io/commits/master) to find the right hash)
          ```sh
          $ git reset --soft 3c7b371fc5
