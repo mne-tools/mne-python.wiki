@@ -1,7 +1,7 @@
 Preparation, PyPi, website
 ==========================
 
-  1. Fix Milestone issues
+  1. Fix Milestone issues and PRs
 
   2. Check [CircleCI docs for latest dev version](https://mne-tools.github.io/dev/), make sure they look okay and that [they were built/green](https://circleci.com/gh/mne-tools/mne-python/tree/master).
 
