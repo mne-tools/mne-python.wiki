@@ -7,27 +7,27 @@ Preparation, PyPi, website
 
   3. Update `doc/whats_new.rst`:
 
-    1. Add "Authors" section. Committer list can be generated using:
+     1. Add "Authors" section. Committer list can be generated using:
 
            git rev-list -n 1 v0.19.0 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^ *[0-9]* *\t*/* /"
 
-       Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`.
+        Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`.
 
-    2. Change "Current" to "Version 0.20", and `.. _current::` to ``.. _changes_0_20:``.
+     2. Change "Current" to "Version 0.20", and `.. _current::` to ``.. _changes_0_20:``.
 
-    3. ``git mv doc/changes/latest.inc doc/changes/0.20.inc``
+     3. ``git mv doc/changes/latest.inc doc/changes/0.20.inc``
 
-    4. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
+     4. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
 
   4. Update doc versions on CircleCI:
-    1. squash all the commits since the last release (look at [CircleCI commits](https://github.com/mne-tools/mne-tools.github.io/commits/master) to find the right hash)
+     1. squash all the commits since the last release (look at [CircleCI commits](https://github.com/mne-tools/mne-tools.github.io/commits/master) to find the right hash)
          ```sh
          $ git reset --soft 3c7b371fc5
          $ git commit -am "0.19 Squash"
          $ git push origin master -f
          ```
 
-    2. In `mne-tools.github.io`, manually archive the current version and link the new version to stable (see [this PR](https://github.com/mne-tools/mne-tools.github.io/pull/13) to see how we transition from 0.16 to 0.17):
+     2. In `mne-tools.github.io`, manually archive the current version and link the new version to stable (see [this PR](https://github.com/mne-tools/mne-tools.github.io/pull/13) to see how we transition from 0.16 to 0.17):
 
           ```sh
           $ mv 0.16 0.17
@@ -36,9 +36,9 @@ Preparation, PyPi, website
           $ git add 0.16/*
           $ git commit -am "Archive 0.16"
           ```
-    3. In `mne-python`, update `doc/_templates/navbar.html` to add an entry (as done [here for 0.16](https://github.com/mne-tools/mne-python/pull/5175) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723))
+     3. In `mne-python`, update `doc/_templates/navbar.html` to add an entry (as done [here for 0.16](https://github.com/mne-tools/mne-python/pull/5175) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723))
 
-       Change the version number in `mne/__init__.py` and `.circle/config.yml` to the latest release (as done [here for 0.16](https://github.com/mne-tools/mne-python/commit/ff5dd47a45daa65884ccd8351cc6ba92218b9248) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723/commits/5a02d93cfaf133739843dc3f7a616ab6503c7dba))
+         Change the version number in `mne/__init__.py` and `.circle/config.yml` to the latest release (as done [here for 0.16](https://github.com/mne-tools/mne-python/commit/ff5dd47a45daa65884ccd8351cc6ba92218b9248) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723/commits/5a02d93cfaf133739843dc3f7a616ab6503c7dba))
 
         In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
 
