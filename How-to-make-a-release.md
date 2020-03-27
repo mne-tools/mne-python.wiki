@@ -30,7 +30,7 @@ Preparation, PyPi, website
 
             git rev-list -n 1 v0.19.0 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^ *[0-9]* *\t*/* /"
 
-        Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`.
+        Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`. Run `make codespell` and add any violating names to `ignore_words.txt`.
 
      2. Change "Current" to "Version 0.20", and `.. _current::` to ``.. _changes_0_20:``.
 
