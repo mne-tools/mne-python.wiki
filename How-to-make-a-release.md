@@ -47,15 +47,13 @@ Preparation, PyPi, website
 
   6. After CircleCI completes, check https://mne-tools.github.io/dev and https://mne-tools.github.io/stable
 
-  7. Squash all commits between the last release and the current one to a single commit for https://github.com/mne-tools/mne-tools.github.io (imperative to keep repos size manageable)
+  7. Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
-  8. Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
+  8. Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
 
-  9. Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
+  9. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
 
-  10. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
-
-  11. Test it e.g. with
+  10. Test it e.g. with
     ```
     $ pip uninstall mne
     $ pip install dist/mne-0.19.0-py3-none-any.whl
@@ -64,9 +62,9 @@ Preparation, PyPi, website
     mne:           0.19.0
     ```
 
-  12. Upload to PyPi with `twine upload dist/*`
+  11. Upload to PyPi with `twine upload dist/*`
 
-  13. Checkout `master` branch, and make the following changes:
+  12. Checkout `master` branch, and make the following changes:
 
       1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
 
@@ -74,9 +72,9 @@ Preparation, PyPi, website
 
       3. Remove all deprecated features from `master` that are to be removed in the next version.
 
-  14. email listserv
+  13. email listserv
 
-  15. close milestone on GitHub
+  14. close milestone on GitHub
 
 Anaconda
 ========
