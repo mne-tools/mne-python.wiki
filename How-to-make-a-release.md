@@ -15,6 +15,10 @@ Preparation, PyPi, website
 
     2. Change "Current" to "Version 0.20", and `.. _current::` to ``.. _changes_0_20:``.
 
+    3. ``git mv doc/changes/latest.inc doc/changes/0.20.inc``
+
+    4. Update ``doc/changes/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
+
   * Update doc versions on CircleCI:
     1. squash all the commits since the last release (look at [CircleCI commits](https://github.com/mne-tools/mne-tools.github.io/commits/master) to find the right hash)
          ```sh
