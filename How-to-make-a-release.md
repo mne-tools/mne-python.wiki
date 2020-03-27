@@ -9,36 +9,14 @@ Preparation, PyPi, website
 
     1. Add "Authors" section. Committer list can be generated using:
 
-           git rev-list -n 1 v0.19 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^[      ]*[0-9]*[        ]*/* /"
-       Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `whats_new.rst` and re-run this line.
+           git rev-list -n 1 v0.19.0 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^ *[0-9]* *\t*/* /"
 
-       Deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`
+       Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`.
 
-       It's also worth `| wc -l`'ing the above command to get a "contributor count" for the release email.
-
-    2. Change "Current" to "vX.XX".
-
-       ```sh
-       mv latest.inc 0.19.inc
-       ```
-       in `doc/wahts_new.rst`:
-       ```diff
-       -.. include:: changes/latest.inc
-       +.. include:: changes/0.19.inc
-       ```
-       in `0.19.inc`
-       ```diff
-       -.. _current:
-       +.. _changes_0_19:
-
-       -Current (0.19.dev0)
-       --------------------
-       +Version 0.19
-       +------------
-       ```
+    2. Change "Current" to "Version 0.20", and `.. _current::` to ``.. _changes_0_20:``.
 
   * Update doc versions on CircleCI:
-    1. squash all the commits since the last release
+    1. squash all the commits since the last release (look at [CircleCI commits](https://github.com/mne-tools/mne-tools.github.io/commits/master) to find the right hash)
          ```sh
          $ git reset --soft 3c7b371fc5
          $ git commit -am "0.19 Squash"
