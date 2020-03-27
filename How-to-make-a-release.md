@@ -67,11 +67,11 @@ Preparation, PyPi, website
 
   13. Checkout `master` branch, and make the following changes:
 
-    1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
+     1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
 
-    2. Add new heading to `doc/whats_new.py`
+     2. Add new heading to `doc/whats_new.py`
 
-    3. Remove all deprecated features from `master` that are to be removed in the next version.
+     3. Remove all deprecated features from `master` that are to be removed in the next version.
 
   14. email listserv
 
