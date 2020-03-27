@@ -61,7 +61,7 @@ Preparation, PyPi, website
       mne:           0.19.0
       ```
 
-  11. Upload to PyPi with `twine upload dist/*`
+  11. Upload to PyPi with `twine upload dist/* --repository mne --verbose`
 
   12. Checkout `master` branch, and make the following changes:
 
