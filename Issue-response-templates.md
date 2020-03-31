@@ -8,10 +8,21 @@
 
 # Canned responses
 
-## no usage questions
+### no usage questions
 
 This appears to be a question about usage, not a bug report or a new feature request. Please use the [MNE mailing list](http://mail.nmr.mgh.harvard.edu/mailman/listinfo/mne_analysis) or the [gitter channel](https://gitter.im/mne-tools/mne-python) for usage questions.
 
-## use markdown please
+### use markdown please
 
 Please try to use [Markdown](https://guides.github.com/features/mastering-markdown/#examples) to format your example code. This makes it easier for others to read and understand. I have fixed it for you this time, but you should learn how to use Markdown to improve the way you communicate with other developers in the future.
+
+### more information needed
+
+Please include the full output of `$ python -c "import mne; mne.sys_info()"` (run from a terminal shell) or
+
+```python
+import mne
+mne.sys_info()
+```
+
+run from within a Python interpreter.
