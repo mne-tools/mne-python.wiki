@@ -18,11 +18,8 @@ Please try to use [Markdown](https://guides.github.com/features/mastering-markdo
 
 ### more information needed
 
-Please include the full output of `$ python -c "import mne; mne.sys_info()"` (run from a terminal shell) or
+Please include the full output of `python -c "import mne; mne.sys_info()"` (run from a terminal shell) or `mne.sys_info()` run from within a Python interpreter.
 
-```python
-import mne
-mne.sys_info()
-```
+### provide reproducible example code
 
-run from within a Python interpreter.
+Please provide a [minimal, complete, and verifiable example](https://stackoverflow.com/help/mcve) that demonstrates the problem you are experiencing. If at all possible, your example should use [MNE-Python's "sample" dataset](https://mne.tools/dev/overview/datasets_index.html#sample) or one of the other built-in datasets.
