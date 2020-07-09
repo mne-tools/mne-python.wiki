@@ -3,9 +3,11 @@ Preparation, PyPi, website
 
   1. Fix Milestone issues and PRs
 
-  2. Check [CircleCI docs for latest dev version](https://mne-tools.github.io/dev/), make sure they look okay and that [they were built/green](https://circleci.com/gh/mne-tools/mne-python/tree/master).
+  2. Manually update `dev/cited.rst`
 
-  3. Update doc versions on CircleCI (no need to wait for the previous step to finish building):
+  3. Check [CircleCI docs for latest dev version](https://mne-tools.github.io/dev/), make sure they look okay and that [they were built/green](https://circleci.com/gh/mne-tools/mne-python/tree/master).
+
+  4. Update doc versions on CircleCI (no need to wait for the previous step to finish building):
 
      1. squash all the commits since the last release (look at [CircleCI commits](https://github.com/mne-tools/mne-tools.github.io/commits/master) to find the right hash)
          ```sh
@@ -24,7 +26,7 @@ Preparation, PyPi, website
           $ git push origin master
           ```
 
-  4. Update `doc/whats_new.rst`:
+  5. Update `doc/whats_new.rst`:
 
      1. Add "Authors" section. Committer list can be generated using:
 
@@ -38,21 +40,21 @@ Preparation, PyPi, website
 
      4. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
 
-  5. In `mne-python`, update `doc/_templates/navbar.html` to add an entry (as done [here for 0.16](https://github.com/mne-tools/mne-python/pull/5175) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723))
+  6. In `mne-python`, update `doc/_templates/navbar.html` to add an entry (as done [here for 0.16](https://github.com/mne-tools/mne-python/pull/5175) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723))
 
      Change the version number in `mne/__init__.py` and `.circle/config.yml` to the latest release (as done [here for 0.16](https://github.com/mne-tools/mne-python/commit/ff5dd47a45daa65884ccd8351cc6ba92218b9248) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723/commits/5a02d93cfaf133739843dc3f7a616ab6503c7dba))
 
      In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
 
-  6. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
+  7. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
 
-  7. Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
+  8. Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
-  8. Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
+  9. Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
 
-  9. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
+  10. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
 
-  10. Test it e.g. with
+  11. Test it e.g. with
       ```
       $ pip uninstall mne
       $ pip install dist/mne-0.19.0-py3-none-any.whl
@@ -61,19 +63,19 @@ Preparation, PyPi, website
       mne:           0.19.0
       ```
 
-  11. Upload to PyPi with `twine upload dist/* --repository mne --verbose`
+  12. Upload to PyPi with `twine upload dist/* --repository mne --verbose`
 
-  12. Checkout `master` branch, and make the following changes:
+  13. Checkout `master` branch, and make the following changes:
 
       1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
 
       2. Create `doc/changes/latest.inc` and add it (back) to ` to `doc/whats_new.py`
 
-  13. email listserv
+  14. email listserv
 
-  14. Remove all deprecated features from `master` that are to be removed in the next version.
+  15. Remove all deprecated features from `master` that are to be removed in the next version.
 
-  15. close milestone on GitHub
+  16. close milestone on GitHub
 
 Anaconda (using conda-forge)
 ============================
