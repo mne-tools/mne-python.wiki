@@ -44,6 +44,8 @@ Preparation, PyPi, website
 
      Change the version number in `mne/__init__.py` and `.circle/config.yml` to the latest release (as done [here for 0.16](https://github.com/mne-tools/mne-python/commit/ff5dd47a45daa65884ccd8351cc6ba92218b9248) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723/commits/5a02d93cfaf133739843dc3f7a616ab6503c7dba))
 
+     Change version number in index.rst in the documentation https://github.com/mne-tools/mne-python/blame/master/doc/index.rst#L29
+
      In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
 
   7. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
@@ -63,19 +65,21 @@ Preparation, PyPi, website
       mne:           0.19.0
       ```
 
-  12. Upload to PyPi with `twine upload dist/* --repository mne --verbose`
+  12. Try to upload to TestPyPi with `twine upload dist/*  --repository testpypi --verbose`
 
-  13. Checkout `master` branch, and make the following changes:
+  13. Upload to PyPi with `twine upload dist/* --verbose`
+
+  14. Checkout `master` branch, and make the following changes:
 
       1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
 
       2. Create `doc/changes/latest.inc` and add it (back) to ` to `doc/whats_new.py`
 
-  14. email listserv
+  15. email listserv
 
-  15. Remove all deprecated features from `master` that are to be removed in the next version.
+  16. Remove all deprecated features from `master` that are to be removed in the next version.
 
-  16. close milestone on GitHub
+  17. close milestone on GitHub
 
 Anaconda (using conda-forge)
 ============================
