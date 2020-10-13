@@ -46,6 +46,8 @@ Preparation, PyPi, website
 
      Change version number in index.rst in the documentation https://github.com/mne-tools/mne-python/blame/master/doc/index.rst#L29
 
+     Update the supported version table in `SECURITY.md`
+
      In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
 
   7. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
