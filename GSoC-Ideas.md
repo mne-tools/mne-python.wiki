@@ -1,6 +1,6 @@
 # MNE-Python
 
-[MNE-Python](https://mne.tools/dev/) is planning to participate in the GSOC 2020 under the 🐍 Python Software Foundation (PSF) umbrella.
+[MNE-Python](https://mne.tools/dev/) is planning to participate in the GSOC 2021 under the 🐍 Python Software Foundation (PSF) umbrella.
 
 > Note: If you are not currently pursuing research activities in MEG or EEG and do not use or do not plan to use MNE-Python for your own research, our GSoC might not be for you. Our projects all require domain-specific interest and are not simple coding jobs.
 
