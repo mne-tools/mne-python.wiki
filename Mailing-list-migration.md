@@ -38,9 +38,9 @@ wget https://raw.githubusercontent.com/discourse/discourse/master/script/import_
 ```
 All good so far!
 
-## Error
+### Error!
 
- Then:
+Then we get an error in the shell trying to do:
 ```
 ruby /src/script/import_scripts/mbox.rb ~/import/settings.yml
 ```
