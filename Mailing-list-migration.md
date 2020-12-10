@@ -1,3 +1,8 @@
+Following:
+
+- https://meta.discourse.org/t/beginners-guide-to-install-discourse-for-development-using-docker/102009
+- https://meta.discourse.org/t/importing-mailing-lists-mbox-listserv-google-groups-emails/79773#1-5-prepare-files
+
 # 1. In Ubuntu host
 
 ```
