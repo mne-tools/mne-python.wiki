@@ -50,6 +50,7 @@ ruby /src/script/import_scripts/mbox.rb ~/import/settings.yml
 
 <details>
 
+
 ```
 discourse@discourse:~$ ruby /src/script/import_scripts/mbox.rb ~/import/settings.yml
 Traceback (most recent call last):
@@ -124,7 +125,32 @@ Traceback (most recent call last):
 
 </details>
 
+Similar error when using a command even more like the one from the [YAML](https://github.com/discourse/discourse_docker/blob/master/templates/import/mbox.template.yml#L21):
 
+```
+bundle exec ruby /src/script/import_scripts/mbox.rb /home/discourse/import/settings.yml
+```
+
+<details>
+
+```
+Traceback (most recent call last):
+	11: from /src/script/import_scripts/mbox.rb:9:in `<main>'
+	10: from /src/script/import_scripts/mbox.rb:10:in `<module:ImportScripts>'
+	 9: from /src/script/import_scripts/mbox.rb:11:in `<module:Mbox>'
+	 8: from /src/script/import_scripts/mbox.rb:11:in `require_relative'
+	 7: from /src/script/import_scripts/mbox/importer.rb:3:in `<top (required)>'
+	 6: from /src/script/import_scripts/mbox/importer.rb:3:in `require_relative'
+	 5: from /src/script/import_scripts/base.rb:16:in `<top (required)>'
+	 4: from /src/script/import_scripts/base.rb:16:in `require_relative'
+	 3: from /src/config/environment.rb:4:in `<top (required)>'
+	 2: from /src/config/environment.rb:4:in `require'
+	 1: from /src/config/application.rb:17:in `<top (required)>'
+/src/config/application.rb:17:in `require': cannot load such file -- active_record/railtie (LoadError)
+
+```
+
+</details>
 # 3. In Ubuntu host (hopefully)
 
 ```
