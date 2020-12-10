@@ -20,8 +20,6 @@ d/shell
 # follow the import/list_name hierarchy from
 # https://meta.discourse.org/t/importing-mailing-lists-mbox-listserv-google-groups-emails/79773#1-5-prepare-files
 
-# https://gist.github.com/corydolphin/1728592#gistcomment-2583599
-
 cd ~
 mkdir -p import/data
 wget -r -l1 --no-parent --no-directories "https://mail.nmr.mgh.harvard.edu/pipermail//mne_analysis/" -P ./import/data/mne_analysis -A "*-*.txt.gz"
