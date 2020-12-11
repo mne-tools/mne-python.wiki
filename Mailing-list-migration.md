@@ -123,6 +123,6 @@ google-chrome http://0.0.0.0:9292
 ```
 Done!
 
-# 4. Exporting the database for the Discourse people to host
+# 2. Exporting the database for the Discourse people to host
 
 TBD
