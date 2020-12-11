@@ -118,8 +118,11 @@ git clean -xdf
 
 In Ubuntu host (hopefully):
 ```
+d/shutdown_dev
+d/boot_dev -p -e DISCOURSE_DEV_HOSTS=my.subdomain.com  # to temporarily host, allowing this domain
+d/bundle install
 d/unicorn
-google-chrome http://0.0.0.0:9292
+google-chrome http://localhost:9292  # and others hopefully http://my.subdomain.com:9292
 ```
 Done!
 
