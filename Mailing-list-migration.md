@@ -126,15 +126,6 @@ google-chrome http://localhost:9292  # and others hopefully http://my.subdomain.
 ```
 Done!
 
-<details><summary>To open the ports up for testing...</summary>
-
-```
-d/shutdown_dev && d/boot_dev -p
-```
-Then open up port 9292 to the world (yikes).
-
-</details>
-
 # 2. Exporting the database for the Discourse people to host
 
 TBD
