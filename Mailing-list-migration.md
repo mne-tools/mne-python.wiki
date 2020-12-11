@@ -119,7 +119,7 @@ git clean -xdf
 In Ubuntu host (hopefully):
 ```
 d/shutdown_dev
-# NB: The -p opens up listening ports *at the system level*!
+# NB: The -p opens up listening ports *at the host system level*!
 d/boot_dev -p -e DISCOURSE_DEV_HOSTS=my.subdomain.com  # to temporarily host, allowing this domain
 d/bundle install
 d/unicorn
