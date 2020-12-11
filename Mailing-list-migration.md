@@ -103,6 +103,8 @@ rm -rf ~/split ~/all.mbox
 exit
 ```
 
+</details>
+
 <details><summary>To kill the docker instance and start over...</summary>
 
 ```
