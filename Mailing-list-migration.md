@@ -10,10 +10,9 @@ git clone https://github.com/discourse/discourse.git
 cd discourse
 d/boot_dev --init
 d/rails db:migrate RAILS_ENV=development
-d/shell
-vim /src/Gemfile  # add gem 'sqlite3' to end
-exit
+printf "\n\ngem 'sqlite3'" >> Gemfile
 d/bundle
+d/shell
 ```
 
 # 2. In docker shell
@@ -22,7 +21,6 @@ d/bundle
 # follow the import/list_name hierarchy from
 # https://meta.discourse.org/t/importing-mailing-lists-mbox-listserv-google-groups-emails/79773#1-5-prepare-files
 
-cd ~
 sudo mkdir -p /shared/import/data
 sudo chown -R discourse:discourse /shared/import
 wget -r -l1 --no-parent --no-directories "https://mail.nmr.mgh.harvard.edu/pipermail//mne_analysis/" -P /shared/import/data/mne_analysis -A "*-*.txt.gz"
@@ -43,6 +41,7 @@ rm -rf ~/split ~/all.mbox
 
 # settings
 wget https://raw.githubusercontent.com/discourse/discourse/master/script/import_scripts/mbox/settings.yml -O /shared/import/settings.yml
+printf "\n\n\"mne_analysis\": \"[Mne_analysis]\"" >> /shared/import/settings.yml  # remove [Mne_analysis], turn into tag
 
 # run it
 cd /src
@@ -112,3 +111,21 @@ d/unicorn
 google-chrome http://0.0.0.0:9292
 ```
 Done!
+
+# 3.5 Redoing the import
+
+To wipe and start over, from [here](https://meta.discourse.org/t/database-cleanup-while-writing-a-new-import-script/94134/2?u=larsoner) in the `discourse` root on Ubuntu host (this allows the Ruby commands to execute there rather than on the dev docker instance, which is necessary to kill the dB as the docker instance does not have permissions):
+```
+rm -R tmp/*
+rm -R log/*
+# sudo apt install ruby-dev libsqlite3-dev libpq-dev redis-tools  # only needs to be done once
+# bundle install --path vendor/bundle  # only needs to be done once
+
+```
+Note that the dev root directory Gemfile `discourse/Gemfile` on the Ubuntu host is the same as `/src/Gemfile` on the dev docker instance, so this effectively duplicates the env that is on the docker instance.
+
+Note that, without wiping the old instance, the import can be repeated, so only new posts will be added!
+
+# 4. Exporting the database for the Discourse people to host
+
+TBD
