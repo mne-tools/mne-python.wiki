@@ -47,7 +47,7 @@ Preparation, PyPi, website
 
      Update the supported version table in `SECURITY.md`
 
-     In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
+     In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` and `tools/circleci_download.sh` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
 
   7. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
 
