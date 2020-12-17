@@ -45,10 +45,6 @@ Preparation, PyPi, website
 
   6. In `mne-python`, update `doc/_templates/navbar.html` to add an entry (as done [here for 0.16](https://github.com/mne-tools/mne-python/pull/5175) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723))
 
-     Change the version number in `mne/__init__.py` and `.circle/config.yml` to the latest release (as done [here for 0.16](https://github.com/mne-tools/mne-python/commit/ff5dd47a45daa65884ccd8351cc6ba92218b9248) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723/commits/5a02d93cfaf133739843dc3f7a616ab6503c7dba))
-
-     Change version number in index.rst in the documentation https://github.com/mne-tools/mne-python/blame/master/doc/index.rst#L29
-
      Update the supported version table in `SECURITY.md`
 
      In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
