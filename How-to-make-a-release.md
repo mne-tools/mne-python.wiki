@@ -16,13 +16,12 @@ Preparation, PyPi, website
          $ git push origin master -f
          ```
 
-     2. In `mne-tools.github.io`, manually archive the current version and link the new version to stable (see [this PR](https://github.com/mne-tools/mne-tools.github.io/pull/13) to see how we transition from 0.16 to 0.17):
+     2. In `mne-tools.github.io`, manually archive the current version and link the new version to stable (see [this PR](https://github.com/mne-tools/mne-tools.github.io/pull/13)):
 
           ```sh
-          $ git mv 0.16 0.17
-          $ cp -a stable 0.16
-          $ git add 0.16/*
-          $ git commit -am "Archive 0.16"
+          $ cp -a stable 0.19
+          $ git add 0.19/*
+          $ git commit -am "Archive 0.19"
           $ git push origin master
           ```
 
@@ -30,7 +29,11 @@ Preparation, PyPi, website
 
      1. Add "Authors" section. Committer list can be generated using:
 
-            git rev-list -n 1 v0.19.0 | xargs -I commit git log commit.. | git shortlog -s | sed "s/^ *[0-9]* *\t*/* /"
+            git shortlog -s --group=author --group=trailer:co-authored-by HEAD...v0.21.0 | sed "s/^ *[0-9]* *\t*/* /"
+
+        Using the `--group` option in `git shortlog` is important to capture "co-authored-by", and requires `git` 2.29+. If there are authors that are missing here (e.g., first-time contributors who did not push any actual commits but contributed during review/iteration) then you can use this to add names to the commit list (make sure things are clean / not in process before doing this):
+
+            git commit --allow-empty --author="First last <use.git.log.pipe.grep.name@to.find.email.com>" -m "Empty commit for credit"
 
         Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`. Run `make codespell` and add any violating names to `ignore_words.txt`.
 
