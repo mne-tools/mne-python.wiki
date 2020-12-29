@@ -49,15 +49,17 @@ Preparation, PyPi, website
 
      In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` and `tools/circleci_download.sh` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
 
-  7. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
+  7. Edit `tools/generate_codemeta.py` to update the variables `release_date`, `release_version`, `dependencies` (if needed), and `compound_surnames` (if needed). Then from the `tools` folder run `python/generate_codemeta.py` to update the codemeta metadata for this release.
 
-  8. Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
+  8. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
 
-  9. Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
+  9. Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
-  10. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
+  10. Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
 
-  11. Test it e.g. with
+  11. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
+
+  12. Test it e.g. with
       ```
       $ pip uninstall mne
       $ pip install dist/mne-0.19.0-py3-none-any.whl
@@ -66,21 +68,21 @@ Preparation, PyPi, website
       mne:           0.19.0
       ```
 
-  12. Try to upload to TestPyPi with `twine upload dist/*  --repository testpypi --verbose`
+  13. Try to upload to TestPyPi with `twine upload dist/*  --repository testpypi --verbose`
 
-  13. Upload to PyPi with `twine upload dist/* --verbose`
+  14. Upload to PyPi with `twine upload dist/* --verbose`
 
-  14. Checkout `master` branch, and make the following changes:
+  15. Checkout `master` branch, and make the following changes:
 
       1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
 
       2. Create `doc/changes/latest.inc` and add it (back) to `doc/whats_new.py`
 
-  15. email listserv
+  16. email listserv
 
-  16. Remove all deprecated features from `master` that are to be removed in the next version.
+  17. Remove all deprecated features from `master` that are to be removed in the next version.
 
-  17. close milestone on GitHub
+  18. close milestone on GitHub
 
 Anaconda (using conda-forge)
 ============================
