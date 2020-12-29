@@ -3,7 +3,7 @@ Preparation, PyPi, website
 
   1. Fix Milestone issues and PRs
 
-  2. Manually update `dev/cited.rst`
+  2. Manually update `doc/cited.rst`
 
   3. Check [CircleCI docs for latest dev version](https://mne-tools.github.io/dev/), make sure they look okay and that [they were built/green](https://circleci.com/gh/mne-tools/mne-python/tree/master).
 
