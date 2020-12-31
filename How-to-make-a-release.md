@@ -49,7 +49,7 @@ Preparation, PyPi, website
 
      In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` and `tools/circleci_download.sh` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
 
-  7. (PENDING PR 8669) Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog). Then from the `tools` folder run `python/generate_codemeta.py` to update the codemeta metadata for this release.
+  7. (PENDING PR 8669) Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog). Then from the `tools` folder run `python generate_codemeta.py` to update the codemeta metadata for this release.
 
   8. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
 
