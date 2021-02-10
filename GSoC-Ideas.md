@@ -151,3 +151,18 @@ Medium (requires working with C++ bindings)
 - Write example scripts for OpenMEEG that automatically generate web pages [as for MNE]( https://mne.tools/stable/auto_examples/index.html)
 - Package OpenMEEG for Debian/Ubuntu
 - Update [the continuous integration system](https://ci.inria.fr/openmeeg/)
+
+## 6. Write high-performance 2D visualization for browsing signals
+### Difficulty
+Medium (requires experience with GUI toolkits such as Qt/PyQt)
+
+### Possible mentors
+[Clemens Brunner](https://github.com/cbrnr)
+
+### Goal
+MNE-Python currently offers a Matplotlib-based signal browser to visualize EEG/MEG time courses (`raw.plot()`). Although this browser gets the job done, it is rather slow (smooth scrolling is not possible) and uses custom (i.e. non-standard) GUI elements. The goal of this project is to implement an alternative signal browser that solves these issues, i.e. it should support smooth scrolling through the data and standard GUI elements. The browser should also support working with annotations. If possible, Qt-based solutions should be preferred, and of course the result should be written in pure Python and work across platforms. Therefore, potential solutions include using [PyQtGraph](http://www.pyqtgraph.org/) or writing custom Qt widgets.
+
+### Subgoals
+- Determine optimal toolkit/package to implement a high-performance browser
+- Implement signal browser
+- Write CI tests
