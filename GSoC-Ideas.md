@@ -10,7 +10,7 @@ MNE-Python is a pure Python package for preprocessing and analysis of M/EEG data
 
 ### Contact
 
-For modes of communication see our [getting help](https://mne.tools/dev/overview/get_help.html) page. It's a good idea to introduce yourself on Gitter before submitting an application.
+For modes of communication see our [getting help](https://mne.tools/dev/overview/get_help.html) page. It's a good idea to introduce yourself on our [Discourse forum](https://mne.discourse.group) to get in touch with potential mentors before submitting an application.
 
 ### Getting Started
 
