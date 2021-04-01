@@ -21,9 +21,9 @@ For modes of communication see our [getting help](https://mne.tools/dev/overview
 ### Writing your GSoC application
 
 - MNE-Python must be in the title of your application!
-- Here's a link to the [student application information for Python](https://python-gsoc.org/index.html#apply)
+- [Student application information for Python](https://python-gsoc.org/index.html#apply)
 
-### Additional reading:
+### Additional reading
 
 - [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 - https://python-gsoc.org/
