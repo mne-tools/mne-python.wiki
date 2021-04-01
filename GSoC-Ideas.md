@@ -14,9 +14,9 @@ For modes of communication see our [getting help](https://mne.tools/dev/overview
 
 ### Getting Started
 
-- [installation page](https://mne.tools/dev/install/mne_python.html)
-- [contributing guidelines](https://mne.tools/dev/install/contributing.html)
-- [design philosophy](https://mne.tools/dev/overview/design_philosophy.html).
+- [Installation instructions](https://mne.tools/dev/install/mne_python.html)
+- [Contributing guidelines](https://mne.tools/dev/install/contributing.html)
+- [Design philosophy](https://mne.tools/dev/overview/design_philosophy.html)
 
 ### Writing your GSoC application
 
