@@ -45,13 +45,13 @@ Preparation, PyPi, website
 
      5. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
 
-  6. In `mne-python`, update `doc/_templates/navbar.html` to add an entry (as done [here for 0.16](https://github.com/mne-tools/mne-python/pull/5175) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723))
+  6. In `mne-python`, update `doc/conf.py::html_context['versions_dropdown']` to add an entry.
 
      Update the supported version table in `SECURITY.md`
 
-     In `__init__.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` and `tools/circleci_download.sh` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
+     In `_version.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` and `tools/circleci_download.sh` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
 
-  7. (PENDING PR 8669) Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog). Then from the `tools` folder run `python generate_codemeta.py` to update the codemeta metadata for this release.
+  7. Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog). Then from the `tools` folder run `python generate_codemeta.py` to update the codemeta metadata for this release.
 
   8. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
 
