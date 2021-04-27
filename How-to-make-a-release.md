@@ -53,11 +53,11 @@ Preparation, PyPi, website
 
   7. Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog). Then from the `tools` folder run `python generate_codemeta.py` to update the codemeta metadata for this release.
 
-  8. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne-tools.github.io/dev
+  8. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne.tools/dev
 
-  9. Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
+  9. Use the GitHub feature "Releases" to make a new release, e.g. v0.20. Use v0.20 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
-  10. Create and check out a new branch `maint/X.X` e.g. `maint/0.6`, push it like `git push upstream maint/0.6`
+  10. Create and check out a new branch `maint/X.X` e.g. `maint/0.20`, push it like `git push upstream maint/0.20`
 
   11. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
 
@@ -74,15 +74,15 @@ Preparation, PyPi, website
 
   14. Upload to PyPi with `twine upload dist/* --verbose`
 
-  15. Checkout `master` branch, and make the following changes:
+  15. Checkout `main` branch, and make the following changes:
 
-      1. Change the version number in `mne/__init__.py` to next dev version, e.g. `0.12.dev0`
+      1. Change the version number in `mne/_version.py` to next dev version, e.g. `0.21.dev0`
 
       2. Create `doc/changes/latest.inc` and add it (back) to `doc/whats_new.py`
 
-  16. email listserv
+  16. Email listserv and post to Discourse
 
-  17. Remove all deprecated features from `master` that are to be removed in the next version.
+  17. Remove all deprecated features from `main` that are to be removed in the next version.
 
   18. close milestone on GitHub
 
