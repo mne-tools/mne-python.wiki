@@ -9,7 +9,7 @@ Preparation, PyPi, website
 
   4. Update doc versions on CircleCI (no need to wait for the previous step to finish building):
 
-     1. squash all the commits since the last release (look at [CircleCI commits](https://github.com/mne-tools/mne-tools.github.io/commits/master) to find the right hash)
+     1. squash all the commits since the last release (look at [CircleCI commits](https://github.com/mne-tools/mne-tools.github.io/commits/main) to find the right hash)
          ```sh
          $ git reset --soft 3c7b371fc5
          $ git commit -am "0.19 Squash"
