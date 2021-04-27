@@ -39,7 +39,7 @@ Preparation, PyPi, website
 
      2. Manually add `+` symbols next to new contributors in the list, and make sure their entries are properly formatted.
 
-     3. Change "Current" to "Version 0.20", and `.. _current::` to ``.. _changes_0_20:``.
+     3. Change "Current" to "Version 0.20", and `.. _current::` to ``.. _changes_0_20_0:``.
 
      4. ``git mv doc/changes/latest.inc doc/changes/0.20.inc``
 
