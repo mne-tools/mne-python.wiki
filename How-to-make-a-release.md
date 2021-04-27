@@ -25,7 +25,7 @@ Preparation, PyPi, website
           $ git push origin main
           ```
 
-  5. Update `doc/whats_new.rst`:
+  5. Update `doc/changes/latest.inc`:
 
      1. Add "Authors" section. Committer list can be generated using:
 
@@ -37,11 +37,13 @@ Preparation, PyPi, website
 
         Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`. Run `make codespell` and add any violating names to `ignore_words.txt`.
 
-     2. Change "Current" to "Version 0.20", and `.. _current::` to ``.. _changes_0_20:``.
+     2. Manually add `+` symbols next to new contributors in the list, and make sure their entries are properly formatted.
 
-     3. ``git mv doc/changes/latest.inc doc/changes/0.20.inc``
+     3. Change "Current" to "Version 0.20", and `.. _current::` to ``.. _changes_0_20:``.
 
-     4. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
+     4. ``git mv doc/changes/latest.inc doc/changes/0.20.inc``
+
+     5. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
 
   6. In `mne-python`, update `doc/_templates/navbar.html` to add an entry (as done [here for 0.16](https://github.com/mne-tools/mne-python/pull/5175) or [here for 0.17](https://github.com/mne-tools/mne-python/pull/5723))
 
