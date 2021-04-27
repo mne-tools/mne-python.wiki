@@ -55,7 +55,7 @@ Preparation, PyPi, website
 
   8. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne.tools/dev
 
-  9. Use the GitHub feature "Releases" to make a new release, e.g. v0.20. Use v0.20 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
+  9. Use the GitHub feature "Releases" to make a new release, e.g. v0.20.0. Use v0.20.0 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
   10. Create and check out a new branch `maint/X.X` e.g. `maint/0.20`, push it like `git push upstream maint/0.20`
 
