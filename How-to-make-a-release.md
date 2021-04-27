@@ -13,7 +13,7 @@ Preparation, PyPi, website
          ```sh
          $ git reset --soft 3c7b371fc5
          $ git commit -am "0.19 Squash"
-         $ git push origin master -f
+         $ git push origin main -f
          ```
 
      2. In `mne-tools.github.io`, manually archive the current version and link the new version to stable (see [this PR](https://github.com/mne-tools/mne-tools.github.io/pull/13)):
@@ -22,7 +22,7 @@ Preparation, PyPi, website
           $ cp -a stable 0.19
           $ git add 0.19/*
           $ git commit -am "Archive 0.19"
-          $ git push origin master
+          $ git push origin main
           ```
 
   5. Update `doc/whats_new.rst`:
