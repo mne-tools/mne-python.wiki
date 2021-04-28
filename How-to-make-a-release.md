@@ -84,7 +84,9 @@ Preparation, PyPi, website
 
   17. Remove all deprecated features from `main` that are to be removed in the next version.
 
-  18. close milestone on GitHub
+  18. Bump requirements in README.rst to those that will be 2 years old before the next major release; update `fixes.py` to remove shims that are no longer needed; update the `old` CI run to have new minimums; create conda env from them; `make pytest` on the old requirements to make sure everything works; and make a PR with these changes.
+
+  19. close milestone on GitHub
 
 Anaconda (using conda-forge)
 ============================
