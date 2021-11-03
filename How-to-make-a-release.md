@@ -39,13 +39,13 @@ Preparation, PyPi, website
 
      2. Manually add `+` symbols next to new contributors in the list, and make sure their entries are properly formatted. Some users will not be associated with a given pull request / have a `.. | |_` entry -- `git grep <name>` can tell you if it's their first time contributing.
 
-     3. Change "Current" to "Version 0.20 (YYYY-MM-DD)", replacing YYYY-MM-DD with the release date, and change `.. _current::` to ``.. _changes_0_20_0:``.
+     3. Change "Current" to "Version 0.20.0 (YYYY-MM-DD)", replacing YYYY-MM-DD with the release date, and change `.. _current::` to ``.. _changes_0_20_0:``.
 
      4. ``git mv doc/changes/latest.inc doc/changes/0.20.inc``
 
      5. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
 
-  6. In `mne-python`, update `doc/conf.py::html_context['versions_dropdown']` to add an entry.
+  6. In `mne-python`, update `doc/conf.py::html_context['versions_dropdown']` to add an entry and updated stable/devel.
 
      Update the supported version table in `SECURITY.md`
 
@@ -64,7 +64,7 @@ Preparation, PyPi, website
   12. Test it e.g. with
       ```
       $ pip uninstall mne
-      $ pip install dist/mne-0.19.0-py3-none-any.whl
+      $ pip install dist/mne-*-py3-none-any.whl
       ...
       $ pushd ~; python -c "import mne; mne.sys_info()" | grep mne; popd
       mne:           0.19.0
