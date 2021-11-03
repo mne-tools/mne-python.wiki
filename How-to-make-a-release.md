@@ -35,7 +35,7 @@ Preparation, PyPi, website
 
             git commit --allow-empty --author="First last <use.git.log.pipe.grep.name@to.find.email.com>" -m "Empty commit for credit"
 
-        Ping authors with just user names to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`. Run `make codespell` and add any violating names to `ignore_words.txt`.
+        If there are authors without full names, use the `--email` option in the `git shortlog` command above to get their email address. If they already exist in `names.inc`, update `.mailmap`. If they do not, ping them to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`. Run `make codespell` and add any violating names to `ignore_words.txt`.
 
      2. Manually add `+` symbols next to new contributors in the list, and make sure their entries are properly formatted.
 
