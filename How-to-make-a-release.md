@@ -37,7 +37,7 @@ Preparation, PyPi, website
 
         If there are authors without full names, use the `--email` option in the `git shortlog` command above to get their email address. If they already exist in `names.inc`, update `.mailmap`. If they do not, ping them to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `names.rst`. Check the list and deduplicate entries for duplicate names (e.g., `Alex Gramfort` and `Alexandre Gramfort`) using `.mailmap`. Rerun the line above to generate the final list, put it in `latest.inc`. Run `make codespell` and add any violating names to `ignore_words.txt`.
 
-     2. Manually add `+` symbols next to new contributors in the list, and make sure their entries are properly formatted.
+     2. Manually add `+` symbols next to new contributors in the list, and make sure their entries are properly formatted. Some users will not be associated with a given pull request / have a `.. | |_` entry -- `git grep <name>` can tell you if it's their first time contributing.
 
      3. Change "Current" to "Version 0.20 (YYYY-MM-DD)", replacing YYYY-MM-DD with the release date, and change `.. _current::` to ``.. _changes_0_20_0:``.
 
