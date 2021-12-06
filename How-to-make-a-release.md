@@ -49,7 +49,7 @@ Preparation, PyPi, website
 
      Update the supported version table in `SECURITY.md`
 
-     In `_version.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` and `tools/circleci_download.sh` we bump the version in `"maint/x.xx"` (including in the "branches" qualifier for the "deploy" job in the workflow)
+     In `_version.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circle/circle.yml` and `tools/circleci_download.sh` we bump the version in `"maint/x.xx"`
 
   7. Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog). Then from the `tools` folder run `python generate_codemeta.py` to update the codemeta metadata for this release.
 
@@ -57,11 +57,13 @@ Preparation, PyPi, website
 
   9. Use the GitHub feature "Releases" to make a new release, e.g. v0.20.0. Use v0.20.0 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
-  10. Create and check out a new branch `maint/X.X` e.g. `maint/0.20`, push it like `git push upstream maint/0.20`
+  10. Create and check out a new branch `maint/X.X` e.g. `maint/0.20`, change the workflow "main" to be "stable" (and names "build_docs_main" to "build_docs_stable"), push it like `git push upstream maint/0.20`
 
-  11. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
+  11. Check out and remove the "stable" workflow from `.circleci/config.yml` from the *previously* released `maint/0.xx-1` version, if it exists.
 
-  12. Test it e.g. with
+  12. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
+
+  13. Test it e.g. with
       ```
       $ pip uninstall mne
       $ pip install dist/mne-*-py3-none-any.whl
@@ -70,23 +72,23 @@ Preparation, PyPi, website
       mne:           0.19.0
       ```
 
-  13. Try to upload to TestPyPi with `twine upload dist/*  --repository testpypi --verbose`
+  14. Try to upload to TestPyPi with `twine upload dist/*  --repository testpypi --verbose`
 
-  14. Upload to PyPi with `twine upload dist/* --verbose`
+  15. Upload to PyPi with `twine upload dist/* --verbose`
 
-  15. Checkout `main` branch, and make the following changes:
+  16. Checkout `main` branch, and make the following changes:
 
       1. Change the version number in `mne/_version.py` to next dev version, e.g. `0.21.dev0`
 
       2. Create `doc/changes/latest.inc` and add it (back) to `doc/whats_new.py`
 
-  16. Email listserv and post to Discourse
+  17. Email listserv and post to Discourse
 
-  17. Remove all deprecated features from `main` that are to be removed in the next version.
+  18. Remove all deprecated features from `main` that are to be removed in the next version.
 
-  18. Bump requirements in README.rst to those that will be 2 years old before the next major release; update `fixes.py` to remove shims that are no longer needed; update the `old` CI run to have new minimums; create conda env from them; `make pytest` on the old requirements to make sure everything works; and make a PR with these changes.
+  19. Bump requirements in README.rst to those that will be 2 years old before the next major release; update `fixes.py` to remove shims that are no longer needed; update the `old` CI run to have new minimums; create conda env from them; `make pytest` on the old requirements to make sure everything works; and make a PR with these changes.
 
-  19. close milestone on GitHub
+  20. Close milestone on GitHub
 
 Anaconda (using conda-forge)
 ============================
