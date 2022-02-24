@@ -35,6 +35,10 @@ We list some potential project ideas below, but we welcome other ideas that coul
 
 ## 1. Facilitate access to open EEG/MEG databases
 
+### Project length
+
+175 or 350 hours
+
 ### Difficulty
 
 Medium (requires knowledge of M/EEG data)
@@ -62,6 +66,10 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 
 Medium (requires visualization and time-frequency analysis knowledge)
 
+### Project length
+
+350 hours
+
 ### Possible mentors
 
 [Mainak Jas](https://perso.telecom-paristech.fr/mjas/), [Britta Westner](https://github.com/britta-wstnr), [Sarang Dalal](https://cfin.au.dk/nemo), [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
@@ -81,33 +89,15 @@ Example of NutmegTrip's source-time-frequency mode in action (click for link to 
 - ability to plot on 3D rendered brains not necessary at this stage, but would be helpful if it is written such that it can be extended in the future
 - extra credit: plot corresponding EEG/MEG topography at selected time point. (Not in video, but this can be done in NutmegTrip as well – very useful as a sanity check for source results.)
 
-## 3. Facilitate cloud computing
-
-### Possible mentors
-
-[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
-
-### Difficulty
-
-Hard (requires cloud computing and Python knowledge)
-
-### Goal
-
-Currently, cloud computing with M/EEG data requires multiple manual steps, including remote environment setup, data transfer, monitoring of remote jobs, and retrieval of output data/results. These steps are usually not specific to the analysis of interest, and thus should be something that can be taken care of by MNE.
-
-### Subgoals
-
-- Leverage `dask` and `joblib` or other libs to allow simple integration with MNE processing steps. Ideally this would be achieved in practice by:
-  - One-time (or per-project) setup steps, setting up host keys, access tokens, etc.
-  - In code, switch to cloud computing rather than local computing via a simple change of `n_jobs` parameter, and/or context manager like `with use_dask(...): ...`.
-- Develop a (short as possible) example that shows people how to run a minimal task remotely, including setting up access, cluster, nodes, etc.
-- Adapt MNE-biomag-group-demo code to use cloud computing (optionally, based on config) rather than local resources.
-
-## 4. Integrate OpenMEEG via improved Python bindings
+## 3. Integrate OpenMEEG via improved Python bindings
 
 ### Difficulty
 
 Medium (requires working with C++ bindings)
+
+### Project length
+
+350 hours
 
 ### Possible mentors
 
