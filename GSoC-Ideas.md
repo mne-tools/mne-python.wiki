@@ -58,6 +58,7 @@ Medium
 - Enable interactive switching between time courses and STFT/spectrogram view for individual traces, including UI elements to control various parameters (clim, cmap, n_fft, etc.)
 - Add a two-control "time slider" and/or "channel slider" that allows setting the time span and channel span to show
 - Optionally, add text overlays for each channel giving their value at the current time point (continuously updating)
+- Add the possibility to load a file from the UI (add button or menu) or to simple drop a file in the window to view it
 
 ## 2. Event system for brain and evoked plots
 
@@ -71,7 +72,7 @@ Medium
 
 ### Possible mentors
 
-[Eric Larson](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
 
 ### Goal
 
