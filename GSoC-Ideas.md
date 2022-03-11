@@ -33,7 +33,58 @@ For modes of communication see our [getting help](https://mne.tools/dev/overview
 
 We list some potential project ideas below, but we welcome other ideas that could fit within the scope of the project!
 
-## 1. Facilitate access to open EEG/MEG databases
+
+## 1. Improve raw data browsing
+
+### Difficulty
+
+Medium
+
+### Project length
+
+350 hours
+
+### Possible mentors
+
+[Eric Larson](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+
+### Goal
+
+[mne-qt-browser](https://github.com/mne-tools/mne-qt-browser) is a modern eletrophysiology browser based on Qt. It offers fast visualization of raw, epochs, and ICA time courses. However, there are many UI and usability improvements that could be added.
+
+### Subgoals
+
+- Improve the [overview bar](https://github.com/mne-tools/mne-qt-browser/issues/27)
+- Enable interactive switching between time courses and STFT/spectrogram view for individual traces, including UI elements to control various parameters (clim, cmap, n_fft, etc.)
+- Add a two-control "time slider" and/or "channel slider" that allows setting the time span and channel span to show
+- Optionally, add text overlays for each channel giving their value at the current time point (continuously updating)
+
+## 2. Event system for brain and evoked plots
+
+### Difficulty
+
+Medium
+
+### Project length
+
+350 hours
+
+### Possible mentors
+
+[Eric Larson](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+
+### Goal
+
+We have an excellent 3D viewer for brain activations, and multiple ways of viewing evoked data (plot_topo, plot_topomap, plot_joint, etc.). We want to integrate these so that you can, for example, click on a time point in a Brain and have the evoked.plot_topomap update. This should be done using callbacks to allow for customizability.
+
+### Subgoals
+
+- Design and implement a callback system for Brain and time-based viewers (plot_topo, plot_topomap, plot_joint, etc.)
+- Provide a simple API for hooking 
+- Possibly allow passing an `(evoked, inv)` pair to Brain to generate source time courses on the fly
+- Possibly allow integrating the `evoked.plot_*` matplotlib figures into the brain viewer directly (this is a UI design problem mostly: should it use tabs, or something else?)
+
+## 3. Facilitate access to open EEG/MEG databases
 
 ### Project length
 
@@ -60,7 +111,7 @@ See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/m
 - http://www.brainsignals.de/ A website that lists a number of MEG datasets available for download.
 - BNCI Horizon (http://bnci-horizon-2020.eu/database/data-sets) has several BCI datasets
 
-## 2. Source-time-frequency visualization of brain data
+## 4. Source-time-frequency visualization of brain data
 
 ### Difficulty
 
@@ -89,7 +140,7 @@ Example of NutmegTrip's source-time-frequency mode in action (click for link to 
 - ability to plot on 3D rendered brains not necessary at this stage, but would be helpful if it is written such that it can be extended in the future
 - extra credit: plot corresponding EEG/MEG topography at selected time point. (Not in video, but this can be done in NutmegTrip as well – very useful as a sanity check for source results.)
 
-## 3. Integrate OpenMEEG via improved Python bindings
+## 5. Integrate OpenMEEG via improved Python bindings
 
 ### Difficulty
 
