@@ -46,7 +46,7 @@ Medium
 
 ### Possible mentors
 
-[Eric Larson](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
 
 ### Goal
 
