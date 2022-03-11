@@ -59,6 +59,7 @@ Medium
 - Add a two-control "time slider" and/or "channel slider" that allows setting the time span and channel span to show
 - Optionally, add text overlays for each channel giving their value at the current time point (continuously updating)
 - Add the possibility to load a file from the UI (add button or menu) or to simple drop a file in the window to view it
+- Multiple other ideas [on this project page](https://github.com/mne-tools/mne-qt-browser/projects/2)
 
 ## 2. Event system for brain and evoked plots
 
