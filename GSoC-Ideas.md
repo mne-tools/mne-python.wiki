@@ -98,7 +98,7 @@ Hard
 
 ### Possible mentors
 
-[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner), [Adam Li](https://github.com/adam2392)
 
 ### Goal
 
