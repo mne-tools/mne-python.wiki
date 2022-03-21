@@ -76,7 +76,7 @@ Preparation, PyPi, website
 
   15. Upload to PyPi with `twine upload dist/* --verbose`
 
-  16. Update `conda-forge/mne-feedstock` manually (faster than waiting for the tickbot)
+  16. Update [`conda-forge/mne-feedstock` manually](https://github.com/conda-forge/mne-feedstock/pull/87) (faster than waiting for the tickbot)
 
   17. Update mne-installers and update links in the installer docs to point to the correct versions in `maint/X.X` and in `main`
 
