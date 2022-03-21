@@ -84,7 +84,7 @@ Preparation, PyPi, website
 
       1. Change the version number in `mne/_version.py` to next dev version, e.g. `0.21.dev0`
 
-      2. Create `doc/changes/latest.inc` and add it (back) to `doc/whats_new.py`
+      2. `cp doc/changes/latest.inc.template doc/changes/latest.inc`, `git add doc/changes/latest.inc`, edit it, and add it (back) to `doc/whats_new.py`
 
   19. Email listserv and post to Discourse
 
