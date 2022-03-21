@@ -45,7 +45,7 @@ Preparation, PyPi, website
 
      5. Update ``doc/whats_new.rst`` to point to ``0.20.inc`` instead of ``latest.inc``
 
-  6. In `mne-python`, update `doc/conf.py::html_context['versions_dropdown']` to add an entry and updated stable/devel.
+  6. In `mne-python`, update `doc/_static/versions.json` to add an entry and updated stable/devel.
 
      Update the supported version table in `SECURITY.md`
 
