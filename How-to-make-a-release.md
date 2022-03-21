@@ -78,7 +78,7 @@ Preparation, PyPi, website
 
   16. Update [`conda-forge/mne-feedstock` manually](https://github.com/conda-forge/mne-feedstock/pull/87) (faster than waiting for the tickbot)
 
-  17. Update mne-installers and update links in the installer docs to point to the correct versions in `maint/X.X` and in `main`
+  17. [Update mne-installers](https://github.com/mne-tools/mne-installers/pull/105) and update links in the installer docs to point to the correct versions in `maint/X.X` and in `main`
 
   18. Checkout `main` branch, and make the following changes:
 
