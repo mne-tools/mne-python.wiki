@@ -76,19 +76,23 @@ Preparation, PyPi, website
 
   15. Upload to PyPi with `twine upload dist/* --verbose`
 
-  16. Checkout `main` branch, and make the following changes:
+  16. Update `conda-forge/mne-feedstock` manually (faster than waiting for the tickbot)
+
+  17. Update mne-installers and update links in the installer docs to point to the correct versions in `maint/X.X` and in `main`
+
+  18. Checkout `main` branch, and make the following changes:
 
       1. Change the version number in `mne/_version.py` to next dev version, e.g. `0.21.dev0`
 
       2. Create `doc/changes/latest.inc` and add it (back) to `doc/whats_new.py`
 
-  17. Email listserv and post to Discourse
+  19. Email listserv and post to Discourse
 
-  18. Remove all deprecated features from `main` that are to be removed in the next version.
+  20. Remove all deprecated features from `main` that are to be removed in the next version.
 
-  19. Bump requirements in README.rst to those that will be 2 years old before the next major release; update `fixes.py` to remove shims that are no longer needed; update the `old` CI run to have new minimums; create conda env from them; `make pytest` on the old requirements to make sure everything works; and make a PR with these changes.
+  21. Bump requirements in README.rst to those that will be 2 years old before the next major release; update `fixes.py` to remove shims that are no longer needed; update the `old` CI run to have new minimums; create conda env from them; `make pytest` on the old requirements to make sure everything works; and make a PR with these changes.
 
-  20. Close milestone on GitHub
+  22. Close milestone on GitHub
 
 Anaconda (using conda-forge)
 ============================
