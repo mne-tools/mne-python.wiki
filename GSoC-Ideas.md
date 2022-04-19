@@ -20,7 +20,7 @@ For modes of communication see our [getting help](https://mne.tools/dev/overview
 
 ### Writing your GSoC application
 
-- ⚠️MNE-Python must be in the title of your application!⚠️
+- ⚠️"MNE-Python" must be in the title of your application for us to consider it!⚠️
 - [Student application information for Python](https://python-gsoc.org/index.html#apply)
 
 ### Additional reading
