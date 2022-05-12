@@ -64,17 +64,15 @@ Preparation, PyPi, website
   12. Create a wheel and source `.tar.gz` in the `dist/` directory:
 
       ```console
-      $ python setup.py sdist bdist_wheel
+      python setup.py sdist bdist_wheel
       ```
 
   13. Test it e.g. with
       ```console
-      $ pip uninstall mne
-      $ pip install dist/mne-*-py3-none-any.whl
+      pip uninstall mne
+      pip install dist/mne-*-py3-none-any.whl
       ...
-      $ pushd ~; python -c "import mne; mne.sys_info()" | grep mne; popd
-      ...
-      mne:           0.19.0
+      pushd ~; python -c "import mne; mne.sys_info()" | grep mne; popd
       ```
 
   14. Try to upload to TestPyPi with `twine upload dist/*  --repository testpypi --verbose`
