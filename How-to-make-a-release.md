@@ -61,14 +61,19 @@ Preparation, PyPi, website
 
   11. Check out and remove the "stable" workflow from `.circleci/config.yml` from the *previously* released `maint/0.xx-1` version, if it exists.
 
-  12. Do `python setup.py sdist bdist_wheel` to create a wheel and source `.tar.gz` in the `dist/` directory.
+  12. Create a wheel and source `.tar.gz` in the `dist/` directory:
+
+      ```console
+      $ python setup.py sdist bdist_wheel
+      ```
 
   13. Test it e.g. with
-      ```
+      ```console
       $ pip uninstall mne
       $ pip install dist/mne-*-py3-none-any.whl
       ...
       $ pushd ~; python -c "import mne; mne.sys_info()" | grep mne; popd
+      ...
       mne:           0.19.0
       ```
 
