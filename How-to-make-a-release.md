@@ -27,7 +27,7 @@ Preparation, PyPi, website
 
   5. Update `doc/changes/latest.inc`:
 
-     1. Add "Authors" section. Committer list can be generated using:
+     1. Add "Authors" section. Committer list can be generated using (note there is a version number in this command, be sure to update it):
 
             git shortlog -s --group=author --group=trailer:co-authored-by HEAD...v0.21.0 | sed "s/^ *[0-9]* *\t*/* /"
 
