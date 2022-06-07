@@ -51,7 +51,7 @@ Preparation, PyPi, website
 
      In `_version.py` `x.xx.dev0` becomes `x.xx.0`, and in `.circleci/config.yml` and `tools/circleci_download.sh` we bump the version in `"maint/x.xx"`
 
-  7. Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog). Then from the `tools` folder run `python generate_codemeta.py` to update the codemeta metadata for this release.
+  7. Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog). Then from the `tools` folder run `python generate_codemeta.py` to update the codemeta metadata and CITATION.cff files for this release.
 
   8. Commit, push to ``upstream/master``. After CircleCI completes, check https://mne.tools/dev
 
