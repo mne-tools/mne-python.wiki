@@ -1,7 +1,7 @@
 Preparation, PyPi, website
 ==========================
 
-  0. Go to https://github.com/mne-tools/mne-python/issues/10977 and follow the instructions there
+  0. [Update website theme pin](https://github.com/mne-tools/mne-python/issues/10977).
 
   1. Fix Milestone issues and PRs
 
