@@ -1,6 +1,8 @@
 Preparation, PyPi, website
 ==========================
 
+  0. Go to https://github.com/mne-tools/mne-python/issues/10977 and follow the instructions there
+
   1. Fix Milestone issues and PRs
 
   2. Manually update `doc/cited.rst`
