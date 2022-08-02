@@ -31,7 +31,7 @@ Preparation, PyPi, website
 
             git shortlog -s --group=author --group=trailer:co-authored-by HEAD...v0.21.0 | sed "s/^ *[0-9]* *\t*/* /"
 
-        Using the `--group` option in `git shortlog` is important to capture "co-authored-by", and requires `git` 2.29+. If there are authors that are missing here (e.g., first-time contributors who did not push any actual commits but contributed during review/iteration) then you can use this to add names to the commit list (make sure things are clean / not in process before doing this):
+        Using the `--group` option in `git shortlog` is important to capture "co-authored-by", and requires `git` 2.29+ (there is an official git PPA for debian-like systems, see [here](https://git-scm.com/download/linux)). If there are authors that are missing here (e.g., first-time contributors who did not push any actual commits but contributed during review/iteration) then you can use this to add names to the commit list (make sure things are clean / not in process before doing this):
 
             git commit --allow-empty --author="First last <use.git.log.pipe.grep.name@to.find.email.com>" -m "Empty commit for credit"
 
