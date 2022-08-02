@@ -47,15 +47,15 @@ Preparation, PyPi, website
 
   6. Update version in various places:
 
-         i. In `mne-python`, update `doc/_static/versions.json` to add an entry and updated stable/devel.
+     1. In `mne-python`, update `doc/_static/versions.json` to add an entry and updated stable/devel.
 
-         ii. Update the supported version table in `SECURITY.md`
+     2. Update the supported version table in `SECURITY.md`
 
-         iii. In `_version.py` `x.xx.dev0` becomes `x.xx.0`
+     3. In `_version.py` `x.xx.dev0` becomes `x.xx.0`
 
-         iv. in `.circleci/config.yml` bump the version in `"maint/x.xx"`
+     4. in `.circleci/config.yml` bump the version in `"maint/x.xx"`
 
-         v. in `tools/circleci_download.sh` we bump the version in `"maint/x.xx"`
+     5. in `tools/circleci_download.sh` we bump the version in `"maint/x.xx"`
 
   7. Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog). Then from the `tools` folder run `python generate_codemeta.py` to update the codemeta metadata and CITATION.cff files for this release. Then `git add codemeta.json CITATION.cff`. (Note that `CITATION.cff` might need to be added to the exclude or include list of the manifest the first time it is generated).
 
