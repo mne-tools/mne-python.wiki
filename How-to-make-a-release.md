@@ -3,7 +3,7 @@ Preparation, PyPi, website
 
   1. [Update website theme pin](https://github.com/mne-tools/mne-python/issues/10977).
 
-  2. Fix other Milestone issues and PRs, then check [CircleCI docs for latest dev version](https://mne-tools.github.io/dev/), make sure they still look okay and that [they were built/green](https://circleci.com/gh/mne-tools/mne-python/tree/main).
+  2. Fix other Milestone issues and PRs, then check [CircleCI docs for latest dev version](https://mne-tools.github.io/dev/), make sure they still look okay and that [they were built/green](https://circleci.com/gh/mne-tools/mne-python/tree/main). **NOTE**: If any PRs were merged since the most recent overnight run of `build-dev-docs`, you may need to run a `[circle deploy]` to get the docs up-to-date with the desired state of the code at release time.
 
   3. Manually update `doc/cited.rst`
 
