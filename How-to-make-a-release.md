@@ -140,3 +140,31 @@
 ## Close milestone
 
 - [ ] https://github.com/mne-tools/mne-python/milestones
+
+<!--
+## Release on Debian
+
+- [ ] Clone the repo.
+  ```
+  git clone ssh://git.debian.org/git/debian-med/python-mne.git # make sure your ssh key + ssh config is configured
+  cd python-mne
+  uscan --verbose --force-download
+  git import-orig --pristine-tar ../mne-python_XXX.orig.tar.gz
+  dch -i  # update changelog + eventually copyright is need files added
+  ```
+- [ ] Remove the folders and files from previous builds if they exist and build:
+  ```
+  rm -r build; rm mne/html/bootstrap.min.js; rm debian/python-mne*; rm -r debian/python-mne
+  git-buildpackage --git-verbose --git-ignore-new -uc -us --git-tag
+  ```
+- [ ] If the build fails, make modifications, commit the patch and try building again:
+  ```
+  dpkg-source --commit
+  ```
+- [ ] Check if everything conforms to debian build rules:
+  ```
+  lintian -i python-mne*.changes
+  cme fix dpkg-copyright  # to check formatting of copyright file
+  git push
+  ```
+-->
