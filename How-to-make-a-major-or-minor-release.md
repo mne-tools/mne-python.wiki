@@ -127,7 +127,7 @@
 
 <details>
 
-# package for Debian
+## package for Debian
 
 - [ ] *Check out the repo.*
   ```bash
