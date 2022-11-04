@@ -113,7 +113,15 @@
 
 - [ ] email mne_analysis@nmr.mgh.harvard.edu
 - [ ] add a post in the Announcements category on [Discourse](https://mne.discourse.group)
-- [ ] announce on Discord?
+- [ ] announce on Discord
+
+# Close milestone
+
+- [ ] https://github.com/mne-tools/mne-python/milestones
+
+# Do all the deprecations
+
+- [ ] do something like `git grep deprecat`, find all the deprecations that are slated to be removed in the now-current dev version, and open a PR to remove them.
 
 # stuff we no longer do:
 
@@ -145,9 +153,5 @@
   cme fix dpkg-copyright  # check formatting of copyright file
   ```
 - [ ] *Commit the release.* `git push`
-
-# Close milestone
-
-- [ ] https://github.com/mne-tools/mne-python/milestones
 
 </details>
