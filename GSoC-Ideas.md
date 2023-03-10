@@ -46,7 +46,7 @@ Medium
 
 ### Possible mentors
 
-[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner), [Dan McCloy](https://github.com/drammock)
 
 ### Goal
 
@@ -113,31 +113,3 @@ Any of the following would be helpful:
 - Extend support and add an example of using linear regression / deconvolution with a suitable pupil kernel and/or kernel estimation
 - Visualization functions for time-varying network directed/undirected connectivity
 - Adapt any other necessary code from the obsolete [pyeparse](https://github.com/pyeparse/pyeparse)
-
-
-## 4. Facilitate access to open EEG/MEG databases
-
-### Project length
-
-175 or 350 hours
-
-### Difficulty
-
-Medium (requires knowledge of M/EEG data)
-
-### Possible mentors
-[Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner), [Daniel McCloy](https://github.com/drammock)
-
-### Goal
-
-The aim of this project is to improve the access to open EEG/MEG databases via the `mne.datasets` module, in other words, improve our dataset fetchers. There is physionet, but much more. Having a consistent API to access multiple data source would be great.
-
-### Subgoals
-
-See https://github.com/mne-tools/mne-python/issues/2852 and https://github.com/mne-tools/mne-python/issues/3585 for some ideas, or:
-
-- MMN dataset (http://www.fil.ion.ucl.ac.uk/spm/data/eeg_mmn/ ) used for tutorial/publications applying DCM for ERP analysis using SPM. 
-- Human Connectome Project Datasets (http://www.humanconnectome.org/data/ ). Over a 3-year span (2012-2015), the Human Connectome Project (HCP) scanned 1,200 healthy adult subjects. The available data includes MR structural scans, behavioral data and (on a subset of the data) resting state and/or task MEG data.
-- Kymata Datasets (https://kymata-atlas.org/datasets). Current and archived EMEG measurement data, used to test hypotheses in the Kymata atlas. The participants are healthy human adults listening to the radio and/or watching films, and the data is comprised of (averaged) EEG and MEG sensor data and source current reconstructions.
-- http://www.brainsignals.de/ A website that lists a number of MEG datasets available for download.
-- BNCI Horizon (http://bnci-horizon-2020.eu/database/data-sets) has several BCI datasets
