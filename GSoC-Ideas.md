@@ -136,5 +136,4 @@ Any of the following would be helpful:
 - Finish data reading PR
 - Add any necessary preprocessing functions (interpolation during blinks, etc.)
 - Extend support and add an example of using linear regression / deconvolution with a suitable pupil kernel and/or kernel estimation
-- Visualization functions for time-varying network directed/undirected connectivity
 - Adapt any other necessary code from the obsolete [pyeparse](https://github.com/pyeparse/pyeparse)
