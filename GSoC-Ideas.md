@@ -34,7 +34,7 @@ For modes of communication see our [getting help](https://mne.tools/dev/overview
 We list some potential project ideas below, but we welcome other ideas that could fit within the scope of the project!
 
 
-## 1. Improve raw data browsing
+## 1a. Improve raw data browsing (pyqtgraph)
 
 ### Difficulty
 
@@ -60,6 +60,31 @@ Medium
 - Optionally, add text overlays for each channel giving their value at the current time point (continuously updating)
 - Add the possibility to load a file from the UI (add button or menu) or to simple drop a file in the window to view it
 - Multiple other ideas [on this project page](https://github.com/mne-tools/mne-qt-browser/projects/2)
+
+## 1b. Improve raw data browsing (matplotlib)
+
+### Difficulty
+
+Medium
+
+### Project length
+
+350 hours
+
+### Possible mentors
+
+[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner), [Dan McCloy](https://github.com/drammock)
+
+### Goal
+
+The newer `pyqtgraph`-based data browser in 1a is modeled on our original Matplotlib-based browser. The Matplotlib data browser is better tested and more feature-complete, but less performant than its `pyqtgraph`-based counterpart. The main goal is to improve rendering speed. Secondary goals include re-working some of the dialog windows to leverage modern matplotlib capabilities, and adding a zoom-to-rectangle feature.
+
+### Subgoals
+
+- Speed up rendering, both when scrolling (through time or through channels) and when toggling projections on and off (see [visualizing how projectors affect the signal](https://mne.tools/dev/auto_tutorials/preprocessing/50_artifact_correction_ssp.html#visualizing-how-projectors-affect-the-signal)). This may involve some or all of the following: [blitting](https://matplotlib.org/stable/tutorials/advanced/blitting.html), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html#module-multiprocessing) (to precompute projected data), working with [SubFigures](https://matplotlib.org/stable/gallery/subplots_axes_and_figures/subfigures.html), [LineCollections](https://matplotlib.org/stable/gallery/shapes_and_collections/line_collection.html), [clipping](https://matplotlib.org/stable/gallery/images_contours_and_fields/image_clip_path.html).
+- Add zoom-to-rectangle (click-drag-release, or fixed ratio zoom-to-pointer; [#7006](https://github.com/mne-tools/mne-python/issues/7006))
+- Rework the [MNEAnnotationFigure](https://github.com/mne-tools/mne-python/blob/2bd0c3ee25606fc1e755fe589b0cc6bf409d3f84/mne/viz/_mpl_figure.py#L178) and [MNESelectionFigure](https://github.com/mne-tools/mne-python/blob/2bd0c3ee25606fc1e755fe589b0cc6bf409d3f84/mne/viz/_mpl_figure.py#L271) to address recent changes in the Matplotlib API (see partial progress in [#11417](https://github.com/mne-tools/mne-python/pull/11417) and [#11409](https://github.com/mne-tools/mne-python/pull/11409)).
+- Improve interaction with annotations (e.g., [#9133](https://github.com/mne-tools/mne-python/issues/9133))
 
 ## 2. Event system for brain and evoked plots
 
