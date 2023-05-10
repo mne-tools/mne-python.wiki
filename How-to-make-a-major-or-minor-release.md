@@ -51,9 +51,6 @@
 
 - [ ] In mne-python, update `doc/_static/versions.json` to add an entry and updated stable/devel.
 - [ ] Update the supported version table in `SECURITY.md`
-- [ ] In `mne/_version.py` change `X.Y.dev0` to `X.Y.0`
-- [ ] In `.circleci/config.yml` bump the version in "maint/X.Y"
-- [ ] In `tools/circleci_download.sh` bump the version in `"$CIRCLE_BRANCH" == "maint/X.Y"`
 
 # update codemeta and citation
 
