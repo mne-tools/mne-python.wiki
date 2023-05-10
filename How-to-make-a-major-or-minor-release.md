@@ -47,7 +47,7 @@
 - [ ] *Rename changelog file.* `git mv doc/changes/latest.inc doc/changes/X.Y.inc`
 - [ ] Update `doc/whats_new.rst` to point to `X.Y.inc` instead of `latest.inc`
 
-# update the version string
+# update some version strings
 
 - [ ] In mne-python, update `doc/_static/versions.json` to add an entry and updated stable/devel.
 - [ ] Update the supported version table in `SECURITY.md`
@@ -90,16 +90,15 @@
 
 - [ ] *Update conda-forge/mne-feedstock.* This will eventually happen automatically ([example here](https://github.com/conda-forge/mne-feedstock/pull/11), but you can speed things up by [opening a manual pull request](https://github.com/conda-forge/mne-feedstock/pull/105). At a minimum, you must update `version` and `sha256` in `recipe/meta.yaml`; other additions will depend on what has changed for the project (e.g., minimum dependency versions). You can get the sha sum from `sha256 dist/mne-X.Y.Z.tar.gz` (with X.Y.Z subsituted for the real version number, of course)
 
-# update version numbers (again)
+# update changelog (again)
 
-- [ ] Change the version number in `mne/_version.py` to next dev version, e.g. `X.Y+1.dev0`
 - [ ] *Restore latest.inc.*
   ```bash
   cp doc/changes/latest.inc.template doc/changes/latest.inc
   git add doc/changes/latest.inc
   ```
   Now edit the version number in it, and add it (back) to the list of `include`s in `doc/whats_new.py`
-- [ ] Commit and push these changes to `main`
+- [ ] Commit and push to `main`
 
 # update MNE Installers
 
