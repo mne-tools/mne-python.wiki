@@ -124,7 +124,7 @@
 
 # Do all the deprecations
 
-- [ ] do something like `git grep deprecat`, find all the deprecations that are slated to be removed in the now-current dev version, and open a PR to remove them.
+- [ ] do something like `git grep deprecat -- ':!*.js' mne/`, find all the deprecations that are slated to be removed in the now-current dev version, and open a PR to remove them.
 
 # stuff we no longer do:
 
