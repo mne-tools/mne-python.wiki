@@ -69,7 +69,7 @@
 # create new stable branch
 
 - [ ] Create and check out a new branch `maint/X.Y`
-- [ ] Edit `.circleci/config.yml` to change names "build_docs_main" to "build_docs_stable" ([example commit](https://github.com/mne-tools/mne-python/commit/cdab4766a78a462b57cb703fce6941a592a4ecbc)), and change the workflow name from "main" to "stable". Commit and push this change (`git push upstream maint/X.Y`).
+- [ ] Edit `.circleci/config.yml` to change names "build_docs_main" to "build_docs_stable" ([example commit](https://github.com/mne-tools/mne-python/commit/43a89f943a991595ed2934eb63f08e60c36e4a8d)), change the workflow name from "main" to "stable", and change the branch filter from `main` to `/maint\/.*/` (regex). Commit and push this change (`git push upstream maint/X.Y`).
 - [ ] Edit `setup.py` to have the following lines at the top:
 
   ```
