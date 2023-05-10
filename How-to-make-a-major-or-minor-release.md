@@ -55,7 +55,7 @@
 # update codemeta and citation
 
 - [ ] Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog).
-- [ ] Then run `cd tools/ && python generate_codemeta.py X.Y.Z` to update the codemeta metadata and CITATION.cff files for this release, and stage them: `git add codemeta.json CITATION.cff`
+- [ ] Then run `python tools/generate_codemeta.py X.Y.Z` to update the codemeta metadata and CITATION.cff files for this release, and stage them: `git add codemeta.json CITATION.cff`
 
 # commit and push
 
