@@ -69,7 +69,7 @@
 # create new stable branch
 
 - [ ] Create and check out a new branch `maint/X.Y`
-- [ ] Edit `.circleci/config.yml` to change names "build_docs_main" to "build_docs_stable" ([example commit](https://github.com/mne-tools/mne-python/commit/43a89f943a991595ed2934eb63f08e60c36e4a8d)), change the workflow name from "main" to "stable", and change the branch filter from `main` to `/maint\/.*/` (regex). Commit and push this change (`git push upstream maint/X.Y`).
+- [ ] Edit `.circleci/config.yml` to change names "build_docs_main" to "build_docs_stable" ([example commit](https://github.com/mne-tools/mne-python/commit/43a89f943a991595ed2934eb63f08e60c36e4a8d)), change the workflow name from "main" to "stable", change the branch filter from `main` to `/maint\/.*/` (regex), and change the scheduled build time to 4 AM GMT (e.g., [this commit](https://github.com/mne-tools/mne-python/commit/817b56298fd164f3b02f5c159044c93e19fd9335)). Commit and push this change (`git push upstream maint/X.Y`).
 - [ ] Edit `setup.py` to have the following lines at the top:
 
   ```
