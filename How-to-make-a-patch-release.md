@@ -21,8 +21,7 @@
 
 # update the version string
 
-- [ ] In `mne/_version.py` change `X.Y.Z` to `X.Y.Z+1`
-
+- [ ] In `mne/setup.py` change `os.environ["SETUPTOOLS_SCM_PRETEND_VERSION"] = "X.Y.Z"` to `X.Y.Z+1`
 
 # update codemeta and citation
 
