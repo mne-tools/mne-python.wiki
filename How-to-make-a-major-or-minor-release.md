@@ -17,14 +17,10 @@
   ```console
   $ git reset --soft 3c7b371fc5  # find the appropriate hash, should be the previous "Archive X-1.Y" commit
   $ git commit -am "X.Y Squash"
-  $ git push origin main -f
-  ```
-- [ ] Manually archive the current version and link the new version to stable (see [this example PR](https://github.com/mne-tools/mne-tools.github.io/pull/13)): 
-  ```console
   $ cp -a stable X.W  # the previous stable version
   $ git add X.W/*
   $ git commit -m "Archive X.W"
-  $ git push origin main
+  $ git push origin -f main
   ```
 
 # update changelog
