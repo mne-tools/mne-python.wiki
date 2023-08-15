@@ -73,7 +73,7 @@
       os.environ["SETUPTOOLS_SCM_PRETEND_VERSION"] = "X.Y.Z"
   ```
   This forces the version to stay fixed even though we will occasionally (and right now) push a commit to `maint/X.Y`.
-- [ ] Check out the *previous* stable branch (`maint/X.Y-1` or `maint/X-1.Y`) and remove the "stable" workflow from `.circleci/config.yml`. Commit and push this to the appropriate `maint` branch.
+- [ ] Check out the *previous* stable branch (`maint/X.Y-1` or `maint/X-1.Y`) and remove the "stable" workflow from `.circleci/config.yml`. Commit and push this to the appropriate `maint/X-1.Y` branch with `[ci skip]` in the commit message.
 
 # package for PyPI
 
