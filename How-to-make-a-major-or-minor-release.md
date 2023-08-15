@@ -15,7 +15,7 @@
 
 - [ ] Squash all website commits since the last release:
   ```console
-  $ git reset --soft 3c7b371fc5  # find the appropriate hash
+  $ git reset --soft 3c7b371fc5  # find the appropriate hash, should be the previous "Archive X-1.Y" commit
   $ git commit -am "X.Y Squash"
   $ git push origin main -f
   ```
