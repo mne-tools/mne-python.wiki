@@ -100,7 +100,7 @@
   cp doc/changes/latest.inc.template doc/changes/latest.inc
   git add doc/changes/latest.inc
   ```
-  Now edit the version number in it, and add it (back) to the list of `include`s in `doc/whats_new.py`
+  Now edit the version number in it, and add it (back) to the list of `include`s in `doc/whats_new.rst`
 - [ ] Commit and push to `main`
 
 # update MNE Installers
