@@ -58,7 +58,7 @@
 - [ ] If you have been committing along the way, squash your commits. Otherwise commit all changes made so far
 - [ ] Push to `upstream main` (or merge in your "prep for release" PR)
 
-# make a release tag
+# make a GitHub release and tag
 
 - [ ] Use the GitHub feature "Releases" to make a new release. Use `vX.Y.Z` for all fields (version number, name, description), otherwise they get auto-populated with annoying things. The "target" of the release should be `main`.
 
