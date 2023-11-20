@@ -80,7 +80,7 @@
   cp doc/changes/devel.inc.template doc/changes/devel.inc
   git add doc/changes/devel.inc
   ```
-  Now edit the version number in it, and add it (back) to the list of `include`s in `doc/whats_new.rst`
+  Now edit the version number in it, and add it (back) to the list of `include`s in `doc/development/whats_new.rst`
 - [ ] Commit and push to `main`
 
 # update MNE Installers
