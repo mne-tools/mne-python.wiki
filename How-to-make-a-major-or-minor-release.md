@@ -60,7 +60,7 @@
 
 # make a GitHub release and tag
 
-- [ ] Use the GitHub feature "Releases" to make a new release. Use `vX.Y.Z` for all fields (version number, name, description), otherwise they get auto-populated with annoying things. The "target" of the release should be `main`.
+- [ ] Use the GitHub feature "Releases" to make a new release. Use `vX.Y.Z` for all fields (version number, name, description), otherwise they get auto-populated with annoying things. The "target" of the release should be `main`. This should automatically push to PyPI, which should then automatically trigger a conda-forge update.
 
 # create new stable branch
 
@@ -74,20 +74,6 @@
   ```
   This forces the version to stay fixed even though we will occasionally (and right now) push a commit to `maint/X.Y`. Push.
 - [ ] Check out the *previous* stable branch (`maint/X.Y-1` or `maint/X-1.Y`) and remove the "stable" workflow from `.circleci/config.yml`. Commit and push this to the appropriate `maint/X-1.Y` branch with `[ci skip]` in the commit message.
-
-# package for PyPI
-
-- [ ] *empty the `dist/` folder* (in case you have wheels left from prior releases).
-- [ ] *create wheel and source dist.* `python setup.py sdist bdist_wheel`
-- [ ] *test the wheel.* 
-  ```console
-  $ pip uninstall mne
-  $ pip install dist/mne-*-py3-none-any.whl
-  # [output omitted]
-  $ pushd ~; python -c "import mne; mne.sys_info()" | grep mne; popd
-  ```
-- [ ] *upload to TestPyPI.* `twine upload dist/* --repository testpypi --verbose`
-- [ ] *upload to Real PyPI.* `twine upload dist/* --verbose`
 
 # package for Conda
 
