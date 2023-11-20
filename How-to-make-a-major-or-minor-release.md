@@ -3,7 +3,7 @@
 [Detailed instructions here](https://github.com/mne-tools/mne-python/issues/10977) but the basic steps are:
 
 - [ ] Using an editable install of [the website theme](https://github.com/pydata/pydata-sphinx-theme), build docs locally against current `HEAD` of the theme, and find the newest commit that still looks good with our site
-- [ ] update the website theme pin in our `requirements_doc.txt`.
+- [ ] update the website theme pin in our `pyproject.toml`.
 
 # fix milestone issues / pending PRs.
 
