@@ -27,7 +27,7 @@
 
 - [ ] Generate author list (note there is a version number in this command, be sure to update it):
   ```bash
-  git shortlog -s --group=author --group=trailer:co-authored-by HEAD...v0.21.0 | sed "s/^ *[0-9]* *\t*/* /"
+  git shortlog -s --group=author --group=trailer:co-authored-by HEAD...v1.6.0 | sed "s/^ *[0-9]* *\t*/* /"
   ```
   Using the --group option in `git shortlog` is important to capture "co-authored-by", and requires git 2.29+ (if your git is older than that, there is [an official git PPA for debian-like systems](https://git-scm.com/download/linux)).
 
@@ -37,11 +37,11 @@
   ```
 - [ ] *Ensure full names for all authors.* If there are authors without full names, check if they already exist in `doc/changes/names.inc`; if so, update `.mailmap` to map their full name to their alias. If they're not yet in `doc/changes/names.inc`, use the `--email` option in the `git shortlog` command above to get their email address and ping them to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `doc/changes/names.inc`.
 - [ ] *Deduplicate authors.* Check the list for duplicate names (e.g., Alex Gramfort and Alexandre Gramfort) and deduplicate by adding more `.mailmap` entries.
-- [ ] *Add "authors" section to `doc/changes/latest.inc`.* Rerun the `git shortlog` command above to generate the final list. Look at previous files (`doc/changes/1.0.inc`) for formatting example. Run make codespell and add any violating names to `ignore_words.txt`.
+- [ ] *Add "authors" section to `doc/changes/devel.rst`.* Rerun the `git shortlog` command above to generate the final list. Look at previous files (`doc/changes/1.0.inc`) for formatting example. Run make codespell and add any violating names to `ignore_words.txt`.
 - [ ] *Highlight new contributors.* Manually add + symbols next to new contributors in the list, and make sure their entries are properly formatted. Some users will not be associated with a given pull request / have a `:newcontrib:` entry -- `git grep <name>` can tell you if it's their first time contributing.
-- [ ] *Update changelog title and shortcut.* At the top of `doc/changes/latest.inc` Change "Current" to "Version X.Y.Z (YYYY-MM-DD)", replacing X.Y.Z with the release version being prepared, and YYYY-MM-DD with the release date. Also change `.. _current:` to `.. _changes_X_Y_Z:`.
-- [ ] *Rename changelog file.* `git mv doc/changes/latest.inc doc/changes/X.Y.inc`
-- [ ] Update `doc/whats_new.rst` to point to `X.Y.inc` instead of `latest.inc`
+- [ ] *Update changelog title and shortcut.* At the top of `doc/changes/devel.rst` Change "Current" to "Version X.Y.Z (YYYY-MM-DD)", replacing X.Y.Z with the release version being prepared, and YYYY-MM-DD with the release date. Also change `.. _current:` to `.. _changes_X_Y_Z:`.
+- [ ] *Rename changelog file.* `git mv doc/changes/devel.rst doc/changes/vX.Y.rst`
+- [ ] Update `doc/development/whats_new.rst` to point to `X.Y.inc` instead of `devel.rst`
 
 # update some version strings
 
