@@ -65,7 +65,7 @@
 # create new stable branch
 
 - [ ] Create and check out a new branch `maint/X.Y` based on current `upstream/main` / tag `vX.Y.Z`
-- [ ] Edit `.circleci/config.yml` to change names "build_docs_main" to "build_docs_stable", change the workflow name from "main" to "stable", change the branch filter from `main` to `/maint\/.*/` (regex), and change the scheduled build time to 4 AM GMT (e.g., [this commit](https://github.com/mne-tools/mne-python/commit/8baf77a50aaf3815c73e1c41d9d9f4432dcec468), which also contains the following step as well).
+- [ ] Edit `.circleci/config.yml` to change names "build_docs_main" to "build_docs_stable", change the workflow name from "main" to "stable", change the branch filter from `main` to `/maint\/.*/` (regex), and change the scheduled build time to 4 AM GMT (e.g., [this commit](https://github.com/mne-tools/mne-python/commit/87a73645336ab0e470f06e223b1fdc585481817d), which also contains the following step as well).
 - [ ] Edit `pyproject.toml` to have `version = "X.Y.Z" instead of "dynamic = ["version"]`. Push.
 - [ ] Check out the *previous* stable branch (`maint/X.Y-1` or `maint/X-1.Y`) and remove the "stable" workflow from `.circleci/config.yml`. Commit and push this to the appropriate `maint/X-1.Y` branch with `[ci skip]` in the commit message.
 
