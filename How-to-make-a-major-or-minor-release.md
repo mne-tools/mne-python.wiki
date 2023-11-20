@@ -77,8 +77,8 @@
 
 - [ ] *Restore latest.inc.*
   ```bash
-  cp doc/changes/latest.inc.template doc/changes/latest.inc
-  git add doc/changes/latest.inc
+  cp doc/changes/devel.inc.template doc/changes/devel.inc
+  git add doc/changes/devel.inc
   ```
   Now edit the version number in it, and add it (back) to the list of `include`s in `doc/whats_new.rst`
 - [ ] Commit and push to `main`
