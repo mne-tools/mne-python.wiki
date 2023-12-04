@@ -86,7 +86,7 @@ The newer `pyqtgraph`-based data browser in 1a is modeled on our original Matplo
 - Rework the [MNEAnnotationFigure](https://github.com/mne-tools/mne-python/blob/2bd0c3ee25606fc1e755fe589b0cc6bf409d3f84/mne/viz/_mpl_figure.py#L178) and [MNESelectionFigure](https://github.com/mne-tools/mne-python/blob/2bd0c3ee25606fc1e755fe589b0cc6bf409d3f84/mne/viz/_mpl_figure.py#L271) to address recent changes in the Matplotlib API (see partial progress in [#11417](https://github.com/mne-tools/mne-python/pull/11417) and [#11409](https://github.com/mne-tools/mne-python/pull/11409)).
 - Improve interaction with annotations (e.g., [#9133](https://github.com/mne-tools/mne-python/issues/9133), [#8946](https://github.com/mne-tools/mne-python/issues/8946), [#9199](https://github.com/mne-tools/mne-python/issues/9199))
 
-## 2. Event system for brain and evoked plots
+## 2. Utilize event system for brain and evoked plots
 
 ### Difficulty
 
@@ -94,24 +94,25 @@ Medium
 
 ### Project length
 
-350 hours
+175 hours, 350 hours
 
 ### Possible mentors
 
-[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner)
+[Eric Larson](https://github.com/larsoner), [Marijn van Vliet](https://github.com/wmvanvliet)
 
 ### Goal
 
-We have an excellent 3D viewer for brain activations, and multiple ways of viewing evoked data (plot_topo, plot_topomap, plot_joint, etc.). We want to integrate these so that you can, for example, click on a time point in a Brain and have the evoked.plot_topomap update. This should be done using callbacks to allow for customizability.
+We have an excellent 3D viewer for brain activations, and multiple ways of viewing evoked data (plot_topo, plot_topomap, plot_joint, etc.), and an event system for linking them. We want to integrate these so that you can, for example, click on a time point in a Brain and have the evoked.plot_topomap update. This should be done using callbacks to allow for customizability.
 
 ### Subgoals
 
-- Design and implement a callback system for Brain and time-based viewers (plot_topo, plot_topomap, plot_joint, etc.)
-- Provide a simple API for hooking 
-- Possibly allow passing an `(evoked, inv)` pair to Brain to generate source time courses on the fly
-- Possibly allow integrating the `evoked.plot_*` matplotlib figures into the brain viewer directly (this is a UI design problem mostly: should it use tabs, or something else?)
+Create missing functionality such as:
 
-## 3. Eye-tracking data support
+- Build an Xfit replacement: https://github.com/mne-tools/mne-python/pull/12071, https://github.com/mne-tools/mne-python/pull/12070, etc.
+- Improve inverse interactivity, e.g., allow `(evoked, inv)` pair to Brain to generate source time courses on the fly
+- Integrate the `evoked.plot_*` matplotlib figures into the brain viewer directly (this is a UI design problem mostly: should it use tabs, or something else?)
+
+## 3. Refactor EGIMFF to use mffpy
 
 ### Difficulty
 
@@ -119,21 +120,17 @@ Medium
 
 ### Project length
 
-175 or 350 hours
+175 hours
 
 ### Possible mentors
 
-[Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/larsoner), [Dan McCloy](https://github.com/drammock)
+[Eric Larson](https://github.com/larsoner), [Dan McCloy](https://github.com/drammock)
 
 ### Goal
 
-MNE-Python has a PR open to add Eyelink data reading and channel types. After this is merged (possibly with GSoC help!), standard eye-tracking data preprocessing, regression, and visualization methods will be needed. This requires some domain-specific knowledge, i.e., some experience with eye-tracking data collection and analysis.
+MNE-Python uses internal code for reading EGI-MFF files, but we should leverage mffpy instead. See for example:
 
-### Subgoals
-
-Any of the following would be helpful:
-
-- Finish data reading PR
-- Add any necessary preprocessing functions (interpolation during blinks, etc.)
-- Extend support and add an example of using linear regression / deconvolution with a suitable pupil kernel and/or kernel estimation
-- Adapt any other necessary code from the obsolete [pyeparse](https://github.com/pyeparse/pyeparse)
+- https://github.com/mne-tools/mne-python/issues/6937
+- https://github.com/mne-tools/mne-python/issues/8038
+- https://github.com/mne-tools/mne-python/issues/11380
+- https://github.com/mne-tools/mne-python/issues/12262
