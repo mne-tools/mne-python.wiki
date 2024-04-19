@@ -81,12 +81,12 @@
 
 Back on `main`:
 
-- [ ] *Restore latest.inc.*
+- [ ] *Restore devel.rst*
   ```bash
-  cp doc/changes/devel.inc.template doc/changes/devel.inc
-  git add doc/changes/devel.inc
+  cp doc/changes/devel.rst.template doc/changes/devel.rst
+  git add doc/changes/devel.rst
   ```
-  Now edit the version number in it, and add it (back) to the list of `include`s in `doc/development/whats_new.rst`
+- [ ] Add `../changes/devel.rst` back into the `toctree::` in `doc/development/whats_new.rst`
 - [ ] Commit and push to `main`
 
 # update MNE Installers
