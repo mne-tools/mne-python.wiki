@@ -79,6 +79,8 @@
 
 # update changelog (again)
 
+Back on `main`:
+
 - [ ] *Restore latest.inc.*
   ```bash
   cp doc/changes/devel.inc.template doc/changes/devel.inc
