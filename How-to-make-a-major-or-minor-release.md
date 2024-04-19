@@ -9,7 +9,7 @@
 
 - [ ] Fix other milestone issues and PRs.
 - [ ] Check [dev-docs build](https://mne-tools.github.io/dev/) to make sure they look OK, and check [CircleCI](https://circleci.com/gh/mne-tools/mne-python/tree/main) to make sure the most recent build was green. **NOTE:** If any PRs were merged since the most recent overnight run of `build-dev-docs`, you may need to run a `[circle deploy]` to get the docs up-to-date with the desired state of the code at release time.
-- [ ] Manually update counts in `docs/cited.rst`
+- [ ] Manually update counts in `doc/documentation/cited.rst`
 
 # update website repo (mne-tools/mne-tools.github.io)
 
