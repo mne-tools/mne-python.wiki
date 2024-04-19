@@ -37,7 +37,11 @@
   ```
 - [ ] *Ensure full names for all authors.* If there are authors without full names, check if they already exist in `doc/changes/names.inc`; if so, update `.mailmap` to map their full name to their alias. If they're not yet in `doc/changes/names.inc`, use the `--email` option in the `git shortlog` command above to get their email address and ping them to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `doc/changes/names.inc`.
 - [ ] *Deduplicate authors.* Check the list for duplicate names (e.g., Alex Gramfort and Alexandre Gramfort) and deduplicate by adding more `.mailmap` entries.
-- [ ] *Add "authors" section to `doc/changes/devel.rst`.* Rerun the `git shortlog` command above to generate the final list. Look at previous files (`doc/changes/1.0.inc`) for formatting example. Run make codespell and add any violating names to `ignore_words.txt`.
+- [ ] Use towncrier to turn stubs into a finalized page by running `towncrier` in the project root:
+  ```bash
+  towncrier build --yes --version 1.8.0
+  ```
+- [ ] *Add "authors" section to the bottom of `doc/changes/devel.rst` and remove `towncrier` cruft.* Rerun the `git shortlog` command above to generate the final list. Look at previous files (`doc/changes/v1.7.rst`) for formatting example. Run make codespell and add any violating names to `ignore_words.txt`.
 - [ ] *Highlight new contributors.* Manually add + symbols next to new contributors in the list, and make sure their entries are properly formatted. Some users will not be associated with a given pull request / have a `:newcontrib:` entry -- `git grep <name>` can tell you if it's their first time contributing.
 - [ ] *Update changelog title and shortcut.* At the top of `doc/changes/devel.rst` Change "Current" to "Version X.Y.Z (YYYY-MM-DD)", replacing X.Y.Z with the release version being prepared, and YYYY-MM-DD with the release date. Also change `.. _current:` to `.. _changes_X_Y_Z:`.
 - [ ] *Rename changelog file.* `git mv doc/changes/devel.rst doc/changes/vX.Y.rst`
