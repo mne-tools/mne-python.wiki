@@ -13,6 +13,12 @@
   - Fix bug in the ``.whatever()`` where something was wrongly computed for some inputs (:gh:`00000` by `Some Contributor`_)
   ```
 
+To get the content for this, the towncrier stubs should have been backported as well, so you can do for example:
+```
+towncrier build --draft >> doc/changes/v1.7.rst
+rm doc/changes/devel/*.rst
+```
+Then move the contents from the bottom of v1.7.rst to the v1.7.1 section and add the `Authors` list manually.
 
 # check stable website
 
@@ -21,7 +27,7 @@
 
 # update the version string
 
-- [ ] In `mne/setup.py` change `os.environ["SETUPTOOLS_SCM_PRETEND_VERSION"] = "X.Y.Z"` to `X.Y.Z+1`
+- [ ] In `pyproject.toml` change `version = "X.Y.Z"` to `X.Y.Z+1`
 
 # update codemeta and citation
 
@@ -41,22 +47,11 @@
 
 # package for PyPI
 
-- [ ] *empty the `dist/` folder* (in case you have wheels left from prior releases).
-- [ ] *create wheel and source dist.* `python setup.py sdist bdist_wheel`
-- [ ] *test the wheel.* 
-  ```console
-  $ pip uninstall mne
-  $ pip install dist/mne-*-py3-none-any.whl
-  # [output omitted]
-  $ pushd ~; python -c "import mne; mne.sys_info()" | grep mne; popd
-  ```
-- [ ] *upload to TestPyPI.* `twine upload dist/* --repository testpypi --verbose`
-- [ ] *upload to Real PyPI.* `twine upload dist/* --verbose`
-
+This is taken care of by `.github/workflows/release.yml`.
 
 # package for Conda
 
-- [ ] *Update conda-forge/mne-feedstock.* This will eventually happen automatically ([example here](https://github.com/conda-forge/mne-feedstock/pull/11), but you can speed things up by [opening a manual pull request](https://github.com/conda-forge/mne-feedstock/pull/105). At a minimum, you must update `version` and `sha256` in `recipe/meta.yaml`; other additions will depend on what has changed for the project (e.g., minimum dependency versions). You can get the sha sum from `sha256 dist/mne-X.Y.Z.tar.gz` (with X.Y.Z subsituted for the real version number, of course).
+- [ ] *Update conda-forge/mne-feedstock.* This will eventually happen automatically ([example here](https://github.com/conda-forge/mne-feedstock/pull/11), but you can speed things up by [opening a manual pull request](https://github.com/conda-forge/mne-feedstock/pull/105). At a minimum, you must update `version` and `sha256` in `recipe/meta.yaml` and set `build` to `0` if it's not already; other additions will depend on what has changed for the project (e.g., minimum dependency versions). You can get the sha sum from `sha256 dist/mne-X.Y.Z.tar.gz` (with X.Y.Z subsituted for the real version number, of course).
 
 
 # update MNE Installers
