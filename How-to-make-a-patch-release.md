@@ -1,24 +1,22 @@
 # update changelog
 
-- [ ] anything that has been backported, copy over its what's new entry from `doc/changes/latest.inc` on `main` into a new patch release section in `doc/changes/X.Y.inc` on `maint/X.Y` branch. The new section for the patch release should mirror the structure of the minor release notes, i.e., for patch release Z add something like this to the top of `doc/changes/X.Y.inc`:
+- [ ] Create a new patch release section in `doc/changes/X.Y.inc` on `maint/X.Y` branch in the file `doc/changes/X.Y.inc`:
 
   ```rst
-  .. _changes_X_Y_Z:
+  .. _changes_X_Y_Z+1:
 
-  Version X.Y.Z (YYYY-MM-DD)
+  Version X.Y.Z+1 (YYYY-MM-DD)
   --------------------------
 
-  Bugs
-  ----
-  - Fix bug in the ``.whatever()`` where something was wrongly computed for some inputs (:gh:`00000` by `Some Contributor`_)
   ```
 
-To get the content for this, the towncrier stubs should have been backported as well, so you can do for example:
-```
-towncrier build --draft >> doc/changes/v1.7.rst
-rm doc/changes/devel/*.rst
-```
-Then move the contents from the bottom of v1.7.rst to the v1.7.1 section and add the `Authors` list manually.
+- [ ] Populate the contents using `towncrier` stubs that (should) have been backported automatically, e.g.:
+
+  ```
+  towncrier build --draft >> doc/changes/v1.7.rst
+  rm doc/changes/devel/*.rst
+  ```
+  Then move the contents from the bottom of `v1.7.rst` to the `v1.7.1` section and add the `Authors` list manually.
 
 # check stable website
 
