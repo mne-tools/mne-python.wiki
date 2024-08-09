@@ -1,6 +1,6 @@
 # MNE-Python
 
-[MNE-Python](https://mne.tools/dev/) is planning to participate in the GSOC 2024 under the 🐍 Python Software Foundation (PSF) umbrella.
+[MNE-Python](https://mne.tools/dev/) regularly participates in GSoC (as a sub-org under the 🐍 Python Software Foundation (PSF) umbrella organization).
 
 > Note: If you are not currently pursuing research activities in MEG or EEG and do not use or do not plan to use MNE-Python for your own research, our GSoC might not be for you. Our projects require domain-specific interest and are not simple coding jobs.
 
@@ -28,6 +28,10 @@ For modes of communication see our [getting help](https://mne.tools/dev/overview
 - [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 - https://python-gsoc.org/
 
+Additionally, we expect GSoC participants to be pro-active about communicating with mentors frequently.
+We typically schedule weekly meetings on Discord, but you should also expect to check in with your mentors at least 1-2 other times per week to make sure things stay on track.
+These are not necessarily meetings (though they might be) --- it could be an `@username` ping on GitHub to say "hey mentor, this test is failing and I don't know why", or an email or Discord message saying "I've finished A and B, but won't get to C before our next meeting because I'm busy the next 2 days", or it could be a full-blown pair programming session.
+Regardless of the form it takes (which you'll work out with your mentors, and might change from week to week), expect to be communicating regularly throughout the project period.
 
 # Project ideas
 
