@@ -1,9 +1,6 @@
-# update pinned website theme commit
+# make sure website looks okay
 
-[Detailed instructions here](https://github.com/mne-tools/mne-python/issues/10977) but the basic steps are:
-
-- [ ] Using an editable install of [the website theme](https://github.com/pydata/pydata-sphinx-theme), build docs locally against current `HEAD` of the theme, and find the newest commit that still looks good with our site
-- [ ] update the website theme pin in our `pyproject.toml`.
+- [ ] We no longer use an upper bound on the theme version, so make sure https://mne.tools/dev looks okay 
 
 # fix milestone issues / pending PRs.
 
