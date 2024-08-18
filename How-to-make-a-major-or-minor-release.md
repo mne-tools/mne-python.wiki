@@ -1,6 +1,7 @@
-# make sure website looks okay
+# make sure website looks okay and update credit
 
 - [ ] We no longer use an upper bound on the theme version, so make sure https://mne.tools/dev looks okay 
+- [ ] Go to our [Contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and manually `Run Workflow` if needed to trigger an update of the PR jsons.
 
 # fix milestone issues / pending PRs.
 
