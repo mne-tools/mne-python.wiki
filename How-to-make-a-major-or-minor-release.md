@@ -13,7 +13,14 @@
 
 - [ ] Squash all website commits since the last release:
   ```console
-  $ git reset --soft 3c7b371fc5  # find the appropriate hash, should be the previous "Archive X-1.Y" commit
+  # find the appropriate hash, should be the previous "Archive X-1.Y" commit
+  $ git log | grep -B4 "Archive" | head -5
+  commit e9ec0b8f29b791a2a60764976d595923b24eb302
+  Author: Eric Larson <larson.eric.d@gmail.com>
+  Date:   Fri Apr 19 09:26:05 2024 -0400
+
+      Archive 1.6
+  $ git reset --soft e9ec0b8f29b791a2a60764976d595923b24eb302
   $ git commit -am "X.Y Squash"
   $ cp -a stable X.W  # the previous stable version
   $ git add X.W/*
