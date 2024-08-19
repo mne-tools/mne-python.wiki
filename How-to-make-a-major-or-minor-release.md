@@ -96,7 +96,7 @@ Back on `main`:
 
 # update MNE Installers
 
-- [ ] *Update MNE Installers.* Using `git grep "1\.6\.[0-9]"` for example go through and change to `1.7.0`. Run `python tests/test_outdated.py` to anticipate necessary updates. Here is an [example PR]()
+- [ ] *Update MNE Installers.* Using `git grep "1\.6\.[0-9]"` for example go through and change to `1.7.0`.
 - [ ] *Update documentation links to installers.* Change button links `doc/install/installers.rst` to point to the new installer files. Make sure to update links for all 3 platforms. Push this change to both `maint/X.Y` and `main`, **with commit message `[circle deploy]`**.
 
 # announce the release
