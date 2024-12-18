@@ -14,6 +14,10 @@
 - [ ] Squash all website commits since the last release:
   ```console
   # find the appropriate hash, should be the previous "Archive X-1.Y" commit
+  $ git fetch origin
+  $ git checkout main
+  $ git reset --hard origin/main
+  $ git clean -xdf
   $ git log | grep -B4 "Archive" | head -5
   commit e9ec0b8f29b791a2a60764976d595923b24eb302
   Author: Eric Larson <larson.eric.d@gmail.com>
