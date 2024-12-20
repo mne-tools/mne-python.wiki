@@ -125,7 +125,7 @@ Back on `main`:
 
 # Bump minimums
 
-- Look at `pyproject.toml` and bump minimums to the package releases that existed ~2 years ago at the expected time of next release, e.g., by looking [on PyPI release pages](https://pypi.org/project/pandas/#history). Change the "old" CI job to match.
+- Look at `pyproject.toml` and bump minimums to the package releases that existed ~2 years ago at the expected time of next release, e.g., by looking [on PyPI release pages](https://pypi.org/project/pandas/#history).
 
 # stuff we no longer do:
 
