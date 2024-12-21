@@ -116,16 +116,12 @@ Back on `main`:
 
 # Do all the deprecations
 
-- [ ] Find all the deprecations that are slated to be removed in the now-current dev version, and open a PR to remove them with something like:
-
-  ```console
-  git grep -iI "\(deprecat\|futurewarning\)" -- ':!*.js' ':!*/conftest.py' ':!*/docs.py' ':!*/test_docs.py' mne/
-  ```
-- [ ] be sure to also search for `FutureWarning` too (hopefully there aren't any `DeprecationWarning` as we try to stick to `FutureWarning` only).
+- [ ] Find all the deprecations that are slated to be removed in the now-current dev version, and open a PR to remove them with something like `make -C tools/dev dep`, which will `git grep` deprecation and `FutureWarning`-related things for you.
 
 # Bump minimums
 
 - Look at `pyproject.toml` and bump minimums to the package releases that existed ~2 years ago at the expected time of next release, e.g., by looking [on PyPI release pages](https://pypi.org/project/pandas/#history).
+- Bump the `mne==1.9.0` requirement in `.pre-commit-config.yaml`
 
 # stuff we no longer do:
 
