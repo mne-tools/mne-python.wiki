@@ -138,3 +138,25 @@ MNE-Python uses internal code for reading EGI-MFF files, but we should leverage 
 - https://github.com/mne-tools/mne-python/issues/8038
 - https://github.com/mne-tools/mne-python/issues/11380
 - https://github.com/mne-tools/mne-python/issues/12262
+
+## 4. Improve interoperability with braindecode
+
+### Difficulty
+
+Hard
+
+### Project length
+
+175 hours, 350 hours
+
+### Possible mentors
+
+[Eric Larson](https://github.com/larsoner), [Dan McCloy](https://github.com/drammock)
+
+### Goal
+
+Quoting [braindecode](https://braindecode.org/stable/index.html):
+
+> Braindecode is an open-source Python toolbox for decoding raw electrophysiological brain data with deep learning models. It includes dataset fetchers, data preprocessing and visualization tools, as well as implementations of several deep learning architectures and data augmentations for analysis of EEG, ECoG and MEG.
+
+It could benefit MNE-Python, [MNE-BIDS-Pipeline](https://mne.tools/mne-bids-pipeline/), and `braindecode` to work on elements of joint interest, such as how to configure, consume, and preprocess M/EEG-BIDS datasets appropriately. The goal of the GSoC project would be to find these points of commonality and work on refactoring and improving these projects.
