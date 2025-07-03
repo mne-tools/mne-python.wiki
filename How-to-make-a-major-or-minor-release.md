@@ -121,6 +121,7 @@ Back on `main`:
 # Bump minimums
 
 - Look at `pyproject.toml` and bump minimums to the package releases that existed ~2 years ago at the expected time of next release, e.g., by looking [on PyPI release pages](https://pypi.org/project/pandas/#history).
+- Remove any shims for old packages for example by looking for `git grep "TODO VERSION"`
 - Bump the `mne==1.9.0` requirement in `.pre-commit-config.yaml`
 
 # stuff we no longer do:
