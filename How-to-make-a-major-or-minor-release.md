@@ -100,8 +100,8 @@ Back on `main`:
 
 # update MNE Installers
 
-- [ ] *Update MNE Installers.* Using `git grep "1\.7\.[0-9]" -- ':!*.svg' doc/` for example go through and change to `1.8.0`.
-- [ ] *Update documentation links to installers.* Change button links `doc/install/installers.rst` to point to the new installer files. Make sure to update links for all 3 platforms. Push this change to both `maint/X.Y` and `main`, **with commit message `[circle deploy]`**.
+- [ ] *Update `mne-tools/mne-installers`.* In that repo, use for example `git grep "1\.7\.[0-9]" -- ':!*.svg' doc/` to go through and change to `X.Y.Z` and make a PR.
+- [ ] *Update documentation links to installers in `mne-python`.* Change button links `doc/install/installers.rst` to point to the new installer files. Make sure to update links for all 3 platforms. Push this change to both `maint/X.Y` and `main`, **with commit message `[circle deploy]`**.
 
 # announce the release
 
