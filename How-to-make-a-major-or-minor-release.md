@@ -165,8 +165,8 @@ Back on `main`:
 1. Check out `upstream/maint/1.10` or similar
 2. Update version number in `pyproject.toml`
 3. Manually take any `doc/changes/devel/*.rst` and put in `doc/changes/v1.10.rst` under a new `1.10.1 (<date>)` heading
-4. Commit, tag, push to `maint/1.10`
-5. Cut a new release on GitHub
+4. Commit, push to `maint/1.10`
+5. Cut a new release on GitHub *making sure to use `maint/1.10` as the target, not main!*
 6. Update conda-forge recipe
 7. Update mne-installers (bump, release)
 8. Update installer links
