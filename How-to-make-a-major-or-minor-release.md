@@ -1,15 +1,17 @@
-# make sure website looks okay and update credit
+# How to make a major release
+
+## make sure website looks okay and update credit
 
 - [ ] We no longer use an upper bound on the theme version, so make sure https://mne.tools/dev looks okay 
 - [ ] Go to our [Contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and manually `Run Workflow` if needed to trigger an update of the PR jsons.
 
-# fix milestone issues / pending PRs.
+## fix milestone issues / pending PRs.
 
 - [ ] Fix other milestone issues and PRs.
 - [ ] Check [dev-docs build](https://mne-tools.github.io/dev/) to make sure they look OK, and check [CircleCI](https://circleci.com/gh/mne-tools/mne-python/tree/main) to make sure the most recent build was green. **NOTE:** If any PRs were merged since the most recent overnight run of `build-dev-docs`, you may need to run a `[circle deploy]` to get the docs up-to-date with the desired state of the code at release time.
 - [ ] Manually update counts in `doc/documentation/cited.rst`
 
-# update website repo (mne-tools/mne-tools.github.io)
+## update website repo (mne-tools/mne-tools.github.io)
 
 - [ ] Squash all website commits since the last release:
   ```console
@@ -32,7 +34,7 @@
   $ git push origin -f main
   ```
 
-# update changelog
+## update changelog
 
 - [ ] Generate author list (note there is a version number in this command, be sure to update it):
   ```bash
@@ -56,38 +58,38 @@
 - [ ] *Rename changelog file.* `git mv doc/changes/devel.rst doc/changes/vX.Y.rst`
 - [ ] Update `doc/development/whats_new.rst` to point to `X.Y.inc` instead of `devel.rst`
 
-# update some version strings
+## update some version strings
 
 - [ ] In mne-python, update `doc/_static/versions.json` to add an entry and updated stable/devel.
 - [ ] Update the supported version table in `SECURITY.md`
 - [ ] Update [the backport label](https://github.com/mne-tools/mne-python/issues/labels) to say `maint/X.Y`
 
-# update codemeta and citation
+## update codemeta and citation
 
 - [ ] Edit `tools/generate_codemeta.py` to update the `compound_surnames` variable (if needed, based on new contributors from the changelog).
 - [ ] Then run `python tools/generate_codemeta.py X.Y.Z` to update the codemeta metadata and CITATION.cff files for this release, and stage them: `git add codemeta.json CITATION.cff`
 
-# commit and push
+## commit and push
 
 - [ ] If you have been committing along the way, squash your commits. Otherwise commit all changes made so far
 - [ ] Push to `upstream main` (or merge in your "prep for release" PR)
 
-# make a GitHub release and tag
+## make a GitHub release and tag
 
 - [ ] Use the GitHub feature "Releases" to make a new release. Use `vX.Y.Z` for all fields (version number, name, description), otherwise they get auto-populated with annoying things. The "target" of the release should be `main`. This should automatically push to PyPI, which should then automatically trigger a conda-forge update.
 
-# create new stable branch
+## create new stable branch
 
 - [ ] Create and check out a new branch `maint/X.Y` based on current `upstream/main` / tag `vX.Y.Z`
 - [ ] Edit `.circleci/config.yml` to change names "build_docs_main" to "build_docs_stable", change the workflow name from "main" to "stable", change the branch filter from `main` to `/maint\/.*/` (regex), and change the scheduled build time to 4 AM GMT (e.g., [this commit](https://github.com/mne-tools/mne-python/commit/a87206c2e5d9d07613ca14302d9c0f4084c5094d), which also contains the following step as well).
 - [ ] Edit `pyproject.toml` to have `version = "X.Y.Z" instead of "dynamic = ["version"]`. Push.
 - [ ] Check out the *previous* stable branch (`maint/X.Y-1` or `maint/X-1.Y`) and remove the "stable" workflow from `.circleci/config.yml`. Commit and push this to the appropriate `maint/X-1.Y` branch with `[ci skip]` in the commit message.
 
-# package for Conda
+## package for Conda
 
 - [ ] *Update conda-forge/mne-feedstock.* This will eventually happen automatically ([example here](https://github.com/conda-forge/mne-feedstock/pull/11), but you can speed things up by [opening a manual pull request](https://github.com/conda-forge/mne-feedstock/pull/105). At a minimum, you must update `version` and `sha256` in `recipe/meta.yaml`; other additions will depend on what has changed for the project (e.g., minimum dependency versions). You can get the sha sum from `sha256 dist/mne-X.Y.Z.tar.gz` or by looking at "view hashes" of the release on PyPI like [here for 1.7](https://pypi.org/project/mne/1.7.0/#files).
 
-# update changelog (again)
+## update changelog (again)
 
 Back on `main`:
 
@@ -99,33 +101,33 @@ Back on `main`:
 - [ ] Add `../changes/devel.rst` back into the `toctree::` in `doc/development/whats_new.rst`
 - [ ] Commit and push to `main`
 
-# update MNE Installers
+## update MNE Installers
 
 - [ ] *Update `mne-tools/mne-installers`.* In that repo, use for example `git grep "1\.7\.[0-9]" -- ':!*.svg' doc/` to go through and change to `X.Y.Z` and make a PR.
 - [ ] *Update documentation links to installers in `mne-python`.* Change button links `doc/install/installers.rst` to point to the new installer files. Make sure to update links for all 3 platforms. Push this change to both `maint/X.Y` and `main`, **with commit message `[circle deploy]`**.
 
-# announce the release
+## announce the release
 
 - [ ] email mne_analysis@nmr.mgh.harvard.edu
 - [ ] add a post in the Announcements category on [Discourse](https://mne.discourse.group). After posting, close it (so no replies allowed), then pin it globally. 
 - [ ] unpin the previous release announcement on Discourse.
 - [ ] announce on Discord (optional)
 
-# Close milestone
+## Close milestone
 
 - [ ] https://github.com/mne-tools/mne-python/milestones
 
-# Do all the deprecations
+## Do all the deprecations
 
 - [ ] Find all the deprecations that are slated to be removed in the now-current dev version, and open a PR to remove them with something like `make -C tools/dev dep`, which will `git grep` deprecation and `FutureWarning`-related things for you.
 
-# Bump minimums
+## Bump minimums
 
 - Look at `pyproject.toml` and bump minimums to the package releases that existed ~2 years ago at the expected time of next release, e.g., by looking [on PyPI release pages](https://pypi.org/project/pandas/#history).
 - Remove any shims for old packages for example by looking for `git grep "TODO VERSION"`
 - Bump the `mne==1.9.0` requirement in `.pre-commit-config.yaml`
 
-# stuff we no longer do:
+## stuff we no longer do
 
 <details>
 
@@ -157,3 +159,14 @@ Back on `main`:
 - [ ] *Commit the release.* `git push`
 
 </details>
+
+# How to make a minor release
+
+1. Check out `upstream/maint/1.10` or similar
+2. Update version number in `pyproject.toml`
+3. Manually take any `doc/changes/devel/*.rst` and put in `doc/changes/v1.10.rst` under a new `1.10.1 (<date>)` heading
+4. Commit, tag, push to `maint/1.10`
+5. Cut a new release on GitHub
+6. Update conda-forge recipe
+7. Update mne-installers (bump, release)
+8. Update installer links
