@@ -108,10 +108,10 @@ Back on `main`:
 
 ## announce the release
 
-- [ ] email mne_analysis@nmr.mgh.harvard.edu
 - [ ] add a post in the Announcements category on [Discourse](https://mne.discourse.group). After posting, close it (so no replies allowed), then pin it globally. 
 - [ ] unpin the previous release announcement on Discourse.
 - [ ] announce on Discord (optional)
+- [ ] include update from steering council in release announcement
 
 ## Close milestone
 
