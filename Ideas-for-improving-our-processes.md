@@ -15,6 +15,7 @@
 # testing
 - https://testmon.org/ (selects tests affected by changed files and methods)
 - https://github.com/moser/pytest-run-changed (ditto)
+- https://github.com/scikit-image/scikit-image/pull/7749 (similar idea, coarser approach)
 
 # releases
 - immutable releases (https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/preventing-changes-to-your-releases)
