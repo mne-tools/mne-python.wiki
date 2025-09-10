@@ -1,0 +1,24 @@
+# changelogs, commit messages, etc
+- eliminate `names.inc` and just link to everyone's GH page
+- https://www.conventionalcommits.org/en/v1.0.0/
+- https://commitizen-tools.github.io/commitizen/
+- https://github.com/github-changelog-generator/github-changelog-generator
+
+# monitoring & reporting
+- https://github-activity.readthedocs.io/ (uses GH API to generate a date-limited dataframe of issues/PRs)
+- https://github.com/github/issue-metrics (Gather metrics on issues/prs/discussions such as time to first response, count of issues opened, closed, etc)
+- https://zenodo.org/records/15149379 (huge DB of software mentions in published papers)
+
+# PRs and merges
+- https://github.blog/changelog/2023-02-08-pull-request-merge-queue-public-beta/ (merge queue)
+
+# testing
+- https://testmon.org/ (selects tests affected by changed files and methods)
+- https://github.com/moser/pytest-run-changed (ditto)
+
+# releases
+- immutable releases (https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/preventing-changes-to-your-releases)
+- https://jacobtomlinson.dev/effver/
+
+# refactors
+- https://github.com/gauge-sh/tach/tree/main (unmaintained but maybe still useful?)
