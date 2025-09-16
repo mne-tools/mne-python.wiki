@@ -12,6 +12,9 @@
 # PRs and merges
 - https://github.blog/changelog/2023-02-08-pull-request-merge-queue-public-beta/ (merge queue)
 
+# Dependencies
+- https://docs.renovatebot.com/ (auto-updating of deps/lockfiles via PR; ability to set minimum age of dep. version before adopting)
+
 # testing
 - https://testmon.org/ (selects tests affected by changed files and methods)
 - https://github.com/moser/pytest-run-changed (ditto)
