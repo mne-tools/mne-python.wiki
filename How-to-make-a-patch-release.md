@@ -1,6 +1,6 @@
 # update changelog
 
-- [ ] Create a new patch release section in `doc/changes/X.Y.inc` on `maint/X.Y` branch in the file `doc/changes/X.Y.inc`:
+- [ ] Create a new patch release section in `doc/changes/vX.Y.rst` on `maint/X.Y` branch:
 
   ```rst
   .. _changes_X_Y_Z+1:
@@ -10,13 +10,11 @@
 
   ```
 
-- [ ] Populate the contents using `towncrier` stubs that (should) have been backported automatically, e.g.:
+- [ ] Populate the contents using `towncrier` stubs that (should) have been backported automatically, e.g. copy the results of this under the new heading:
 
   ```
-  towncrier build --draft >> doc/changes/v1.7.rst
-  rm doc/changes/devel/*.rst
+  towncrier build
   ```
-  Then move the contents from the bottom of `v1.7.rst` to the `v1.7.1` section and add the `Authors` list manually.
 
 # check stable website
 
