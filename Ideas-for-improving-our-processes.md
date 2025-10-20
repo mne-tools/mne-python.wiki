@@ -3,6 +3,7 @@
 - https://www.conventionalcommits.org/en/v1.0.0/
 - https://commitizen-tools.github.io/commitizen/
 - https://github.com/github-changelog-generator/github-changelog-generator
+- https://conventionalcomments.org/
 
 # monitoring & reporting
 - https://github-activity.readthedocs.io/ (uses GH API to generate a date-limited dataframe of issues/PRs)
