@@ -5,6 +5,11 @@
 - [ ] We no longer use an upper bound on the theme version, so make sure https://mne.tools/dev looks okay 
 - [ ] Go to our [Contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and manually `Run Workflow` if needed to trigger an update of the PR jsons.
 
+## Make sure minimums have been bumped properly
+
+- Check https://github.com/mne-tools/mne-python/actions/workflows/spec_zero.yml and make sure most recent run worked okay and PR has been merged, if open
+- Bump the `mne==1.9.0` requirement in `.pre-commit-config.yaml`
+
 ## fix milestone issues / pending PRs.
 
 - [ ] Fix other milestone issues and PRs.
@@ -120,12 +125,6 @@ Back on `main`:
 ## Do all the deprecations
 
 - [ ] Find all the deprecations that are slated to be removed in the now-current dev version, and open a PR to remove them with something like `make -C tools/dev dep`, which will `git grep` deprecation and `FutureWarning`-related things for you.
-
-## Bump minimums
-
-- Look at `pyproject.toml` and bump minimums to the package releases that existed ~2 years ago at the expected time of next release, e.g., by looking [on PyPI release pages](https://pypi.org/project/pandas/#history).
-- Remove any shims for old packages for example by looking for `git grep "TODO VERSION"`
-- Bump the `mne==1.9.0` requirement in `.pre-commit-config.yaml`
 
 ## stuff we no longer do
 
