@@ -64,7 +64,7 @@
 
 ## update some version strings
 
-- [ ] In mne-python, update `doc/_static/versions.json` to add an entry and updated stable/devel.
+- [ ] In mne-python, update `doc/_static/versions.json` to add an entry and updated stable/dev.
 - [ ] Update the supported version table in `SECURITY.md`
 - [ ] Update [the `backport-candidate` label](https://github.com/mne-tools/mne-python/issues/labels) to say `maint/X.Y`
 
@@ -97,12 +97,12 @@
 
 Back on `main`:
 
-- [ ] *Restore devel.rst*
+- [ ] *Restore dev.rst*
   ```bash
-  cp doc/changes/devel.rst.template doc/changes/devel.rst
-  git add doc/changes/devel.rst
+  cp doc/changes/dev.rst.template doc/changes/dev.rst
+  git add doc/changes/dev.rst
   ```
-- [ ] Add `../changes/devel.rst` back into the `toctree::` in `doc/development/whats_new.rst`
+- [ ] Add `../changes/dev.rst` back into the `toctree::` in `doc/development/whats_new.rst`
 - [ ] Bump the `mne==X.Y.Z` requirement in `.pre-commit-config.yaml`
 - [ ] Commit and push to `main`
 
@@ -163,7 +163,7 @@ Back on `main`:
 
 1. Check out `upstream/maint/1.10` or similar
 2. Update version number in `pyproject.toml`
-3. Manually take any `doc/changes/devel/*.rst` and put in `doc/changes/v1.10.rst` under a new `1.10.1 (<date>)` heading
+3. Manually take any `doc/changes/dev/*.rst` and put in `doc/changes/v1.10.rst` under a new `1.10.1 (<date>)` heading
 4. Update installer links in `doc/changes/installers.rst`
 5. Commit, push to `maint/1.10` (e.g., [2efba964](https://github.com/mne-tools/mne-python/commit/2efba964834b142d081241cc0e9da755ccde5170))
 6. Cut a new release on GitHub *making sure to use `maint/1.10` as the target, not main!*
