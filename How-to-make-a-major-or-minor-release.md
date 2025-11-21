@@ -66,7 +66,7 @@
 
 - [ ] In mne-python, update `doc/_static/versions.json` to add an entry and updated stable/devel.
 - [ ] Update the supported version table in `SECURITY.md`
-- [ ] Update [the backport label](https://github.com/mne-tools/mne-python/issues/labels) to say `maint/X.Y`
+- [ ] Update [the `backport-candidate` label](https://github.com/mne-tools/mne-python/issues/labels) to say `maint/X.Y`
 
 ## update codemeta and citation
 
