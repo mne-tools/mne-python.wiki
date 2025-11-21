@@ -8,7 +8,6 @@
 ## Make sure minimums have been bumped properly
 
 - Check https://github.com/mne-tools/mne-python/actions/workflows/spec_zero.yml and make sure most recent run worked okay and PR has been merged, if open
-- Bump the `mne==1.9.0` requirement in `.pre-commit-config.yaml`
 
 ## fix milestone issues / pending PRs.
 
@@ -104,6 +103,7 @@ Back on `main`:
   git add doc/changes/devel.rst
   ```
 - [ ] Add `../changes/devel.rst` back into the `toctree::` in `doc/development/whats_new.rst`
+- [ ] Bump the `mne==X.Y.Z` requirement in `.pre-commit-config.yaml`
 - [ ] Commit and push to `main`
 
 ## update MNE Installers
