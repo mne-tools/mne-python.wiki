@@ -5,6 +5,9 @@
 - https://github.com/github-changelog-generator/github-changelog-generator
 - https://conventionalcomments.org/
 
+# pre-commit alternative
+- https://prek.j178.dev/
+
 # monitoring & reporting
 - https://github-activity.readthedocs.io/ (uses GH API to generate a date-limited dataframe of issues/PRs)
 - https://github.com/github/issue-metrics (Gather metrics on issues/prs/discussions such as time to first response, count of issues opened, closed, etc)
