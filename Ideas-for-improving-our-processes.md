@@ -8,10 +8,17 @@
 # pre-commit alternative
 - https://prek.j178.dev/
 
+# MyPy alternative
+- https://docs.astral.sh/ty/
+
 # monitoring & reporting
 - https://github-activity.readthedocs.io/ (uses GH API to generate a date-limited dataframe of issues/PRs)
 - https://github.com/github/issue-metrics (Gather metrics on issues/prs/discussions such as time to first response, count of issues opened, closed, etc)
 - https://zenodo.org/records/15149379 (huge DB of software mentions in published papers)
+
+# community health
+- https://chaoss.community/about-chaoss/
+- https://github.com/oss-aspen/8Knot
 
 # PRs and merges
 - https://github.blog/changelog/2023-02-08-pull-request-merge-queue-public-beta/ (merge queue)
