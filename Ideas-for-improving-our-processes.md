@@ -16,7 +16,7 @@
 - https://github.com/github/issue-metrics (Gather metrics on issues/prs/discussions such as time to first response, count of issues opened, closed, etc)
 - https://zenodo.org/records/15149379 (huge DB of software mentions in published papers)
 
-# community health
+# ecosystem health
 - https://chaoss.community/about-chaoss/
 - https://github.com/oss-aspen/8Knot
 
