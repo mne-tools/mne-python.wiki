@@ -30,10 +30,11 @@
 - https://testmon.org/ (selects tests affected by changed files and methods)
 - https://github.com/moser/pytest-run-changed (ditto)
 - https://github.com/scikit-image/scikit-image/pull/7749 (similar idea, coarser approach)
+- https://github.com/CodSpeedHQ/codspeed (benchmarking in CI to detect performance regressions)
 
 # releases
 - immutable releases (https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/preventing-changes-to-your-releases)
 - https://jacobtomlinson.dev/effver/
 
-# refactors
-- https://github.com/gauge-sh/tach/tree/main (unmaintained but maybe still useful?)
+# refactors / internal dependencies
+- https://github.com/tach-org/tach (was from gauge-sh org, now community-developed)
