@@ -57,6 +57,7 @@
   towncrier build --yes --version 1.8.0
   ```
 - [ ] *Add "authors" section to the bottom of `doc/changes/dev.rst` and remove `towncrier` cruft.* Rerun the `git shortlog` command above to generate the final list and remove `[bot]` authors. Look at previous files (`doc/changes/v1.7.rst`) for formatting example. Run `make codespell` and add any violating names to `ignore_words.txt`.
+- [ ] *Fix the title.* Change `X.Y.0 (date)` to `Version X.Y.0 (<date>)`
 - [ ] *Highlight new contributors.* Move `:newcontrib:` entries to the top of each section, then manually add + symbols next to new contributors in the `Authors` list. Some users will not be associated with a given pull request / have a `:newcontrib:` entry -- `git grep <name>` can tell you if it's their first time contributing.
 - [ ] *Add changelog shortcut.* At the top of `doc/changes/dev.rst` add `.. _changes_X_Y_Z:`.
 - [ ] *Rename changelog file.* `git mv doc/changes/dev.rst doc/changes/vX.Y.rst`
