@@ -32,7 +32,8 @@
       Archive 1.6
   $ git reset --soft e9ec0b8f29b791a2a60764976d595923b24eb302
   $ git commit -am "X.Y Squash"
-  $ cp -a stable X.W  # the previous stable version
+  $ rm stable
+  $ ln -s X.Y stable  # repoint the symlink
   $ git add X.W/*
   $ git commit -m "Archive X.W"
   $ git push origin -f main
