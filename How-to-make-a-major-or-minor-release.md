@@ -1,6 +1,7 @@
 # How to make a major release
 
-[!IMPORTANT] Before releaseing, ensure all milestone issues and PRs are complete, or bump milestones if needed.
+[!IMPORTANT]
+Before releaseing, ensure all milestone issues and PRs are complete, or bump milestones if needed.
 
 ## Run automated updates using GHA workflows
 
