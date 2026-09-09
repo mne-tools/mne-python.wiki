@@ -1,9 +1,9 @@
 # How to make a major release
 
-## make sure everything is up to date
+## Ensure everything is up to date using workflows
 
 - [ ] Ensure all milestone issues and PRs are complete, or bump milestones if needed.
-- [ ] We no longer use an upper bound on the theme version, so make sure https://mne.tools/dev looks okay 
+- [ ] Make sure https://mne.tools/dev looks okay 
 - [ ] Workflow-dispatch the [scheduled updates action](https://github.com/mne-tools/mne-python/actions/workflows/scheduled_updates.yml) and fix and merge the resulting PR.
 - [ ] Workflow-dispatch the [Contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and fix and merge the resulting PR. It keeps `.mailmap` and `doc/changes/names.inc` complete and deduplicated, and adds a `:newcontrib:` changelog stub for any new contributor whose PR merged without one; its PR body lists the names it had to guess (with profile/website links) and the stubs it wrote, so improve the names and reword or delete the stubs there.
 - [ ] Check [dev-docs build](https://mne-tools.github.io/dev/) to make sure they look OK, and check [CircleCI](https://circleci.com/gh/mne-tools/mne-python/tree/main) to make sure the most recent build was green. **NOTE:** If any PRs were merged since the most recent overnight run of `build-dev-docs`, you may need to run a `[circle deploy]` to get the docs up-to-date with the desired state of the code at release time.
