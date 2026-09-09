@@ -1,19 +1,12 @@
 # How to make a major release
 
-## make sure website looks okay and update credit
+## make sure everything is up to date
 
+- [ ] Ensure all milestone issues and PRs are complete, or bump milestones if needed.
 - [ ] We no longer use an upper bound on the theme version, so make sure https://mne.tools/dev looks okay 
-- [ ] Go to our [Contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and manually `Run Workflow` if needed to trigger an update of the PR jsons.
-
-## Make sure minimums have been bumped properly
-
-- Check [scheduled updates action](https://github.com/mne-tools/mne-python/actions/workflows/scheduled_updates.yml) and make sure most recent run worked okay and PR has been merged, if open
-
-## fix milestone issues / pending PRs.
-
-- [ ] Fix other milestone issues and PRs.
+- [ ] Workflow-dispatch the [scheduled updates action](https://github.com/mne-tools/mne-python/actions/workflows/scheduled_updates.yml) and fix and merge the resulting PR.
+- [ ] Workflow-dispatch the [Contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and fix and merge the resulting PR.
 - [ ] Check [dev-docs build](https://mne-tools.github.io/dev/) to make sure they look OK, and check [CircleCI](https://circleci.com/gh/mne-tools/mne-python/tree/main) to make sure the most recent build was green. **NOTE:** If any PRs were merged since the most recent overnight run of `build-dev-docs`, you may need to run a `[circle deploy]` to get the docs up-to-date with the desired state of the code at release time.
-- [ ] Manually update counts in `doc/documentation/cited.rst`
 
 ## tidy the website repo (mne-tools/mne-tools.github.io)
 
