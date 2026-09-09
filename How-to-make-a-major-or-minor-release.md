@@ -1,8 +1,9 @@
 # How to make a major release
 
+[!IMPORTANT] Before releaseing, ensure all milestone issues and PRs are complete, or bump milestones if needed.
+
 ## Run automated updates using GHA workflows
 
-- [ ] Ensure all milestone issues and PRs are complete, or bump milestones if needed.
 - [ ] Workflow-dispatch the [scheduled updates action](https://github.com/mne-tools/mne-python/actions/workflows/scheduled_updates.yml) and fix and merge the resulting PR.
 - [ ] Workflow-dispatch the [Contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and fix and merge the resulting PR. It keeps `.mailmap` and `doc/changes/names.inc` complete and deduplicated, and adds a `:newcontrib:` changelog stub for any new contributor whose PR merged without one; its PR body lists the names it had to guess (with profile/website links) and the stubs it wrote, so improve the names and reword or delete the stubs there.
 
