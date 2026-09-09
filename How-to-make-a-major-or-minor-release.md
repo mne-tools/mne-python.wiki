@@ -10,9 +10,14 @@
 
 ## website repo (mne-tools/mne-tools.github.io)
 
-Nothing to do. CircleCI deploys `dev/` and `X.Y/`, repoints `stable`, updates the switcher, and squashes old history every ~20 deploys, all through [docstacks](https://github.com/larsoner/docstacks). Because `main` is force-pushed routinely, refresh any local clone with `git fetch origin && git reset --hard origin/main`.
-
-Versions more than four years old are taken offline and archived as zips on the [`docs-archive` release of mne-data](https://github.com/mne-tools/mne-data/releases/tag/docs-archive), linked from https://mne.tools/dev/old_versions/. To retire `X.Y`: `git archive --format=zip --prefix=X.Y/ -o mne-python-docs-X.Y.zip origin/main:X.Y` in the site clone, `gh release upload docs-archive mne-python-docs-X.Y.zip --repo mne-tools/mne-data`, add the link to `doc/old_versions/index.rst`, then `python -m docstacks delete X.Y --push` and `python -m docstacks retitle 0.20 "≤ X.Y ..." --push` in the site clone.
+- [ ] Versions more than four years old can be taken offline and archived as zips on the [`docs-archive` release of mne-data](https://github.com/mne-tools/mne-data/releases/tag/docs-archive), linked from https://mne.tools/dev/old_versions/. To retire `X.Y`, in the site clone:
+  ```
+  git archive --format=zip --prefix=X.Y/ -o mne-python-docs-X.Y.zip origin/main:X.Y
+  gh release upload docs-archive mne-python-docs-X.Y.zip --repo mne-tools/mne-data
+  python -m docstacks delete X.Y
+  python -m docstacks retitle 0.20 "≤ X.Y ..." --push
+  ```
+  Then add the link to `doc/old_versions/index.rst`.
 
 ## update changelog
 
