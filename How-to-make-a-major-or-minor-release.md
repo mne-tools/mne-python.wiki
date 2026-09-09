@@ -7,7 +7,7 @@
 
 ## Make sure minimums have been bumped properly
 
-- Check https://github.com/mne-tools/mne-python/actions/workflows/spec_zero.yml and make sure most recent run worked okay and PR has been merged, if open
+- Check [scheduled updates action](https://github.com/mne-tools/mne-python/actions/workflows/scheduled_updates.yml) and make sure most recent run worked okay and PR has been merged, if open
 
 ## fix milestone issues / pending PRs.
 
