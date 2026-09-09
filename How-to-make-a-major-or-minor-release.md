@@ -5,33 +5,20 @@
 - [ ] Ensure all milestone issues and PRs are complete, or bump milestones if needed.
 - [ ] We no longer use an upper bound on the theme version, so make sure https://mne.tools/dev looks okay 
 - [ ] Workflow-dispatch the [scheduled updates action](https://github.com/mne-tools/mne-python/actions/workflows/scheduled_updates.yml) and fix and merge the resulting PR.
-- [ ] Workflow-dispatch the [Contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and fix and merge the resulting PR.
+- [ ] Workflow-dispatch the [Contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and fix and merge the resulting PR. It keeps `.mailmap` and `doc/changes/names.inc` complete and deduplicated, and adds a `:newcontrib:` changelog stub for any new contributor whose PR merged without one; its PR body lists the names it had to guess (with profile/website links) and the stubs it wrote, so improve the names and reword or delete the stubs there.
 - [ ] Check [dev-docs build](https://mne-tools.github.io/dev/) to make sure they look OK, and check [CircleCI](https://circleci.com/gh/mne-tools/mne-python/tree/main) to make sure the most recent build was green. **NOTE:** If any PRs were merged since the most recent overnight run of `build-dev-docs`, you may need to run a `[circle deploy]` to get the docs up-to-date with the desired state of the code at release time.
 
 ## update changelog
 
-- [ ] Generate author list (note there is a version number in this command, be sure to update it):
-  ```bash
-  git shortlog -s --group=author --group=trailer:co-authored-by HEAD...v1.6.0 | sed "s/^ *[0-9]* *\t*/* /" | grep -v "\[bot\]"
-  ```
-  Using the --group option in `git shortlog` is important to capture "co-authored-by", and requires git 2.29+ (if your git is older than that, there is [an official git PPA for debian-like systems](https://git-scm.com/download/linux)).
-
-- [ ] *Add missing authors.* Add anyone missing from the author list (e.g., first-time contributors who did not (co)author any commits but contributed during review/iteration). **NOTE:** make sure things are clean / not in process before doing this:
+- [ ] *Add missing authors.* Add anyone who will be missing from the author list (e.g., first-time contributors who did not (co)author any commits but contributed during review/iteration), because the next step builds that list from `git shortlog`. **NOTE:** make sure things are clean / not in process before doing this:
   ```bash
   git commit --allow-empty --author="First last <use.git.log.pipe.grep.name@to.find.email.com>" -m "Empty commit for credit"
   ```
-- [ ] *Ensure full names for all authors.* If there are authors without full names, check if they already exist in `doc/changes/names.inc`; if so, update `.mailmap` to map their full name to their alias. If they're not yet in `doc/changes/names.inc`, use the `--email` option in the `git shortlog` command above to get their email address and ping them to ask if they want to provide a full name and URL; when they do, update `.mailmap` and `doc/changes/names.inc`.
-- [ ] *Deduplicate authors.* Check the list for duplicate names (e.g., Alex Gramfort and Alexandre Gramfort) and deduplicate by adding more `.mailmap` entries.
-- [ ] Use towncrier to turn stubs into a finalized page by running `towncrier` in the project root:
+- [ ] Build the changelog:
   ```bash
-  towncrier build --yes --version 1.8.0
+  python tools/dev/finalize_changelog.py X.Y.Z
   ```
-- [ ] *Add "authors" section to the bottom of `doc/changes/dev.rst` and remove `towncrier` cruft.* Rerun the `git shortlog` command above to generate the final list and remove `[bot]` authors. Look at previous files (`doc/changes/v1.7.rst`) for formatting example. Run `make codespell` and add any violating names to `ignore_words.txt`.
-- [ ] *Fix the title.* Change `X.Y.0 (date)` to `Version X.Y.0 (<date>)`
-- [ ] *Highlight new contributors.* Move `:newcontrib:` entries to the top of each section, then manually add + symbols next to new contributors in the `Authors` list. Some users will not be associated with a given pull request / have a `:newcontrib:` entry -- `git grep <name>` can tell you if it's their first time contributing.
-- [ ] *Add changelog shortcut.* At the top of `doc/changes/dev.rst` add `.. _changes_X_Y_Z:`.
-- [ ] *Rename changelog file.* `git mv doc/changes/dev.rst doc/changes/vX.Y.rst`
-- [ ] Update `doc/development/whats_new.rst` to point to `X.Y.inc` instead of `dev.rst`
+  It runs `towncrier`, writes `doc/changes/vX.Y.rst` (with the version anchor, `:newcontrib:` entries first in each section, and an `Authors` list marking first-timers with `+`), and points the what's new toctree at it. It refuses to build, having written nothing, while any author has no link in `doc/changes/names.inc` -- that is a `.mailmap` gap between the commit identity and the credited name, and it prints the line to add.
 
 ## update some version strings
 
