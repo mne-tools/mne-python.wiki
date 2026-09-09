@@ -3,8 +3,8 @@
 
 # Prep: Automated updates using GHA workflows
 
-- [ ] Workflow-dispatch the [scheduled updates action](https://github.com/mne-tools/mne-python/actions/workflows/scheduled_updates.yml) and fix and merge the resulting PR.
-- [ ] Workflow-dispatch the [contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), and fix and merge the resulting PR.
+- [ ] Workflow-dispatch the [scheduled updates action](https://github.com/mne-tools/mne-python/actions/workflows/scheduled_updates.yml), then fix and merge the resulting PR.
+- [ ] Workflow-dispatch the [contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), then fix and merge the resulting PR.
 
 # Prep: Manual steps and commit to `main` (or PR)
 
