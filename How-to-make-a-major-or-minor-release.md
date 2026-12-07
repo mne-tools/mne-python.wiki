@@ -1,16 +1,24 @@
 > [!IMPORTANT]
 > Before releasing, ensure all milestone issues and PRs are complete, or bump milestones if needed.
 
-# Prep: Automated updates using GHA workflows
+Most of a release is now done by GitHub Actions: you dispatch a workflow, edit and merge the pull requests the bots open, and publish a draft. Each step below says what it triggers. For a patch release (`X.Y.Z` with `Z > 0`) see [[How to make a patch release]].
+
+# Prep
+
+## Automated updates
 
 - [ ] Workflow-dispatch the [scheduled updates action](https://github.com/mne-tools/mne-python/actions/workflows/scheduled_updates.yml), then fix and merge the resulting PR.
-- [ ] Workflow-dispatch the [contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), then fix and merge the resulting PR.
+- [ ] Workflow-dispatch the [contributor credit action](https://github.com/mne-tools/mne-python/actions/workflows/credit.yml), then fix and merge the resulting PR. It fills in `.mailmap` and `doc/changes/names.inc` so that everyone with a commit in the release has a linked name, which the changelog's author list needs.
+- [ ] *Add missing authors (rarely needed).* Anyone who should be in the author list but did not (co)author a commit (e.g., someone who only contributed during review) needs an empty commit on `main`, because the author list is built from `git shortlog`:
+  ```bash
+  git commit --allow-empty --author="First Last <use.git.log.pipe.grep.name@to.find.email.com>" -m "Empty commit for credit"
+  ```
 
-# Prep: Choose the release highlights
+Each contributor's own PR is now where names get settled: a check fails if the name their commits will be credited under has no `names.inc` link, and `mne-bot` asks authors of longer names whether their family name belongs in `compound_surnames` in `.extended_metadata.yaml`. Neither should need attention here, but a glance at new names in the credit PR does no harm.
 
-- [ ] Go through the PRs merged since the last release and add the [`release-highlight` label](https://github.com/mne-tools/mne-python/pulls?q=is%3Apr+label%3Arelease-highlight) to the ones worth announcing (new readers, algorithms, and GUI features, changed or pending defaults, fixes for silently wrong results). Maintainers can add the label at any time, so most should have it already. The changelog entries of the labeled PRs become the "Highlights" of the announcement drafted below; dependency changes are included automatically and do not need the label.
+## Choose the release highlights
 
-# Prep: Manual steps and commit to `main` (or PR)
+- [ ] Go through the PRs merged since the last release and add the [`release-highlight` label](https://github.com/mne-tools/mne-python/pulls?q=is%3Apr+label%3Arelease-highlight) to the ones worth announcing (new readers, algorithms, and GUI features, changed or pending defaults, fixes for silently wrong results). Maintainers can add the label at any time, so most should have it already. The changelog entries of the labeled PRs become the announcement drafted below; dependency changes are included automatically and do not need the label. The [latest Changelog run on `main`](https://github.com/mne-tools/mne-python/actions/workflows/check_changelog.yml?query=branch%3Amain) shows the current draft in its summary.
 
 ## website repo (mne-tools/mne-tools.github.io)
 
@@ -23,100 +31,73 @@
   ```
   Then add the link to `doc/old_versions/index.rst`.
 
-## update changelog
+## Check the docs build
 
-- [ ] *Add missing authors.* Add anyone who will be missing from the author list (e.g., first-time contributors who did not (co)author any commits but contributed during review/iteration), because the next step builds that list from `git shortlog`. **NOTE:** make sure things are clean / not in process before doing this:
-  ```bash
-  git commit --allow-empty --author="First last <use.git.log.pipe.grep.name@to.find.email.com>" -m "Empty commit for credit"
-  ```
-- [ ] Build the changelog:
-  ```bash
-  python tools/dev/finalize_changelog.py X.Y.Z
-  ```
-  It runs `towncrier`, writes `doc/changes/vX.Y.rst` (with the version anchor, `:newcontrib:` entries first in each section, and an `Authors` list marking first-timers with `+`), and points the what's new toctree at it. It refuses to build, having written nothing, while any author has no link in `doc/changes/names.inc` -- that is a `.mailmap` gap between the commit identity and the credited name, and it prints the line to add.
-
-  Before running `towncrier` it also drafts `announcement.md` (untracked, in the repository root) from the changelog entries of the `release-highlight` PRs merged since the last release. This needs `pip install pygithub` and [`pandoc`](https://pandoc.org/installing.html) on the `PATH`, and the script exits before writing anything if either is missing. Set `GITHUB_TOKEN` if you hit the anonymous GitHub API rate limit. A labeled PR with no changelog entry is reported and listed by its title.
-
-## update some version strings
-
-- [ ] Update the supported version table in `SECURITY.md`
-- [ ] Update [the `backport-candidate` label](https://github.com/mne-tools/mne-python/issues/labels) to say `maint/X.Y`
-- [ ] Change button links `doc/install/installers.rst` to point to the upcoming new installer files for all platforms.
-
-## update codemeta and citation
-
-These files are generated by [MNE-Tools](https://github.com/mne-tools/mne-tools), from `pyproject.toml` plus the extra metadata in `.extended_metadata.yaml`. They should only be regenerated at release time.
-
-- [ ] Edit `.extended_metadata.yaml` to update the `compound_surnames` list (if needed, based on new contributors from the changelog).
-- [ ] Then install the [`mne-tools` project](https://github.com/mne-tools/mne-tools) and run them, and stage the results:
-  ```bash
-  python -m mne_tools.generate_codemeta . X.Y.Z
-  python -m mne_tools.generate_citation . X.Y.Z
-  ```
-  Both commands take the release version as a required argument, and default to today's date; pass `--date-modified YYYY-MM-DD` / `--release-date YYYY-MM-DD` to override.
-
-## Fix CircleCI build (if needed)
-
-- [ ] Check the [dev docs](https://mne.tools/dev/) to make sure it looks OK, and check [CircleCI](https://circleci.com/gh/mne-tools/mne-python/tree/main) to make sure it was green on the latest scheduled run. If it wasn't or there are problems, fix them before committing.
-
-## commit and push
-
-- [ ] :sparkles: Commit all changes with `[circle deploy]` and push to `main` (or open a PR)
+- [ ] Check the [dev docs](https://mne.tools/dev/) to make sure it looks OK, and check [CircleCI](https://circleci.com/gh/mne-tools/mne-python/tree/main) to make sure it was green on the latest scheduled run. If it wasn't or there are problems, fix them first.
 
 # Cut the release
 
-## GitHub release and tag
+## Release prep PR
 
-- [ ] Use the GitHub feature "Releases" to make a new release. Use `vX.Y.Z` for all fields (version number, name, description), otherwise they get auto-populated with annoying things. The "target" of the release should be `main`. This should automatically push to PyPI, which should then automatically trigger a conda-forge update.
+- [ ] Workflow-dispatch the [Release prep action](https://github.com/mne-tools/mne-python/actions/workflows/release_prep.yml) from `main`, choosing `minor` (the default) or `major`. It runs `tools/dev/finalize_changelog.py` and opens a PR titled "MAINT: Prepare vX.Y.0 [circle deploy]" containing:
+  - `doc/changes/vX.Y.rst` (built by `towncrier`, with an `Authors` list marking first-timers with `+`) and the updated what's new toctree,
+  - `doc/changes/announcements/vX.Y.0.md`, the announcement drafted from the `release-highlight` PRs,
+  - `codemeta.json` and `CITATION.cff` for the new version.
+
+  If the run fails because a commit author has no link in `doc/changes/names.inc`, add the `.mailmap` line it prints to `main` (via a PR) and dispatch again. To redo a prep, delete the `bot/release-prep-vX.Y.0` branch first: a second run will not overwrite it.
+- [ ] Edit `doc/changes/announcements/vX.Y.0.md` in that PR: reorder and trim the highlights, merge related entries into themes, rewrite anything that reads like a changelog entry, drop empty sections, and include the update from the steering council.
+- [ ] :sparkles: Squash-merge the PR, **keeping `[circle deploy]` in the title** and without `[skip actions]` or `[ci skip]`. The push to `main` makes the `draft-release` job of the [Build workflow](https://github.com/mne-tools/mne-python/actions/workflows/release.yml) create a draft GitHub release `vX.Y.0` targeting that commit, with the announcement as its description.
+
+## Publish
+
+- [ ] Review the [draft release](https://github.com/mne-tools/mne-python/releases) and publish it. Publishing creates the tag and automatically:
+  - uploads to PyPI, then opens an issue titled "@conda-forge-admin, please update version" on [conda-forge/mne-feedstock](https://github.com/conda-forge/mne-feedstock/issues) as `mne-bot`,
+  - creates `maint/X.Y` with `version = "X.Y.0"` in `pyproject.toml` and a `[circle deploy]` commit, which builds the `X.Y/` docs and makes them the stable website,
+  - points the [`backport-candidate` label](https://github.com/mne-tools/mne-python/issues/labels) at `maint/X.Y`,
+  - removes `.circleci/config.yml` from the previous `maint` branch so it stops building nightly (a later patch release of that series can restore it with `git checkout main -- .circleci/config.yml`),
+  - opens a PR to `main` titled "MAINT: Restore dev.rst after vX.Y.0 [circle deploy]".
+- [ ] :sparkles: Squash-merge the "Restore dev.rst" PR, keeping `[circle deploy]` in the title.
 
 ## Package for Conda
 
-- [ ] The release action opens an issue titled "@conda-forge-admin, please update version" on [conda-forge/mne-feedstock](https://github.com/conda-forge/mne-feedstock/issues) as `mne-bot` once the PyPI upload finishes, and the conda-forge bot answers it with a version-bump PR. Check that the PR appeared, then review it: at a minimum `version` and `sha256` in `recipe/meta.yaml` are updated automatically, but minimum dependency changes must be edited in by hand (e.g. [this PR](https://github.com/conda-forge/mne-feedstock/pull/105)). If no issue was opened (e.g. the bot token expired), open it manually with that exact title.
+- [ ] The conda-forge bot answers the issue above with a version-bump PR on the feedstock. Check that the PR appeared, then review and merge it: at a minimum `version` and `sha256` in `recipe/meta.yaml` are updated automatically, but minimum dependency changes must be edited in by hand (e.g. [this PR](https://github.com/conda-forge/mne-feedstock/pull/105)). If no issue was opened (e.g. the bot token expired), open it manually with that exact title.
 
 ## Update MNE Installers
 
-- [ ] *Update `mne-tools/mne-installers`.* In that repo, use for example `git grep "1\.7\.[0-9]" -- ':!*.svg' doc/` to go through and change to `X.Y.Z` and make a PR.
-- [ ] Release MNE-Installers with the new MNE-Python version. This makes the links go live on the websites when they deploy.
+- [ ] In [mne-tools/mne-installers](https://github.com/mne-tools/mne-installers), merge the version-bump PR that `mne-bot` opens. It appears within 3 hours of the new version being installable from conda-forge, so the feedstock PR has to be merged first; to skip the wait, workflow-dispatch the ["MNE-Python release bump" action](https://github.com/mne-tools/mne-installers/actions/workflows/bump_mne.yml).
+- [ ] Once the build on `main` of mne-installers is green, publish the draft installer release it created, with "Set as the latest release" ticked. The download buttons on the website point at the latest release, so nothing needs editing in `doc/install/installers.rst`.
 
-# Post-release branch updates
+# After the release
 
-## Stable / `maint/*` branches
+## Check the website
 
-- [ ] Create and check out a new branch `maint/X.Y` based on current `upstream/main` / tag `vX.Y.Z`
-- [ ] Edit `pyproject.toml` to have `version = "X.Y.Z" instead of "dynamic = ["version"]`.
-- [ ] :sparkles: Commit **with `[circle deploy]` in the commit message** and push: this builds the `X.Y/` docs and, because `X.Y` is newer than the current `stable`, makes them the stable website (see below).
-- [ ] Retire CI on the *previous* stable branch so it stops building nightly: `git checkout maint/X.W && git rm .circleci/config.yml && git commit -m "Retire CircleCI on maint/X.W [ci skip]" && git push upstream maint/X.W`. A later patch release of that series can restore it with `git checkout main -- .circleci/config.yml`.
-- [ ] Check that https://mne.tools/stable/ is the new version and the switcher dropdown on both `stable` and an old version (e.g. https://mne.tools/1.11/) lists `X.Y (stable)`.
-- [ ] Run the switcher validation (the ignores are archives from before the pydata theme) and make sure it exits 0:
+- [ ] Check that https://mne.tools/stable/ is the new version and the switcher dropdown on both `stable` and an old version (e.g. https://mne.tools/1.11/) lists `X.Y (stable)`. The CircleCI deploy job validates the switcher manifest against the deployed site itself. To also check the live URLs by hand (the ignored `0.20` entry is the "≤ X.Y ..." link to the archived versions page, not a deployed version):
   ```console
   $ pip install "docstacks @ git+https://github.com/larsoner/docstacks@$(grep -o 'docstacks@[0-9a-f]*' .circleci/config.yml | cut -d@ -f2)"
   $ python -m docstacks validate https://mne.tools/versions.json --check-urls --check-match --ignore 0.20
   ```
 
-## `main` updates
+## Announce the release
 
-- [ ] *Restore dev.rst*
-  ```bash
-  cp doc/changes/dev.rst.template doc/changes/dev.rst
-  git add doc/changes/dev.rst
-  ```
-- [ ] Add `../changes/dev.rst` back into the `toctree::` in `doc/development/whats_new.rst`
-- [ ] :sparkles: Commit and push to `main` with `[circle deploy]`
+- [ ] Add a post in the Announcements category on [Discourse](https://mne.discourse.group) with the text of `doc/changes/announcements/vX.Y.0.md`. After posting, close it (so no replies allowed), then pin it globally.
+- [ ] Unpin the previous release announcement on Discourse.
 
-# announce the release
-
-- [ ] Edit the `announcement.md` drafted by `finalize_changelog.py`: reorder and trim the highlights, merge related entries into themes, rewrite anything that reads like a changelog entry, and drop an empty "Highlights" or "Dependency updates" list.
-- [ ] add a post in the Announcements category on [Discourse](https://mne.discourse.group) with the edited text. After posting, close it (so no replies allowed), then pin it globally.
-- [ ] unpin the previous release announcement on Discourse.
-- [ ] include update from steering council in release announcement
-
-# Close milestone
+## Close milestone
 
 - [ ] https://github.com/mne-tools/mne-python/milestones
 
-# Do all the deprecations
+## Do all the deprecations
 
 - [ ] Find all the deprecations that are slated to be removed in the now-current dev version, and open a PR to remove them with something like `make -C tools/dev dep`, which will `git grep` deprecation and `FutureWarning`-related things for you.
+
+# If the automation fails
+
+Each automated step can be done by hand:
+
+- **Release prep:** on a branch off `main`, run `python tools/dev/finalize_changelog.py X.Y.0` (needs `pip install pygithub towncrier git+https://github.com/mne-tools/mne-tools` and [`pandoc`](https://pandoc.org/installing.html) on the `PATH`; set `GITHUB_TOKEN` if you hit the anonymous GitHub API rate limit) and open a PR with `[circle deploy]` in the title.
+- **Draft release:** use the GitHub "Releases" feature with `vX.Y.0` as the tag and title, the release prep commit on `main` as the target, and the announcement as the description.
+- **`maint/X.Y`:** create it from the tag, change `dynamic = ["version"]` to `version = "X.Y.0"` in `pyproject.toml`, and push with `[circle deploy]` in the commit message. Then on the previous branch: `git rm .circleci/config.yml && git commit -m "Retire CircleCI on maint/X.W [ci skip]"`.
+- **Restore dev.rst:** `cp doc/changes/dev.rst.template doc/changes/dev.rst`, add `../changes/dev.rst` back to the `toctree::` in `doc/development/whats_new.rst`, and merge with `[circle deploy]`.
 
 # stuff we no longer do
 
@@ -150,20 +131,3 @@ These files are generated by [MNE-Tools](https://github.com/mne-tools/mne-tools)
 - [ ] *Commit the release.* `git push`
 
 </details>
-
-# How to make a minor release
-
-1. Check out `upstream/maint/1.10` or similar
-2. Update version number in `pyproject.toml`
-3. Manually take any `doc/changes/dev/*.rst` and put in `doc/changes/v1.10.rst` under a new `1.10.1 (<date>)` heading
-4. Update links in `doc/install/installers.rst` (knowing the next installer version number)
-5. Update codemeta and citation:
-   ```bash
-   python -m mne_tools.generate_codemeta . X.Y.Z
-   python -m mne_tools.generate_citation . X.Y.Z
-   ```
-6. Commit, push to `maint/1.10` (e.g., [2efba964](https://github.com/mne-tools/mne-python/commit/2efba964834b142d081241cc0e9da755ccde5170))
-7. Cut a new release on GitHub *making sure to use `maint/1.10` as the target, not main!*
-8. Update conda-forge recipe ([diff](https://github.com/conda-forge/mne-feedstock/pull/144/files))
-9. Update mne-installers ([bump](https://github.com/mne-tools/mne-installers/pull/370), release, wait for release to finish, finalize release)
-10. Update installer links on `dev` (and `maint/1.10` if not done already)
